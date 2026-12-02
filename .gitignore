@@ -105,6 +105,14 @@ yarn-error.log*
 !/data/tests/test-40-*.json
 !/data/tests/test-41-*.json
 !/data/tests/test-42-*.json
+!/data/tests/test-47-*.json
+!/data/tests/test-48-*.json
+!/data/tests/test-49-*.json
+!/data/tests/test-50-*.json
+!/data/tests/test-51-*.json
+!/data/tests/test-52-*.json
+!/data/tests/test-53-*.json
+!/data/tests/test-54-*.json
 
 # uploaded audio (keep folder + section mp3s needed at runtime)
 /public/uploads/audio/*
@@ -157,6 +165,8 @@ next-env.d.ts
 /docs/cambridge_12/
 /docs/cambridge_12_split/pages/
 /docs/cambridge_12_split/text/
+/docs/cambridge_14_split/
+/docs/cambridge_15_split/
 /docs/cambridge_16/
 /docs/cambridge_16_split/
 /docs/cambridge_17/

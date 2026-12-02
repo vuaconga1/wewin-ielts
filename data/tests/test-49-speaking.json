@@ -1,0 +1,142 @@
+{
+  "title": "Test 49.C14.03 - Speaking",
+  "slug": "test-49-speaking",
+  "skill": "SPEAKING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 15,
+  "tags": [
+    "#IELTS Academic",
+    "#Speaking",
+    "#Cambridge 14"
+  ],
+  "description": "IELTS Academic Speaking practice test 49 (Part 1 · Part 2 · Part 3).",
+  "parts": [
+    {
+      "title": "Part 1",
+      "order": 0,
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "How often do you see your neighbours? [Why/Why not?]",
+            "topic": "Neighbours",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you invite your neighbours to your home? [Why/Why not?]",
+            "topic": "Neighbours",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you think you are a good neighbour? [Why/Why not?]",
+            "topic": "Neighbours",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Has a neighbour ever helped you? [Why/Why not?]",
+            "topic": "Neighbours",
+            "speakingPart": 1
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "order": 1,
+      "questions": [
+        {
+          "number": 5,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Describe a very difficult task that you succeeded in doing as part of your work or studies.\n\nYou should say:\n• what task you did\n• why this task was very difficult\n• how you worked on this task\nand explain how you felt when you had successfully completed this task.",
+            "speakingPart": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "order": 2,
+      "questions": [
+        {
+          "number": 6,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What are the most difficult jobs that people do?",
+            "topic": "Difficult jobs",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 7,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why do you think some people choose to do difficult jobs?",
+            "topic": "Difficult jobs",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 8,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you agree or disagree that all jobs are difficult sometimes?",
+            "topic": "Difficult jobs",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 9,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "How important is it for everyone to have a goal in their personal life?",
+            "topic": "Personal and career success",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 10,
+          "order": 4,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Is it always necessary to work hard in order to achieve career success?",
+            "topic": "Personal and career success",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 11,
+          "order": 5,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you think that successful people are always happy people?",
+            "topic": "Personal and career success",
+            "speakingPart": 3
+          }
+        }
+      ]
+    }
+  ]
+}

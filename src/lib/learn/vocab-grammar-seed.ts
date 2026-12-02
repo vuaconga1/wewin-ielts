@@ -1,6 +1,7 @@
 import type { LearnExercise } from "@/lib/learn/types";
 import cambridgeVocabUnits from "@/lib/learn/data/cambridge-vocab-units.json";
 import flyerVocabTopics from "@/lib/learn/data/flyer-vocab-topics.json";
+import ieltsBandVocab from "@/lib/learn/data/ielts-band-vocab-topics.json";
 import type {
   LocalizedText,
   TopicLesson,
@@ -794,7 +795,7 @@ const VOCABULARY_TOPICS: TopicLesson[] = cambridgeVocabUnits.topics.map((unit) =
   ),
 );
 
-const TOPIC_VOCABULARY: TopicLesson[] = flyerVocabTopics.topics.map((unit) =>
+const FLYER_TOPIC_VOCABULARY: TopicLesson[] = flyerVocabTopics.topics.map((unit) =>
   topic(
     {
       slug: unit.slug,
@@ -815,7 +816,56 @@ const TOPIC_VOCABULARY: TopicLesson[] = flyerVocabTopics.topics.map((unit) =>
   ),
 );
 
+/** Core 20-word sets (technology, environment, science) shown after the Flyer topics. */
+const ESSENTIAL_TOPIC_VOCABULARY: TopicLesson[] = ieltsBandVocab.essentials.map((unit) =>
+  topic(
+    {
+      slug: unit.slug,
+      track: "vocabulary",
+      collection: "topics",
+      order: unit.order,
+      title: loc(unit.title.vi, unit.title.en),
+      summary: loc(unit.summary.vi, unit.summary.en),
+      videoUrl: "",
+      theoryHtml: loc(
+        `<p>Học ${unit.words.length} từ vựng IELTS cốt lõi: ${unit.summary.vi} qua flashcard.</p>`,
+        `<p>Learn ${unit.words.length} core IELTS words — ${unit.summary.en} — with flashcards.</p>`,
+      ),
+      words: unit.words as VocabWord[],
+      exercises: [],
+    },
+    false,
+  ),
+);
+
+/** IELTS Band 7.0–8.0 word sets, one card per set. */
+const BAND_VOCABULARY: TopicLesson[] = ieltsBandVocab.bands.map((unit) =>
+  topic(
+    {
+      slug: unit.slug,
+      track: "vocabulary",
+      collection: "band",
+      order: unit.order,
+      title: loc(unit.title.vi, unit.title.en),
+      summary: loc(unit.summary.vi, unit.summary.en),
+      videoUrl: "",
+      theoryHtml: loc(
+        `<p>Học ${unit.words.length} từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>`,
+        `<p>Learn ${unit.words.length} IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>`,
+      ),
+      words: unit.words as VocabWord[],
+      exercises: [],
+    },
+    false,
+  ),
+);
+
 export const SEED_VOCAB_GRAMMAR: VocabGrammarCatalog = {
   grammar: GRAMMAR_TOPICS,
-  vocabulary: [...VOCABULARY_TOPICS, ...TOPIC_VOCABULARY],
+  vocabulary: [
+    ...VOCABULARY_TOPICS,
+    ...FLYER_TOPIC_VOCABULARY,
+    ...ESSENTIAL_TOPIC_VOCABULARY,
+    ...BAND_VOCABULARY,
+  ],
 };

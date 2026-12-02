@@ -87,6 +87,24 @@ const CHECKPOINT_HUE: TopicHue = {
   bodyClass: "bg-gradient-to-b from-slate-50 to-white",
 };
 
+/**
+ * Every vocabulary card (all 3 collections: Cambridge, topics, Band 7.0–8.0)
+ * shares one dark navy header — the WEWIN navy gradient — instead of a
+ * per-theme rainbow, so the catalog reads as a single brand surface.
+ */
+const VOCAB_NAVY_HUE: TopicHue = {
+  steps: [
+    "from-wewin-navy via-[#142852] to-wewin-navy-hover",
+    "from-wewin-navy via-[#142852] to-wewin-navy-hover",
+    "from-wewin-navy via-[#142852] to-wewin-navy-hover",
+  ],
+  borderHoverClass: "hover:border-wewin-navy/40",
+  badgeClass:
+    "bg-wewin-accent-blue-bg text-wewin-navy border border-wewin-accent-blue/20 group-hover:bg-wewin-navy group-hover:text-white group-hover:border-wewin-navy",
+  metaClass: "text-wewin-navy/60",
+  bodyClass: "bg-gradient-to-b from-wewin-accent-blue-bg/50 to-white",
+};
+
 function skillIcon(title: string, index: number) {
   const lower = title.toLowerCase();
   if (lower.includes("listening") || lower.includes("nghe")) return Ear;
@@ -117,10 +135,22 @@ function themeKey(title: string) {
 }
 
 /**
- * Colour lessons by theme (text before ":"), in lesson order. Within a theme the
- * header darkens as lessons get harder; themeless lessons are navy checkpoints.
+ * Vocabulary: every card uses the single dark navy hue (all 3 collections).
+ * Grammar: a single navy checkpoint hue. Any other/unspecified track keeps
+ * the legacy per-theme colouring by theme (text before ":") in lesson order.
  */
 function buildTopicThemes(titles: string[], track?: VocabGrammarTrack) {
+  if (track === "vocabulary") {
+    return titles.map((title, i) => ({
+      headerClass: `bg-gradient-to-r ${VOCAB_NAVY_HUE.steps[1]}`,
+      borderHoverClass: VOCAB_NAVY_HUE.borderHoverClass,
+      badgeClass: VOCAB_NAVY_HUE.badgeClass,
+      metaClass: VOCAB_NAVY_HUE.metaClass,
+      bodyClass: VOCAB_NAVY_HUE.bodyClass,
+      Icon: skillIcon(title, i),
+    }));
+  }
+
   if (track === "grammar") {
     return titles.map((title, i) => ({
       headerClass: `bg-gradient-to-r ${CHECKPOINT_HUE.steps[1]}`,

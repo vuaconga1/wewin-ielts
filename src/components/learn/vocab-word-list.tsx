@@ -56,7 +56,7 @@ export function VocabWordList({
   const words = topic.words ?? [];
   const collection = topicCollection(topic);
   const [view, setView] = useState<"flashcards" | "list">(
-    collection === "topics" ? "flashcards" : "list",
+    collection === "cambridge" ? "list" : "flashcards",
   );
 
   // Mark topic complete on first view (no exercises for vocabulary).

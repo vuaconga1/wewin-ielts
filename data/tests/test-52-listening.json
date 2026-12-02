@@ -1,0 +1,811 @@
+{
+  "title": "Test 52.C15.02 - Listening",
+  "slug": "test-52-listening",
+  "skill": "LISTENING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 40,
+  "tags": [
+    "#IELTS Academic",
+    "#Listening",
+    "#Cambridge 15"
+  ],
+  "description": "IELTS 15 Academic Practice Test 2 - Listening",
+  "audioFiles": [
+    "/uploads/audio/test-52-section-1.m4a",
+    "/uploads/audio/test-52-section-2.m4a",
+    "/uploads/audio/test-52-section-3.m4a",
+    "/uploads/audio/test-52-section-4.m4a"
+  ],
+  "parts": [
+    {
+      "title": "Part 1",
+      "content": "Questions 1–4\nComplete the table below.\nWrite ONE WORD ONLY for each answer.\n\nFestival information\n| Date | Type of event | Details |\n| --- | --- | --- |\n| 17th | a concert | performers from Canada |\n| 18th | a ballet | company called 1 ............... |\n| 19th–20th (afternoon) | a play | type of play: a comedy called *Jemima*<br>has had a good 2 ............... |\n| 20th (evening) | a 3 ............... show | show is called 4 ............... |\n\nQuestions 5–10\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n**Workshops**\n[[b0]]Making 5 ............... food\n[[b0]](children only) Making 6 ...............\n[[b0]](adults only) Making toys from 7 ............... using various tools\n\n**Outdoor activities**\n[[b0]]Swimming in the 8 ...............\n[[b0]]Walking in the woods, led by an expert on 9 ...............\n\nSee the festival organiser's 10 ............... for more information\n[[/box]]",
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "a ballet: company called ________",
+            "blank": true
+          },
+          "correctAnswer": "Eustatis"
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "has had a good ________",
+            "blank": true
+          },
+          "correctAnswer": "review"
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "a ________ show",
+            "blank": true
+          },
+          "correctAnswer": "dance"
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "show is called ________",
+            "blank": true
+          },
+          "correctAnswer": "Chat"
+        },
+        {
+          "number": 5,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Making ________ food",
+            "blank": true
+          },
+          "correctAnswer": "healthy"
+        },
+        {
+          "number": 6,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "(children only) Making ________",
+            "blank": true
+          },
+          "correctAnswer": "posters"
+        },
+        {
+          "number": 7,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "(adults only) Making toys from ________ using various tools",
+            "blank": true
+          },
+          "correctAnswer": "wood"
+        },
+        {
+          "number": 8,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Swimming in the ________",
+            "blank": true
+          },
+          "correctAnswer": "lake"
+        },
+        {
+          "number": 9,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Walking in the woods, led by an expert on ________",
+            "blank": true
+          },
+          "correctAnswer": "insects"
+        },
+        {
+          "number": 10,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "See the festival organiser's ________ for more information",
+            "blank": true
+          },
+          "correctAnswer": "blog"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-52-section-1.m4a"
+      },
+      "order": 0
+    },
+    {
+      "title": "Part 2",
+      "content": "Questions 11–14\nChoose the correct letter, A, B or C.\n\nMinster Park\n11 The park was originally established\nA as an amenity provided by the city council.\nB as land belonging to a private house.\nC as a shared area set up by the local community.\n\n12 Why is there a statue of Diane Gosforth in the park?\nA She was a resident who helped to lead a campaign.\nB She was a council member responsible for giving the public access.\nC She was a senior worker at the park for many years.\n\n13 During the First World War, the park was mainly used for\nA exercises by troops.\nB growing vegetables.\nC public meetings.\n\n14 When did the physical transformation of the park begin?\nA 2013\nB 2015\nC 2016\n\nQuestions 15–20\nLabel the map below.\nWrite the correct letter, A–I, next to Questions 15–20.\n\n[[title]]Minster Park[[/title]]",
+      "meta": {
+        "imageUrl": "/uploads/images/test-52-map.png",
+        "mediaUrl": "/uploads/images/test-52-map.png",
+        "audioUrl": "/uploads/audio/test-52-section-2.m4a"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "The park was originally established",
+            "options": [
+              {
+                "label": "A",
+                "text": "as an amenity provided by the city council."
+              },
+              {
+                "label": "B",
+                "text": "as land belonging to a private house."
+              },
+              {
+                "label": "C",
+                "text": "as a shared area set up by the local community."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 12,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Why is there a statue of Diane Gosforth in the park?",
+            "options": [
+              {
+                "label": "A",
+                "text": "She was a resident who helped to lead a campaign."
+              },
+              {
+                "label": "B",
+                "text": "She was a council member responsible for giving the public access."
+              },
+              {
+                "label": "C",
+                "text": "She was a senior worker at the park for many years."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 13,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "During the First World War, the park was mainly used for",
+            "options": [
+              {
+                "label": "A",
+                "text": "exercises by troops."
+              },
+              {
+                "label": "B",
+                "text": "growing vegetables."
+              },
+              {
+                "label": "C",
+                "text": "public meetings."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 14,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "When did the physical transformation of the park begin?",
+            "options": [
+              {
+                "label": "A",
+                "text": "2013"
+              },
+              {
+                "label": "B",
+                "text": "2015"
+              },
+              {
+                "label": "C",
+                "text": "2016"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 15,
+          "order": 4,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-52-map.png",
+          "content": {
+            "stem": "statue of Diane Gosforth _____",
+            "blank": true,
+            "variant": "MAP_LABELING",
+            "imageUrl": "/uploads/images/test-52-map.png"
+          },
+          "correctAnswer": "E"
+        },
+        {
+          "number": 16,
+          "order": 5,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-52-map.png",
+          "content": {
+            "stem": "wooden sculptures _____",
+            "blank": true,
+            "variant": "MAP_LABELING",
+            "imageUrl": "/uploads/images/test-52-map.png"
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 17,
+          "order": 6,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-52-map.png",
+          "content": {
+            "stem": "playground _____",
+            "blank": true,
+            "variant": "MAP_LABELING",
+            "imageUrl": "/uploads/images/test-52-map.png"
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 18,
+          "order": 7,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-52-map.png",
+          "content": {
+            "stem": "maze _____",
+            "blank": true,
+            "variant": "MAP_LABELING",
+            "imageUrl": "/uploads/images/test-52-map.png"
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 19,
+          "order": 8,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-52-map.png",
+          "content": {
+            "stem": "tennis courts _____",
+            "blank": true,
+            "variant": "MAP_LABELING",
+            "imageUrl": "/uploads/images/test-52-map.png"
+          },
+          "correctAnswer": "G"
+        },
+        {
+          "number": 20,
+          "order": 9,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-52-map.png",
+          "content": {
+            "stem": "fitness area _____",
+            "blank": true,
+            "variant": "MAP_LABELING",
+            "imageUrl": "/uploads/images/test-52-map.png"
+          },
+          "correctAnswer": "D"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "title": "Part 3",
+      "content": "Questions 21 and 22\nChoose TWO letters, A–E.\nWhich TWO groups of people is the display primarily intended for?\nA students from the English department\nB residents of the local area\nC the university's teaching staff\nD potential new students\nE students from other departments\n\nQuestions 23 and 24\nChoose TWO letters, A–E.\nWhat are Cathy and Graham's TWO reasons for choosing the novelist Charles Dickens?\nA His speeches inspired others to try to improve society.\nB He used his publications to draw attention to social problems.\nC His novels are well-known now.\nD He was consulted on a number of social issues.\nE His reputation has changed in recent times.\n\nQuestions 25–30\nWhat topic do Cathy and Graham choose to illustrate with each novel?\nChoose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nTopics\nA poverty\nB education\nC Dickens's travels\nD entertainment\nE crime and the law\nF wealth\nG medicine\nH a woman's life\n\nNovels by Dickens\n25 *The Pickwick Papers*\n26 *Oliver Twist*\n27 *Nicholas Nickleby*\n28 *Martin Chuzzlewit*\n29 *Bleak House*\n30 *Little Dorrit*",
+      "questions": [
+        {
+          "number": 21,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO groups of people is the display primarily intended for?",
+            "options": [
+              {
+                "label": "A",
+                "text": "students from the English department"
+              },
+              {
+                "label": "B",
+                "text": "residents of the local area"
+              },
+              {
+                "label": "C",
+                "text": "the university's teaching staff"
+              },
+              {
+                "label": "D",
+                "text": "potential new students"
+              },
+              {
+                "label": "E",
+                "text": "students from other departments"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              21,
+              22
+            ]
+          },
+          "correctAnswer": "B",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "number": 22,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 21
+          },
+          "correctAnswer": "D",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "number": 23,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What are Cathy and Graham's TWO reasons for choosing the novelist Charles Dickens?",
+            "options": [
+              {
+                "label": "A",
+                "text": "His speeches inspired others to try to improve society."
+              },
+              {
+                "label": "B",
+                "text": "He used his publications to draw attention to social problems."
+              },
+              {
+                "label": "C",
+                "text": "His novels are well-known now."
+              },
+              {
+                "label": "D",
+                "text": "He was consulted on a number of social issues."
+              },
+              {
+                "label": "E",
+                "text": "His reputation has changed in recent times."
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              23,
+              24
+            ]
+          },
+          "correctAnswer": "B",
+          "acceptableAnswers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "number": 24,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 23
+          },
+          "correctAnswer": "C",
+          "acceptableAnswers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "number": 25,
+          "order": 4,
+          "type": "MATCHING",
+          "content": {
+            "stem": "The Pickwick Papers",
+            "options": [
+              {
+                "label": "A",
+                "text": "poverty"
+              },
+              {
+                "label": "B",
+                "text": "education"
+              },
+              {
+                "label": "C",
+                "text": "Dickens's travels"
+              },
+              {
+                "label": "D",
+                "text": "entertainment"
+              },
+              {
+                "label": "E",
+                "text": "crime and the law"
+              },
+              {
+                "label": "F",
+                "text": "wealth"
+              },
+              {
+                "label": "G",
+                "text": "medicine"
+              },
+              {
+                "label": "H",
+                "text": "a woman's life"
+              }
+            ]
+          },
+          "correctAnswer": "G"
+        },
+        {
+          "number": 26,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Oliver Twist",
+            "options": [
+              {
+                "label": "A",
+                "text": "poverty"
+              },
+              {
+                "label": "B",
+                "text": "education"
+              },
+              {
+                "label": "C",
+                "text": "Dickens's travels"
+              },
+              {
+                "label": "D",
+                "text": "entertainment"
+              },
+              {
+                "label": "E",
+                "text": "crime and the law"
+              },
+              {
+                "label": "F",
+                "text": "wealth"
+              },
+              {
+                "label": "G",
+                "text": "medicine"
+              },
+              {
+                "label": "H",
+                "text": "a woman's life"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 27,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Nicholas Nickleby",
+            "options": [
+              {
+                "label": "A",
+                "text": "poverty"
+              },
+              {
+                "label": "B",
+                "text": "education"
+              },
+              {
+                "label": "C",
+                "text": "Dickens's travels"
+              },
+              {
+                "label": "D",
+                "text": "entertainment"
+              },
+              {
+                "label": "E",
+                "text": "crime and the law"
+              },
+              {
+                "label": "F",
+                "text": "wealth"
+              },
+              {
+                "label": "G",
+                "text": "medicine"
+              },
+              {
+                "label": "H",
+                "text": "a woman's life"
+              }
+            ]
+          },
+          "correctAnswer": "D"
+        },
+        {
+          "number": 28,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Martin Chuzzlewit",
+            "options": [
+              {
+                "label": "A",
+                "text": "poverty"
+              },
+              {
+                "label": "B",
+                "text": "education"
+              },
+              {
+                "label": "C",
+                "text": "Dickens's travels"
+              },
+              {
+                "label": "D",
+                "text": "entertainment"
+              },
+              {
+                "label": "E",
+                "text": "crime and the law"
+              },
+              {
+                "label": "F",
+                "text": "wealth"
+              },
+              {
+                "label": "G",
+                "text": "medicine"
+              },
+              {
+                "label": "H",
+                "text": "a woman's life"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 29,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Bleak House",
+            "options": [
+              {
+                "label": "A",
+                "text": "poverty"
+              },
+              {
+                "label": "B",
+                "text": "education"
+              },
+              {
+                "label": "C",
+                "text": "Dickens's travels"
+              },
+              {
+                "label": "D",
+                "text": "entertainment"
+              },
+              {
+                "label": "E",
+                "text": "crime and the law"
+              },
+              {
+                "label": "F",
+                "text": "wealth"
+              },
+              {
+                "label": "G",
+                "text": "medicine"
+              },
+              {
+                "label": "H",
+                "text": "a woman's life"
+              }
+            ]
+          },
+          "correctAnswer": "H"
+        },
+        {
+          "number": 30,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Little Dorrit",
+            "options": [
+              {
+                "label": "A",
+                "text": "poverty"
+              },
+              {
+                "label": "B",
+                "text": "education"
+              },
+              {
+                "label": "C",
+                "text": "Dickens's travels"
+              },
+              {
+                "label": "D",
+                "text": "entertainment"
+              },
+              {
+                "label": "E",
+                "text": "crime and the law"
+              },
+              {
+                "label": "F",
+                "text": "wealth"
+              },
+              {
+                "label": "G",
+                "text": "medicine"
+              },
+              {
+                "label": "H",
+                "text": "a woman's life"
+              }
+            ]
+          },
+          "correctAnswer": "F"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-52-section-3.m4a"
+      },
+      "order": 2
+    },
+    {
+      "title": "Part 4",
+      "content": "Questions 31–40\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]Agricultural programme in Mozambique[[/ntitle]]\n\n**How the programme was organised**\n[[b0]]It focused on a dry and arid region in Chicualacuala district, near the Limpopo River.\n[[b0]]People depended on the forest to provide charcoal as a source of income.\n[[b0]]31 ............... was seen as the main priority to ensure the supply of water.\n[[b0]]Most of the work organised by farmers' associations was done by 32 ............... .\n[[b0]]Fenced areas were created to keep animals away from crops.\n[[b0]]The programme provided\n[[b1]]– 33 ............... for the fences\n[[b1]]– 34 ............... for suitable crops\n[[b1]]– water pumps.\n[[b0]]The farmers provided\n[[b1]]– labour\n[[b1]]– 35 ............... for the fences on their land.\n\n**Further developments**\n[[b0]]The marketing of produce was sometimes difficult due to lack of 36 ............... .\n[[b0]]Training was therefore provided in methods of food 37 ............... .\n[[b0]]Farmers made special places where 38 ............... could be kept.\n[[b0]]Local people later suggested keeping 39 ............... .\n\n**Evaluation and lessons learned**\n[[b0]]Agricultural production increased, improving incomes and food security.\n[[b0]]Enough time must be allowed, particularly for the 40 ............... phase of the programme.\n[[/box]]",
+      "questions": [
+        {
+          "number": 31,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "________ was seen as the main priority to ensure the supply of water.",
+            "blank": true
+          },
+          "correctAnswer": "Irrigation"
+        },
+        {
+          "number": 32,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Most of the work organised by farmers' associations was done by ________ .",
+            "blank": true
+          },
+          "correctAnswer": "women"
+        },
+        {
+          "number": 33,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "The programme provided ________ for the fences",
+            "blank": true
+          },
+          "correctAnswer": "wire(s)",
+          "acceptableAnswers": [
+            "wire",
+            "wires"
+          ]
+        },
+        {
+          "number": 34,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "The programme provided ________ for suitable crops",
+            "blank": true
+          },
+          "correctAnswer": "seed(s)",
+          "acceptableAnswers": [
+            "seed",
+            "seeds"
+          ]
+        },
+        {
+          "number": 35,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "The farmers provided ________ for the fences on their land.",
+            "blank": true
+          },
+          "correctAnswer": "posts"
+        },
+        {
+          "number": 36,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "marketing of produce was sometimes difficult due to lack of ________ .",
+            "blank": true
+          },
+          "correctAnswer": "transport"
+        },
+        {
+          "number": 37,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Training was therefore provided in methods of food ________ .",
+            "blank": true
+          },
+          "correctAnswer": "preservation"
+        },
+        {
+          "number": 38,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Farmers made special places where ________ could be kept.",
+            "blank": true
+          },
+          "correctAnswer": "fish(es)",
+          "acceptableAnswers": [
+            "fish",
+            "fishes"
+          ]
+        },
+        {
+          "number": 39,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Local people later suggested keeping ________ .",
+            "blank": true
+          },
+          "correctAnswer": "bees"
+        },
+        {
+          "number": 40,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "particularly for the ________ phase of the programme.",
+            "blank": true
+          },
+          "correctAnswer": "design"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-52-section-4.m4a"
+      },
+      "order": 3
+    }
+  ]
+}

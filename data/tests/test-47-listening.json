@@ -1,0 +1,835 @@
+{
+  "title": "Test 47.C14.01 - Listening",
+  "slug": "test-47-listening",
+  "skill": "LISTENING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 40,
+  "tags": [
+    "#IELTS Academic",
+    "#Listening",
+    "#Cambridge 14"
+  ],
+  "description": "IELTS 14 Academic Practice Test 1 - Listening",
+  "audioFiles": [
+    "/uploads/audio/test-47-section-1.m4a",
+    "/uploads/audio/test-47-section-2.m4a",
+    "/uploads/audio/test-47-section-3.m4a",
+    "/uploads/audio/test-47-section-4.m4a"
+  ],
+  "parts": [
+    {
+      "title": "Section 1",
+      "content": "Questions 1–10\nComplete the form below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]CRIME REPORT FORM[[/ntitle]]\n\nType of crime: theft\n**Personal information**\n*Example*\nName: Louise *Taylor*\nNationality: 1 ...............\nDate of birth: 14 December 1977\nOccupation: interior designer\nReason for visit: business (to buy antique 2 ............... )\nLength of stay: two months\nCurrent address: 3 ............... Apartments (No 15)\n\n**Details of theft**\nItems stolen:\n[[b0]]– a wallet containing approximately £ 4 ...............\n[[b0]]– a 5 ...............\nDate of theft: 6 ...............\n\n**Possible time and place of theft**\nLocation: outside the 7 ............... at about 4 pm\nDetails of suspect:\n[[b0]]– some boys asked for the 8 ............... then ran off\n[[b0]]– one had a T-shirt with a picture of a tiger\n[[b0]]– he was about 12, slim build with 9 ............... hair\n\n**Crime reference number allocated**\n10 ...............\n[[/box]]",
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Nationality: ________",
+            "blank": true
+          },
+          "correctAnswer": "Canadian"
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "business (to buy antique ________)",
+            "blank": true
+          },
+          "correctAnswer": "furniture"
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Current address: ________ Apartments (No 15)",
+            "blank": true
+          },
+          "correctAnswer": "Park"
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "a wallet containing approximately £ ________",
+            "blank": true
+          },
+          "correctAnswer": "250 (sterling)",
+          "acceptableAnswers": [
+            "250",
+            "250 sterling"
+          ]
+        },
+        {
+          "number": 5,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Items stolen: a ________",
+            "blank": true
+          },
+          "correctAnswer": "phone"
+        },
+        {
+          "number": 6,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Date of theft: ________",
+            "blank": true
+          },
+          "correctAnswer": "10(th) September",
+          "acceptableAnswers": [
+            "10 September",
+            "10th September",
+            "September 10",
+            "September 10th"
+          ]
+        },
+        {
+          "number": 7,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "outside the ________ at about 4 pm",
+            "blank": true
+          },
+          "correctAnswer": "museum"
+        },
+        {
+          "number": 8,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "some boys asked for the ________ then ran off",
+            "blank": true
+          },
+          "correctAnswer": "time"
+        },
+        {
+          "number": 9,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "slim build with ________ hair",
+            "blank": true
+          },
+          "correctAnswer": "blond(e)",
+          "acceptableAnswers": [
+            "blond",
+            "blonde"
+          ]
+        },
+        {
+          "number": 10,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Crime reference number allocated: ________",
+            "blank": true
+          },
+          "correctAnswer": "87954 82361",
+          "acceptableAnswers": [
+            "87954 82361",
+            "8795482361"
+          ]
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-47-section-1.m4a"
+      },
+      "order": 0
+    },
+    {
+      "title": "Section 2",
+      "content": "Induction talk for new apprentices\n\nQuestions 11 and 12\nChoose TWO letters, A–E.\nWhich TWO pieces of advice for the first week of an apprenticeship does the manager give?\nA get to know colleagues\nB learn from any mistakes\nC ask lots of questions\nD react positively to feedback\nE enjoy new challenges\n\nQuestions 13 and 14\nChoose TWO letters, A–E.\nWhich TWO things does the manager say mentors can help with?\nA confidence-building\nB making career plans\nC completing difficult tasks\nD making a weekly timetable\nE reviewing progress\n\nQuestions 15–20\nWhat does the manager say about each of the following aspects of the company policy for apprentices?\nWrite the correct letter, A, B or C, next to Questions 15–20.\n\nA It is encouraged.\nB There are some restrictions.\nC It is against the rules.\n\nCompany policy for apprentices\n15 Using the internet\n16 Flexible working\n17 Booking holidays\n18 Working overtime\n19 Wearing trainers\n20 Bringing food to work",
+      "questions": [
+        {
+          "number": 11,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO pieces of advice for the first week of an apprenticeship does the manager give?",
+            "options": [
+              {
+                "label": "A",
+                "text": "get to know colleagues"
+              },
+              {
+                "label": "B",
+                "text": "learn from any mistakes"
+              },
+              {
+                "label": "C",
+                "text": "ask lots of questions"
+              },
+              {
+                "label": "D",
+                "text": "react positively to feedback"
+              },
+              {
+                "label": "E",
+                "text": "enjoy new challenges"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              11,
+              12
+            ]
+          },
+          "correctAnswer": "A",
+          "acceptableAnswers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "number": 12,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 11
+          },
+          "correctAnswer": "C",
+          "acceptableAnswers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "number": 13,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO things does the manager say mentors can help with?",
+            "options": [
+              {
+                "label": "A",
+                "text": "confidence-building"
+              },
+              {
+                "label": "B",
+                "text": "making career plans"
+              },
+              {
+                "label": "C",
+                "text": "completing difficult tasks"
+              },
+              {
+                "label": "D",
+                "text": "making a weekly timetable"
+              },
+              {
+                "label": "E",
+                "text": "reviewing progress"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              13,
+              14
+            ]
+          },
+          "correctAnswer": "B",
+          "acceptableAnswers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "number": 14,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 13
+          },
+          "correctAnswer": "E",
+          "acceptableAnswers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "number": 15,
+          "order": 4,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Using the internet",
+            "options": [
+              {
+                "label": "A",
+                "text": "It is encouraged."
+              },
+              {
+                "label": "B",
+                "text": "There are some restrictions."
+              },
+              {
+                "label": "C",
+                "text": "It is against the rules."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 16,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Flexible working",
+            "options": [
+              {
+                "label": "A",
+                "text": "It is encouraged."
+              },
+              {
+                "label": "B",
+                "text": "There are some restrictions."
+              },
+              {
+                "label": "C",
+                "text": "It is against the rules."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 17,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Booking holidays",
+            "options": [
+              {
+                "label": "A",
+                "text": "It is encouraged."
+              },
+              {
+                "label": "B",
+                "text": "There are some restrictions."
+              },
+              {
+                "label": "C",
+                "text": "It is against the rules."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 18,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Working overtime",
+            "options": [
+              {
+                "label": "A",
+                "text": "It is encouraged."
+              },
+              {
+                "label": "B",
+                "text": "There are some restrictions."
+              },
+              {
+                "label": "C",
+                "text": "It is against the rules."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 19,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Wearing trainers",
+            "options": [
+              {
+                "label": "A",
+                "text": "It is encouraged."
+              },
+              {
+                "label": "B",
+                "text": "There are some restrictions."
+              },
+              {
+                "label": "C",
+                "text": "It is against the rules."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 20,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Bringing food to work",
+            "options": [
+              {
+                "label": "A",
+                "text": "It is encouraged."
+              },
+              {
+                "label": "B",
+                "text": "There are some restrictions."
+              },
+              {
+                "label": "C",
+                "text": "It is against the rules."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-47-section-2.m4a"
+      },
+      "order": 1
+    },
+    {
+      "title": "Section 3",
+      "content": "Questions 21–25\nChoose the correct letter, A, B or C.\n\nCities built by the sea\n21 Carla and Rob were surprised to learn that coastal cities\nA contain nearly half the world's population.\nB include most of the world's largest cities.\nC are growing twice as fast as other cities.\n\n22 According to Rob, building coastal cities near to rivers\nA may bring pollution to the cities.\nB may reduce the land available for agriculture.\nC may mean the countryside is spoiled by industry.\n\n23 What mistake was made when building water drainage channels in Miami in the 1950s?\nA There were not enough of them.\nB They were made of unsuitable materials.\nC They did not allow for the effects of climate change.\n\n24 What do Rob and Carla think that the authorities in Miami should do immediately?\nA take measures to restore ecosystems\nB pay for a new flood prevention system\nC stop disposing of waste materials into the ocean\n\n25 What do they agree should be the priority for international action?\nA greater coordination of activities\nB more sharing of information\nC agreement on shared policies\n\nQuestions 26–30\nWhat decision do the students make about each of the following parts of their presentation?\nChoose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.\n\nDecisions\nA use visuals\nB keep it short\nC involve other students\nD check the information is accurate\nE provide a handout\nF focus on one example\nG do online research\n\nParts of the presentation\n26 Historical background\n27 Geographical factors\n28 Past mistakes\n29 Future risks\n30 International implications",
+      "questions": [
+        {
+          "number": 21,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Carla and Rob were surprised to learn that coastal cities",
+            "options": [
+              {
+                "label": "A",
+                "text": "contain nearly half the world's population."
+              },
+              {
+                "label": "B",
+                "text": "include most of the world's largest cities."
+              },
+              {
+                "label": "C",
+                "text": "are growing twice as fast as other cities."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 22,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "According to Rob, building coastal cities near to rivers",
+            "options": [
+              {
+                "label": "A",
+                "text": "may bring pollution to the cities."
+              },
+              {
+                "label": "B",
+                "text": "may reduce the land available for agriculture."
+              },
+              {
+                "label": "C",
+                "text": "may mean the countryside is spoiled by industry."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 23,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What mistake was made when building water drainage channels in Miami in the 1950s?",
+            "options": [
+              {
+                "label": "A",
+                "text": "There were not enough of them."
+              },
+              {
+                "label": "B",
+                "text": "They were made of unsuitable materials."
+              },
+              {
+                "label": "C",
+                "text": "They did not allow for the effects of climate change."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 24,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What do Rob and Carla think that the authorities in Miami should do immediately?",
+            "options": [
+              {
+                "label": "A",
+                "text": "take measures to restore ecosystems"
+              },
+              {
+                "label": "B",
+                "text": "pay for a new flood prevention system"
+              },
+              {
+                "label": "C",
+                "text": "stop disposing of waste materials into the ocean"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 25,
+          "order": 4,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What do they agree should be the priority for international action?",
+            "options": [
+              {
+                "label": "A",
+                "text": "greater coordination of activities"
+              },
+              {
+                "label": "B",
+                "text": "more sharing of information"
+              },
+              {
+                "label": "C",
+                "text": "agreement on shared policies"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 26,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Historical background",
+            "options": [
+              {
+                "label": "A",
+                "text": "use visuals"
+              },
+              {
+                "label": "B",
+                "text": "keep it short"
+              },
+              {
+                "label": "C",
+                "text": "involve other students"
+              },
+              {
+                "label": "D",
+                "text": "check the information is accurate"
+              },
+              {
+                "label": "E",
+                "text": "provide a handout"
+              },
+              {
+                "label": "F",
+                "text": "focus on one example"
+              },
+              {
+                "label": "G",
+                "text": "do online research"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 27,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Geographical factors",
+            "options": [
+              {
+                "label": "A",
+                "text": "use visuals"
+              },
+              {
+                "label": "B",
+                "text": "keep it short"
+              },
+              {
+                "label": "C",
+                "text": "involve other students"
+              },
+              {
+                "label": "D",
+                "text": "check the information is accurate"
+              },
+              {
+                "label": "E",
+                "text": "provide a handout"
+              },
+              {
+                "label": "F",
+                "text": "focus on one example"
+              },
+              {
+                "label": "G",
+                "text": "do online research"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 28,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Past mistakes",
+            "options": [
+              {
+                "label": "A",
+                "text": "use visuals"
+              },
+              {
+                "label": "B",
+                "text": "keep it short"
+              },
+              {
+                "label": "C",
+                "text": "involve other students"
+              },
+              {
+                "label": "D",
+                "text": "check the information is accurate"
+              },
+              {
+                "label": "E",
+                "text": "provide a handout"
+              },
+              {
+                "label": "F",
+                "text": "focus on one example"
+              },
+              {
+                "label": "G",
+                "text": "do online research"
+              }
+            ]
+          },
+          "correctAnswer": "F"
+        },
+        {
+          "number": 29,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Future risks",
+            "options": [
+              {
+                "label": "A",
+                "text": "use visuals"
+              },
+              {
+                "label": "B",
+                "text": "keep it short"
+              },
+              {
+                "label": "C",
+                "text": "involve other students"
+              },
+              {
+                "label": "D",
+                "text": "check the information is accurate"
+              },
+              {
+                "label": "E",
+                "text": "provide a handout"
+              },
+              {
+                "label": "F",
+                "text": "focus on one example"
+              },
+              {
+                "label": "G",
+                "text": "do online research"
+              }
+            ]
+          },
+          "correctAnswer": "G"
+        },
+        {
+          "number": 30,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "International implications",
+            "options": [
+              {
+                "label": "A",
+                "text": "use visuals"
+              },
+              {
+                "label": "B",
+                "text": "keep it short"
+              },
+              {
+                "label": "C",
+                "text": "involve other students"
+              },
+              {
+                "label": "D",
+                "text": "check the information is accurate"
+              },
+              {
+                "label": "E",
+                "text": "provide a handout"
+              },
+              {
+                "label": "F",
+                "text": "focus on one example"
+              },
+              {
+                "label": "G",
+                "text": "do online research"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-47-section-3.m4a"
+      },
+      "order": 2
+    },
+    {
+      "title": "Section 4",
+      "content": "Questions 31–40\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]Marine renewable energy (ocean energy)[[/ntitle]]\n\nIntroduction\nMore energy required because of growth in population and 31 ...............\nWhat's needed:\n[[b0]]renewable energy sources\n[[b0]]methods that won't create pollution\n\nWave energy\nAdvantage: waves provide a 32 ............... source of renewable energy\nElectricity can be generated using offshore or onshore systems\nOnshore systems may use a reservoir\nProblems:\n[[b0]]waves can move in any 33 ...............\n[[b0]]movement of sand, etc. on the 34 ............... of the ocean may be affected\n\nTidal energy\nTides are more 35 ............... than waves\nPlanned tidal lagoon in Wales:\n[[b0]]will be created in a 36 ............... at Swansea\n[[b0]]breakwater (dam) containing 16 turbines\n[[b0]]rising tide forces water through turbines, generating electricity\n[[b0]]stored water is released through 37 ............... , driving the turbines in the reverse direction\nAdvantages:\n[[b0]]not dependent on weather\n[[b0]]no 38 ............... is required to make it work\n[[b0]]likely to create a number of 39 ...............\nProblem:\n[[b0]]may harm fish and birds, e.g. by affecting 40 ............... and building up silt\n\nOcean thermal energy conversion\nUses a difference in temperature between the surface and lower levels\nWater brought to the surface in a pipe\n[[/box]]",
+      "questions": [
+        {
+          "number": 31,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "More energy required because of growth in population and ________",
+            "blank": true
+          },
+          "correctAnswer": "industry"
+        },
+        {
+          "number": 32,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Advantage: waves provide a ________ source of renewable energy",
+            "blank": true
+          },
+          "correctAnswer": "constant"
+        },
+        {
+          "number": 33,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "waves can move in any ________",
+            "blank": true
+          },
+          "correctAnswer": "direction"
+        },
+        {
+          "number": 34,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "movement of sand, etc. on the ________ of the ocean may be affected",
+            "blank": true
+          },
+          "correctAnswer": "floor"
+        },
+        {
+          "number": 35,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Tides are more ________ than waves",
+            "blank": true
+          },
+          "correctAnswer": "predictable"
+        },
+        {
+          "number": 36,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "will be created in a ________ at Swansea",
+            "blank": true
+          },
+          "correctAnswer": "bay"
+        },
+        {
+          "number": 37,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "stored water is released through ________ , driving the turbines in the reverse direction",
+            "blank": true
+          },
+          "correctAnswer": "gates"
+        },
+        {
+          "number": 38,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "no ________ is required to make it work",
+            "blank": true
+          },
+          "correctAnswer": "fuel"
+        },
+        {
+          "number": 39,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "likely to create a number of ________",
+            "blank": true
+          },
+          "correctAnswer": "jobs"
+        },
+        {
+          "number": 40,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "may harm fish and birds, e.g. by affecting ________ and building up silt",
+            "blank": true
+          },
+          "correctAnswer": "migration"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-47-section-4.m4a"
+      },
+      "order": 3
+    }
+  ]
+}

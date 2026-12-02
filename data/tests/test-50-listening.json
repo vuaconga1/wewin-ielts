@@ -1,0 +1,985 @@
+{
+  "title": "Test 50.C14.04 - Listening",
+  "slug": "test-50-listening",
+  "skill": "LISTENING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 40,
+  "tags": [
+    "#IELTS Academic",
+    "#Listening",
+    "#Cambridge 14"
+  ],
+  "description": "IELTS 14 Academic Practice Test 4 - Listening",
+  "audioFiles": [
+    "/uploads/audio/test-50-section-1.m4a",
+    "/uploads/audio/test-50-section-2.m4a",
+    "/uploads/audio/test-50-section-3.m4a",
+    "/uploads/audio/test-50-section-4.m4a"
+  ],
+  "parts": [
+    {
+      "title": "Section 1",
+      "content": "Questions 1–7\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]Enquiry about booking hotel room for event[[/ntitle]]\n\n*Example*\nAndrew is the *Events* Manager\n\n**Rooms**\nAdelphi Room\n[[b0]]number of people who can sit down to eat: 1 ...............\n[[b0]]has a gallery suitable for musicians\n[[b0]]can go out and see the 2 ............... in pots on the terrace\n[[b0]]terrace has a view of a group of 3 ...............\nCarlton Room\n[[b0]]number of people who can sit down to eat: 110\n[[b0]]has a 4 ...............\n[[b0]]view of the lake\n\n**Options**\nMaster of Ceremonies:\n[[b0]]can give a 5 ............... while people are eating\n[[b0]]will provide 6 ............... if there are any problems\nAccommodation:\n[[b0]]in hotel rooms or 7 ...............\n[[/box]]\n\nQuestions 8–10\nWhat is said about using each of the following hotel facilities?\nChoose THREE answers from the box and write the correct letter, A, B or C, next to Questions 8–10.\n\nAvailability\nA included in cost of hiring room\nB available at extra charge\nC not available\n\nHotel facilities\n8 outdoor swimming pool\n9 gym\n10 tennis courts",
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "number of people who can sit down to eat: ________",
+            "blank": true
+          },
+          "correctAnswer": "85",
+          "acceptableAnswers": [
+            "85",
+            "eighty-five",
+            "eighty five"
+          ]
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "can go out and see the ________ in pots on the terrace",
+            "blank": true
+          },
+          "correctAnswer": "roses"
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "terrace has a view of a group of ________",
+            "blank": true
+          },
+          "correctAnswer": "trees"
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "has a ________",
+            "blank": true
+          },
+          "correctAnswer": "stage"
+        },
+        {
+          "number": 5,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "can give a ________ while people are eating",
+            "blank": true
+          },
+          "correctAnswer": "speech"
+        },
+        {
+          "number": 6,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "will provide ________ if there are any problems",
+            "blank": true
+          },
+          "correctAnswer": "support"
+        },
+        {
+          "number": 7,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "in hotel rooms or ________",
+            "blank": true
+          },
+          "correctAnswer": "cabins"
+        },
+        {
+          "number": 8,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "outdoor swimming pool",
+            "options": [
+              {
+                "label": "A",
+                "text": "included in cost of hiring room"
+              },
+              {
+                "label": "B",
+                "text": "available at extra charge"
+              },
+              {
+                "label": "C",
+                "text": "not available"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 9,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "gym",
+            "options": [
+              {
+                "label": "A",
+                "text": "included in cost of hiring room"
+              },
+              {
+                "label": "B",
+                "text": "available at extra charge"
+              },
+              {
+                "label": "C",
+                "text": "not available"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 10,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "tennis courts",
+            "options": [
+              {
+                "label": "A",
+                "text": "included in cost of hiring room"
+              },
+              {
+                "label": "B",
+                "text": "available at extra charge"
+              },
+              {
+                "label": "C",
+                "text": "not available"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-50-section-1.m4a"
+      },
+      "order": 0
+    },
+    {
+      "title": "Section 2",
+      "content": "Questions 11–16\nWhat information does the speaker give about each of the following excursions?\nChoose SIX answers from the box and write the correct letter, A–H, next to Questions 11–16.\n\nInformation\nA all downhill\nB suitable for beginners\nC only in good weather\nD food included\nE no charge\nF swimming possible\nG fully booked today\nH transport not included\n\nExcursions\n11 dolphin watching\n12 forest walk\n13 cycle trip\n14 local craft tour\n15 observatory trip\n16 horse riding\n\nQuestions 17 and 18\nChoose TWO letters, A–E.\nWhich TWO things does the speaker say about the attraction called *Musical Favourites*?\nA You pay extra for drinks.\nB You must book it in advance.\nC You get a reduction if you buy two tickets.\nD You can meet the performers.\nE You can take part in the show.\n\nQuestions 19 and 20\nChoose TWO letters, A–E.\nWhich TWO things does the speaker say about the *Castle Feast*?\nA Visitors can dance after the meal.\nB There is a choice of food.\nC Visitors wear historical costume.\nD Knives and forks are not used.\nE The entertainment includes horse races.",
+      "questions": [
+        {
+          "number": 11,
+          "order": 0,
+          "type": "MATCHING",
+          "content": {
+            "stem": "dolphin watching",
+            "options": [
+              {
+                "label": "A",
+                "text": "all downhill"
+              },
+              {
+                "label": "B",
+                "text": "suitable for beginners"
+              },
+              {
+                "label": "C",
+                "text": "only in good weather"
+              },
+              {
+                "label": "D",
+                "text": "food included"
+              },
+              {
+                "label": "E",
+                "text": "no charge"
+              },
+              {
+                "label": "F",
+                "text": "swimming possible"
+              },
+              {
+                "label": "G",
+                "text": "fully booked today"
+              },
+              {
+                "label": "H",
+                "text": "transport not included"
+              }
+            ]
+          },
+          "correctAnswer": "G"
+        },
+        {
+          "number": 12,
+          "order": 1,
+          "type": "MATCHING",
+          "content": {
+            "stem": "forest walk",
+            "options": [
+              {
+                "label": "A",
+                "text": "all downhill"
+              },
+              {
+                "label": "B",
+                "text": "suitable for beginners"
+              },
+              {
+                "label": "C",
+                "text": "only in good weather"
+              },
+              {
+                "label": "D",
+                "text": "food included"
+              },
+              {
+                "label": "E",
+                "text": "no charge"
+              },
+              {
+                "label": "F",
+                "text": "swimming possible"
+              },
+              {
+                "label": "G",
+                "text": "fully booked today"
+              },
+              {
+                "label": "H",
+                "text": "transport not included"
+              }
+            ]
+          },
+          "correctAnswer": "D"
+        },
+        {
+          "number": 13,
+          "order": 2,
+          "type": "MATCHING",
+          "content": {
+            "stem": "cycle trip",
+            "options": [
+              {
+                "label": "A",
+                "text": "all downhill"
+              },
+              {
+                "label": "B",
+                "text": "suitable for beginners"
+              },
+              {
+                "label": "C",
+                "text": "only in good weather"
+              },
+              {
+                "label": "D",
+                "text": "food included"
+              },
+              {
+                "label": "E",
+                "text": "no charge"
+              },
+              {
+                "label": "F",
+                "text": "swimming possible"
+              },
+              {
+                "label": "G",
+                "text": "fully booked today"
+              },
+              {
+                "label": "H",
+                "text": "transport not included"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 14,
+          "order": 3,
+          "type": "MATCHING",
+          "content": {
+            "stem": "local craft tour",
+            "options": [
+              {
+                "label": "A",
+                "text": "all downhill"
+              },
+              {
+                "label": "B",
+                "text": "suitable for beginners"
+              },
+              {
+                "label": "C",
+                "text": "only in good weather"
+              },
+              {
+                "label": "D",
+                "text": "food included"
+              },
+              {
+                "label": "E",
+                "text": "no charge"
+              },
+              {
+                "label": "F",
+                "text": "swimming possible"
+              },
+              {
+                "label": "G",
+                "text": "fully booked today"
+              },
+              {
+                "label": "H",
+                "text": "transport not included"
+              }
+            ]
+          },
+          "correctAnswer": "E"
+        },
+        {
+          "number": 15,
+          "order": 4,
+          "type": "MATCHING",
+          "content": {
+            "stem": "observatory trip",
+            "options": [
+              {
+                "label": "A",
+                "text": "all downhill"
+              },
+              {
+                "label": "B",
+                "text": "suitable for beginners"
+              },
+              {
+                "label": "C",
+                "text": "only in good weather"
+              },
+              {
+                "label": "D",
+                "text": "food included"
+              },
+              {
+                "label": "E",
+                "text": "no charge"
+              },
+              {
+                "label": "F",
+                "text": "swimming possible"
+              },
+              {
+                "label": "G",
+                "text": "fully booked today"
+              },
+              {
+                "label": "H",
+                "text": "transport not included"
+              }
+            ]
+          },
+          "correctAnswer": "F"
+        },
+        {
+          "number": 16,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "horse riding",
+            "options": [
+              {
+                "label": "A",
+                "text": "all downhill"
+              },
+              {
+                "label": "B",
+                "text": "suitable for beginners"
+              },
+              {
+                "label": "C",
+                "text": "only in good weather"
+              },
+              {
+                "label": "D",
+                "text": "food included"
+              },
+              {
+                "label": "E",
+                "text": "no charge"
+              },
+              {
+                "label": "F",
+                "text": "swimming possible"
+              },
+              {
+                "label": "G",
+                "text": "fully booked today"
+              },
+              {
+                "label": "H",
+                "text": "transport not included"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 17,
+          "order": 6,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO things does the speaker say about the attraction called Musical Favourites?",
+            "options": [
+              {
+                "label": "A",
+                "text": "You pay extra for drinks."
+              },
+              {
+                "label": "B",
+                "text": "You must book it in advance."
+              },
+              {
+                "label": "C",
+                "text": "You get a reduction if you buy two tickets."
+              },
+              {
+                "label": "D",
+                "text": "You can meet the performers."
+              },
+              {
+                "label": "E",
+                "text": "You can take part in the show."
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              17,
+              18
+            ]
+          },
+          "correctAnswer": "B",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "number": 18,
+          "order": 7,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 17
+          },
+          "correctAnswer": "D",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "number": 19,
+          "order": 8,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO things does the speaker say about the Castle Feast?",
+            "options": [
+              {
+                "label": "A",
+                "text": "Visitors can dance after the meal."
+              },
+              {
+                "label": "B",
+                "text": "There is a choice of food."
+              },
+              {
+                "label": "C",
+                "text": "Visitors wear historical costume."
+              },
+              {
+                "label": "D",
+                "text": "Knives and forks are not used."
+              },
+              {
+                "label": "E",
+                "text": "The entertainment includes horse races."
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              19,
+              20
+            ]
+          },
+          "correctAnswer": "A",
+          "acceptableAnswers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "number": 20,
+          "order": 9,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 19
+          },
+          "correctAnswer": "D",
+          "acceptableAnswers": [
+            "A",
+            "D"
+          ]
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-50-section-2.m4a"
+      },
+      "order": 1
+    },
+    {
+      "title": "Section 3",
+      "content": "Questions 21–25\nChoose the correct letter, A, B or C.\n\n21 What does Trevor find interesting about the purpose of children's literature?\nA the fact that authors may not realise what values they're teaching\nB the fact that literature can be entertaining and educational at the same time\nC the fact that adults expect children to imitate characters in literature\n\n22 Trevor says the module about the purpose of children's literature made him\nA analyse some of the stories that his niece reads.\nB wonder how far popularity reflects good quality.\nC decide to start writing some children's stories.\n\n23 Stephanie is interested in the Pictures module because\nA she intends to become an illustrator.\nB she can remember beautiful illustrations from her childhood.\nC she believes illustrations are more important than words.\n\n24 Trevor and Stephanie agree that comics\nA are inferior to books.\nB have the potential for being useful.\nC discourage children from using their imagination.\n\n25 With regard to books aimed at only boys or only girls, Trevor was surprised\nA how long the distinction had gone unquestioned.\nB how few books were aimed at both girls and boys.\nC how many children enjoyed books intended for the opposite sex.\n\nQuestions 26–30\nWhat comment is made about each of these stories?\nChoose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.\n\nComments\nA translated into many other languages\nB hard to read\nC inspired a work in a different area of art\nD more popular than the author's other works\nE original title refers to another book\nF started a new genre\nG unlikely topic\n\nStories\n26 Perrault's fairy tales\n27 *The Swiss Family Robinson*\n28 *The Nutcracker and The Mouse King*\n29 *The Lord of the Rings*\n30 *War Horse*",
+      "questions": [
+        {
+          "number": 21,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What does Trevor find interesting about the purpose of children's literature?",
+            "options": [
+              {
+                "label": "A",
+                "text": "the fact that authors may not realise what values they're teaching"
+              },
+              {
+                "label": "B",
+                "text": "the fact that literature can be entertaining and educational at the same time"
+              },
+              {
+                "label": "C",
+                "text": "the fact that adults expect children to imitate characters in literature"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 22,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Trevor says the module about the purpose of children's literature made him",
+            "options": [
+              {
+                "label": "A",
+                "text": "analyse some of the stories that his niece reads."
+              },
+              {
+                "label": "B",
+                "text": "wonder how far popularity reflects good quality."
+              },
+              {
+                "label": "C",
+                "text": "decide to start writing some children's stories."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 23,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Stephanie is interested in the Pictures module because",
+            "options": [
+              {
+                "label": "A",
+                "text": "she intends to become an illustrator."
+              },
+              {
+                "label": "B",
+                "text": "she can remember beautiful illustrations from her childhood."
+              },
+              {
+                "label": "C",
+                "text": "she believes illustrations are more important than words."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 24,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Trevor and Stephanie agree that comics",
+            "options": [
+              {
+                "label": "A",
+                "text": "are inferior to books."
+              },
+              {
+                "label": "B",
+                "text": "have the potential for being useful."
+              },
+              {
+                "label": "C",
+                "text": "discourage children from using their imagination."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 25,
+          "order": 4,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "With regard to books aimed at only boys or only girls, Trevor was surprised",
+            "options": [
+              {
+                "label": "A",
+                "text": "how long the distinction had gone unquestioned."
+              },
+              {
+                "label": "B",
+                "text": "how few books were aimed at both girls and boys."
+              },
+              {
+                "label": "C",
+                "text": "how many children enjoyed books intended for the opposite sex."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 26,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Perrault's fairy tales",
+            "options": [
+              {
+                "label": "A",
+                "text": "translated into many other languages"
+              },
+              {
+                "label": "B",
+                "text": "hard to read"
+              },
+              {
+                "label": "C",
+                "text": "inspired a work in a different area of art"
+              },
+              {
+                "label": "D",
+                "text": "more popular than the author's other works"
+              },
+              {
+                "label": "E",
+                "text": "original title refers to another book"
+              },
+              {
+                "label": "F",
+                "text": "started a new genre"
+              },
+              {
+                "label": "G",
+                "text": "unlikely topic"
+              }
+            ]
+          },
+          "correctAnswer": "F"
+        },
+        {
+          "number": 27,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "The Swiss Family Robinson",
+            "options": [
+              {
+                "label": "A",
+                "text": "translated into many other languages"
+              },
+              {
+                "label": "B",
+                "text": "hard to read"
+              },
+              {
+                "label": "C",
+                "text": "inspired a work in a different area of art"
+              },
+              {
+                "label": "D",
+                "text": "more popular than the author's other works"
+              },
+              {
+                "label": "E",
+                "text": "original title refers to another book"
+              },
+              {
+                "label": "F",
+                "text": "started a new genre"
+              },
+              {
+                "label": "G",
+                "text": "unlikely topic"
+              }
+            ]
+          },
+          "correctAnswer": "E"
+        },
+        {
+          "number": 28,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "The Nutcracker and The Mouse King",
+            "options": [
+              {
+                "label": "A",
+                "text": "translated into many other languages"
+              },
+              {
+                "label": "B",
+                "text": "hard to read"
+              },
+              {
+                "label": "C",
+                "text": "inspired a work in a different area of art"
+              },
+              {
+                "label": "D",
+                "text": "more popular than the author's other works"
+              },
+              {
+                "label": "E",
+                "text": "original title refers to another book"
+              },
+              {
+                "label": "F",
+                "text": "started a new genre"
+              },
+              {
+                "label": "G",
+                "text": "unlikely topic"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 29,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "The Lord of the Rings",
+            "options": [
+              {
+                "label": "A",
+                "text": "translated into many other languages"
+              },
+              {
+                "label": "B",
+                "text": "hard to read"
+              },
+              {
+                "label": "C",
+                "text": "inspired a work in a different area of art"
+              },
+              {
+                "label": "D",
+                "text": "more popular than the author's other works"
+              },
+              {
+                "label": "E",
+                "text": "original title refers to another book"
+              },
+              {
+                "label": "F",
+                "text": "started a new genre"
+              },
+              {
+                "label": "G",
+                "text": "unlikely topic"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 30,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "War Horse",
+            "options": [
+              {
+                "label": "A",
+                "text": "translated into many other languages"
+              },
+              {
+                "label": "B",
+                "text": "hard to read"
+              },
+              {
+                "label": "C",
+                "text": "inspired a work in a different area of art"
+              },
+              {
+                "label": "D",
+                "text": "more popular than the author's other works"
+              },
+              {
+                "label": "E",
+                "text": "original title refers to another book"
+              },
+              {
+                "label": "F",
+                "text": "started a new genre"
+              },
+              {
+                "label": "G",
+                "text": "unlikely topic"
+              }
+            ]
+          },
+          "correctAnswer": "G"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-50-section-3.m4a"
+      },
+      "order": 2
+    },
+    {
+      "title": "Section 4",
+      "content": "Questions 31–40\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]The hunt for sunken settlements and ancient shipwrecks[[/ntitle]]\n\nATLIT-YAM\n[[b0]]was a village on coast of eastern Mediterranean\n[[b0]]thrived until about 7,000 BC\n[[b0]]stone homes had a courtyard\n[[b0]]had a semicircle of large stones round a 31 ...............\n[[b0]]cause of destruction unknown – now under the sea\n[[b0]]biggest settlement from the prehistoric period found on the seabed\n[[b0]]research carried out into structures, 32 ............... and human remains\n\nTRADITIONAL AUTONOMOUS UNDERWATER VEHICLES (AUVs)\n[[b0]]used in the oil industry, e.g. to make 33 ...............\n[[b0]]problems: they were expensive and 34 ...............\n\nLATEST AUVs\n[[b0]]much easier to use, relatively cheap, sophisticated\nTests:\n[[b0]]Marzamemi, Sicily: found ancient Roman ships carrying architectural elements made of 35 ...............\nUnderwater internet:\n[[b0]]36 ............... is used for short distance communication, acoustic waves for long distance\n[[b0]]plans for communication with researchers by satellite\n[[b0]]AUV can send data to another AUV that has better 37 ............... , for example\nPlanned research in Gulf of Baratti:\n[[b0]]to find out more about wrecks of ancient Roman ships, including\n[[b1]]– one carrying 38 ............... supplies; tablets may have been used for cleaning the 39 ...............\n[[b1]]– others carrying containers of olive oil or 40 ...............\n[[/box]]",
+      "questions": [
+        {
+          "number": 31,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "had a semicircle of large stones round a ________",
+            "blank": true
+          },
+          "correctAnswer": "spring"
+        },
+        {
+          "number": 32,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "research carried out into structures, ________ and human remains",
+            "blank": true
+          },
+          "correctAnswer": "tools"
+        },
+        {
+          "number": 33,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "used in the oil industry, e.g. to make ________",
+            "blank": true
+          },
+          "correctAnswer": "maps"
+        },
+        {
+          "number": 34,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "problems: they were expensive and ________",
+            "blank": true
+          },
+          "correctAnswer": "heavy"
+        },
+        {
+          "number": 35,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "carrying architectural elements made of ________",
+            "blank": true
+          },
+          "correctAnswer": "marble"
+        },
+        {
+          "number": 36,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "________ is used for short distance communication, acoustic waves for long distance",
+            "blank": true
+          },
+          "correctAnswer": "light"
+        },
+        {
+          "number": 37,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "AUV can send data to another AUV that has better ________ , for example",
+            "blank": true
+          },
+          "correctAnswer": "camera(s)",
+          "acceptableAnswers": [
+            "camera",
+            "cameras"
+          ]
+        },
+        {
+          "number": 38,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "one carrying ________ supplies",
+            "blank": true
+          },
+          "correctAnswer": "medical"
+        },
+        {
+          "number": 39,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "tablets may have been used for cleaning the ________",
+            "blank": true
+          },
+          "correctAnswer": "eyes"
+        },
+        {
+          "number": 40,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "others carrying containers of olive oil or ________",
+            "blank": true
+          },
+          "correctAnswer": "wine"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-50-section-4.m4a"
+      },
+      "order": 3
+    }
+  ]
+}

@@ -417,3 +417,76 @@ ws-34          : THIẾU KEYS -> tự soạn toàn bộ 58 câu (quy tắc at/in
   Không upload R2 lại (đã đủ, public URL HTTP 206).
 - Script: scripts/_tmp-fix-attach-c12-c16-c17-audio.ts --persist
 - Kiểm tra: mediaCount=4 và sectionAudio đủ 4 path cho cả 10 slug; R2 present 40/40.
+
+
+----------------------------------------------------
+[2026-11-27] Bộ Cambridge IELTS 13 (git ignore/Bộ Cambridge IELTS 13 PDF + Audio_ Ha English) — IELTS Academic
+----------------------------------------------------
+Tổng số đề đã import: 8 đề (Test 43–46: 4 Listening + 4 Reading), trạng thái DRAFT.
+Tất cả đều đủ 40 câu hỏi chuẩn IELTS, 0 lỗi schema, 320/320 đáp án khớp Answer Keys chính thức trong sách (trang 118–125).
+
+1. LISTENING (Tests 1–4 → test-43..46-listening):
+- Audio:
+  + Nguồn có 15/16 file MP3 (CD1Track_01..07 và CD2Track_01..08), thiếu track CD1Track_08 (Test 2 / test-44-listening Section 4).
+  + THIẾU AUDIO: `test-44-section-4.mp3` (Test 2 Section 4) -> đã tạo file silence MP3 5 giây làm placeholder tại `public/uploads/audio/test-44-section-4.mp3` để giữ nguyên cấu trúc 40 câu hỏi và không bị lỗi load audio trên web.
+  + Đã upload toàn bộ 16 file audio lên Cloudflare R2 (`uploads/audio/test-{43..46}-section-{1..4}.mp3`) và gắn 4 MediaAsset AUDIO + `meta.audioUrl` cho từng đề.
+- Ảnh Map / Plan:
+  + Test 1 (test-43-listening) Section 2 Q14–20: bản đồ `Proposed traffic changes in Granford` (A–I) đã cắt từ trang 13, lọc sạch watermark/stamp và upload lên R2 tại `/uploads/images/test-43-map.png`.
+
+2. READING (Tests 1–4 → test-43..46-reading):
+- Trích xuất OCR local bằng Windows Media OCR (`docs/cambridge_13_split/Cambridge_13_Lines_OCR.txt`), đối chiếu ảnh trang PNG gốc và làm sạch hoàn toàn watermark `ielts-share.com` / `guixue.com` / `400-6236-898`.
+- Keys: 100% đối chiếu khớp Answer Keys trang 118–125 qua `scripts/verify_cambridge_13.py`.
+- Kiểm tra schema & UI parser: `npx tsx scripts/validate_cambridge_13.ts` (0 errors).
+- Persist DB: `npx tsx scripts/upsert-tests-from-json.ts --only "test-43,test-44,test-45,test-46" --status DRAFT` (ok=8, fail=0).
+
+----------------------------------------------------
+[2026-12-02] FIX AUDIO ATTACH — Cambridge IELTS 18 Listening (test-31..34) + đối chiếu pack _LOCAL
+----------------------------------------------------
+- Đối chiếu `_LOCAL_cambridge_packs_DO_NOT_DEPLOY` (Cam 11–18): mỗi bộ 16 file audio,
+  riêng bộ Cam 13 chỉ 15 file (CD1Track_01..07 + CD2Track_01..08) -> track CD1Track_08
+  (test-44-listening Section 4) KHÔNG có ngay cả trong pack, vẫn thiếu audio gốc.
+- Cam 18 Listening (test-31..34 = Cam 18 Test 1–4): file local 16/16 + R2 đủ (HEAD 200),
+  section meta.audioUrl đúng, nhưng DB media=0 và JSON thiếu audioFiles.
+  Đã bổ sung: 4 MediaAsset AUDIO cho mỗi slug (tổng 16) + audioFiles vào
+  data/tests/test-{31,32,33,34}-listening.json, giữ nguyên trạng thái DRAFT.
+- Script: scripts/_tmp-fix-attach-c18-audio.ts --persist (dry-run trước, verify lại:
+  mediaCount=4/slug, validate_cambridge_18.ts 0 errors).
+- THIẾU AUDIO còn lại: test-44-section-4.mp3 vẫn placeholder silence 5s (20KB), giữ nguyên
+  chờ file gốc CD1Track_08 (chủ đề quyết định 2026-12-02). test-32 map layout
+  (Q15–20 markdown image) chưa đổi trong đợt này.
+
+----------------------------------------------------
+[2026-12-02] XOÁ ĐỀ — test-44-listening (Cam 13 Test 2 Listening) thiếu audio Section 4
+----------------------------------------------------
+- Lý do: Section 4 (Q31–40) thiếu audio gốc CD1Track_08 (pack _LOCAL chỉ 15/16 file),
+  placeholder silence 5s (20KB) không dùng được.
+- Đã xoá khỏi DB + data/tests/test-44-listening.json (0 attempts, 0 classAssignments,
+  kiểm tra trước khi xoá). Đề test-44-reading giữ nguyên.
+- File audio local + R2 (test-44-section-{1..4}.mp3) GIỮ LẠI để tái import khi có audio gốc.
+
+----------------------------------------------------
+[2026-12-02] Bộ Cambridge IELTS 14 (_LOCAL_cambridge_packs_DO_NOT_DEPLOY/Bộ Cambridge IELTS 14 PDF + Audio_ Ha English) — IELTS Academic
+----------------------------------------------------
+Tổng số đề đã import: 16 đề (Test 47–50 / `test-47`..`test-50`: 4 Listening + 4 Reading + 4 Writing + 4 Speaking), trạng thái `PUBLISHED`.
+- Audio (không thiếu file):
+  + Nguồn pack đủ 16/16 track (tệp nguồn ghi đuôi `.mp3` nhưng container thực tế là MP4/M4A HE-AAC `ftypM4A `). Đã remux/chuẩn hoá thành `.m4a` tại `public/uploads/audio/test-{47..50}-section-{1..4}.m4a` và kiểm tra decode bằng `ffmpeg`.
+  + Lưu ý kỹ thuật đã xử lý: track `C14T2S4` trong pack bị nối thêm `C14T3S1` sau mốc `515.39s`; đã cắt đúng phần Test 2 Section 4 (`00:08:34.02`, `4,158,847 B`) vào `test-48-section-4.m4a`.
+  + Đã upload 16/16 audio + 1 map + 4 Writing Task 1 lên R2 và gắn đủ 4 MediaAsset `AUDIO` + `meta.audioUrl` cho từng đề Listening.
+- Ảnh Map / Writing Task 1:
+  + `test-48-listening` Part 2 Q15–20 (map): `public/uploads/images/test-48-map.png`
+  + Writing Task 1 (`test-47..50-writing`): `public/uploads/writing/test-{47..50}-writing-task1.png`
+- Keys & Kiểm tra:
+  + 320/320 đáp án L+R khớp Answer Key trang 91–98; `npx tsx --tsconfig scripts/tsconfig.render.json scripts/validate_c14_c15.ts --remote` xác thực 100% Zod schema, HTML left-right contract, Neon DB `PUBLISHED`, và R2 HTTP 200.
+
+----------------------------------------------------
+[2026-12-02] Bộ Cambridge IELTS 15 (_LOCAL_cambridge_packs_DO_NOT_DEPLOY/Bộ Cambridge IELTS 15 PDF + Audio_ Ha English) — IELTS Academic
+----------------------------------------------------
+Tổng số đề đã import: 16 đề (Test 51–54 / `test-51`..`test-54`: 4 Listening + 4 Reading + 4 Writing + 4 Speaking), trạng thái `PUBLISHED`.
+- Audio (không thiếu file):
+  + Nguồn pack đủ 16/16 file `.m4a`, đã lưu tại `public/uploads/audio/test-{51..54}-section-{1..4}.m4a`, kiểm tra decode bằng `ffmpeg` không lỗi, upload R2 (HTTP 200) và gắn 4 MediaAsset `AUDIO` + `meta.audioUrl` cho từng đề Listening.
+- Ảnh Map / Writing Task 1:
+  + `test-52-listening` Part 2 Q15–20 (map): `public/uploads/images/test-52-map.png`
+  + `test-54-listening` Part 2 Q15–20 (map): `public/uploads/images/test-54-map.png`
+  + Writing Task 1 (`test-51..54-writing`): `public/uploads/writing/test-{51..54}-writing-task1.png`
+- Keys & Kiểm tra:
+  + 320/320 đáp án L+R khớp Answer Key trang 120–127; `npx tsx --tsconfig scripts/tsconfig.render.json scripts/validate_c14_c15.ts --remote` xác thực 100% Zod schema, HTML left-right contract, Neon DB `PUBLISHED`, và R2 HTTP 200.

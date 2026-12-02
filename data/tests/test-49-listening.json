@@ -1,0 +1,819 @@
+{
+  "title": "Test 49.C14.03 - Listening",
+  "slug": "test-49-listening",
+  "skill": "LISTENING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 40,
+  "tags": [
+    "#IELTS Academic",
+    "#Listening",
+    "#Cambridge 14"
+  ],
+  "description": "IELTS 14 Academic Practice Test 3 - Listening",
+  "audioFiles": [
+    "/uploads/audio/test-49-section-1.m4a",
+    "/uploads/audio/test-49-section-2.m4a",
+    "/uploads/audio/test-49-section-3.m4a",
+    "/uploads/audio/test-49-section-4.m4a"
+  ],
+  "parts": [
+    {
+      "title": "Section 1",
+      "content": "Questions 1–10\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]Flanders Conference Hotel[[/ntitle]]\n\n*Example*\nCustomer Services Manager: *Angela*\n\nDate available\n[[b0]]weekend beginning February 4th\n\nConference facilities\n[[b0]]the 1 ............... room for talks\n(projector and 2 ............... available)\n[[b0]]area for coffee and an 3 ...............\n[[b0]]free 4 ............... throughout\n[[b0]]a standard buffet lunch costs $ 5 ............... per head\n\nAccommodation\n[[b0]]Rooms will cost $ 6 ............... including breakfast.\n\nOther facilities\n[[b0]]The hotel also has a spa and rooftop 7 ............... .\n[[b0]]There's a free shuttle service to the 8 ............... .\n\nLocation\n[[b0]]Wilby Street (quite near the 9 ............... )\n[[b0]]near to restaurants and many 10 ...............\n[[/box]]",
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "the ________ room for talks",
+            "blank": true
+          },
+          "correctAnswer": "Tesla"
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "projector and ________ available",
+            "blank": true
+          },
+          "correctAnswer": "microphone"
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "area for coffee and an ________",
+            "blank": true
+          },
+          "correctAnswer": "exhibition"
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "free ________ throughout",
+            "blank": true
+          },
+          "correctAnswer": "wifi",
+          "acceptableAnswers": [
+            "wifi",
+            "wi-fi"
+          ]
+        },
+        {
+          "number": 5,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "a standard buffet lunch costs $ ________ per head",
+            "blank": true
+          },
+          "correctAnswer": "45",
+          "acceptableAnswers": [
+            "45",
+            "forty-five",
+            "forty five"
+          ]
+        },
+        {
+          "number": 6,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Rooms will cost $ ________ including breakfast.",
+            "blank": true
+          },
+          "correctAnswer": "135",
+          "acceptableAnswers": [
+            "135"
+          ]
+        },
+        {
+          "number": 7,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "The hotel also has a spa and rooftop ________ .",
+            "blank": true
+          },
+          "correctAnswer": "pool"
+        },
+        {
+          "number": 8,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "There's a free shuttle service to the ________ .",
+            "blank": true
+          },
+          "correctAnswer": "airport"
+        },
+        {
+          "number": 9,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Wilby Street (quite near the ________ )",
+            "blank": true
+          },
+          "correctAnswer": "sea"
+        },
+        {
+          "number": 10,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "near to restaurants and many ________",
+            "blank": true
+          },
+          "correctAnswer": "clubs"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-49-section-1.m4a"
+      },
+      "order": 0
+    },
+    {
+      "title": "Section 2",
+      "content": "Questions 11 and 12\nChoose TWO letters, A–E.\nWhich TWO activities that volunteers do are mentioned?\nA decorating\nB cleaning\nC delivering meals\nD shopping\nE childcare\n\nQuestions 13 and 14\nChoose TWO letters, A–E.\nWhich TWO ways that volunteers can benefit from volunteering are mentioned?\nA learning how to be part of a team\nB having a sense of purpose\nC realising how lucky they are\nD improved ability at time management\nE boosting their employment prospects\n\nQuestions 15–20\nWhat has each of the following volunteers helped someone to do?\nChoose SIX answers from the box and write the correct letter, A–G, next to Questions 15–20.\n\nWhat volunteers have helped people to do\nA overcome physical difficulties\nB rediscover skills not used for a long time\nC improve their communication skills\nD solve problems independently\nE escape isolation\nF remember past times\nG start a new hobby\n\nVolunteers\n15 Habib\n16 Consuela\n17 Minh\n18 Tanya\n19 Alexei\n20 Juba",
+      "questions": [
+        {
+          "number": 11,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO activities that volunteers do are mentioned?",
+            "options": [
+              {
+                "label": "A",
+                "text": "decorating"
+              },
+              {
+                "label": "B",
+                "text": "cleaning"
+              },
+              {
+                "label": "C",
+                "text": "delivering meals"
+              },
+              {
+                "label": "D",
+                "text": "shopping"
+              },
+              {
+                "label": "E",
+                "text": "childcare"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              11,
+              12
+            ]
+          },
+          "correctAnswer": "A",
+          "acceptableAnswers": [
+            "A",
+            "E"
+          ]
+        },
+        {
+          "number": 12,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 11
+          },
+          "correctAnswer": "E",
+          "acceptableAnswers": [
+            "A",
+            "E"
+          ]
+        },
+        {
+          "number": 13,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO ways that volunteers can benefit from volunteering are mentioned?",
+            "options": [
+              {
+                "label": "A",
+                "text": "learning how to be part of a team"
+              },
+              {
+                "label": "B",
+                "text": "having a sense of purpose"
+              },
+              {
+                "label": "C",
+                "text": "realising how lucky they are"
+              },
+              {
+                "label": "D",
+                "text": "improved ability at time management"
+              },
+              {
+                "label": "E",
+                "text": "boosting their employment prospects"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              13,
+              14
+            ]
+          },
+          "correctAnswer": "B",
+          "acceptableAnswers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "number": 14,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 13
+          },
+          "correctAnswer": "E",
+          "acceptableAnswers": [
+            "B",
+            "E"
+          ]
+        },
+        {
+          "number": 15,
+          "order": 4,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Habib",
+            "options": [
+              {
+                "label": "A",
+                "text": "overcome physical difficulties"
+              },
+              {
+                "label": "B",
+                "text": "rediscover skills not used for a long time"
+              },
+              {
+                "label": "C",
+                "text": "improve their communication skills"
+              },
+              {
+                "label": "D",
+                "text": "solve problems independently"
+              },
+              {
+                "label": "E",
+                "text": "escape isolation"
+              },
+              {
+                "label": "F",
+                "text": "remember past times"
+              },
+              {
+                "label": "G",
+                "text": "start a new hobby"
+              }
+            ]
+          },
+          "correctAnswer": "F"
+        },
+        {
+          "number": 16,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Consuela",
+            "options": [
+              {
+                "label": "A",
+                "text": "overcome physical difficulties"
+              },
+              {
+                "label": "B",
+                "text": "rediscover skills not used for a long time"
+              },
+              {
+                "label": "C",
+                "text": "improve their communication skills"
+              },
+              {
+                "label": "D",
+                "text": "solve problems independently"
+              },
+              {
+                "label": "E",
+                "text": "escape isolation"
+              },
+              {
+                "label": "F",
+                "text": "remember past times"
+              },
+              {
+                "label": "G",
+                "text": "start a new hobby"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 17,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Minh",
+            "options": [
+              {
+                "label": "A",
+                "text": "overcome physical difficulties"
+              },
+              {
+                "label": "B",
+                "text": "rediscover skills not used for a long time"
+              },
+              {
+                "label": "C",
+                "text": "improve their communication skills"
+              },
+              {
+                "label": "D",
+                "text": "solve problems independently"
+              },
+              {
+                "label": "E",
+                "text": "escape isolation"
+              },
+              {
+                "label": "F",
+                "text": "remember past times"
+              },
+              {
+                "label": "G",
+                "text": "start a new hobby"
+              }
+            ]
+          },
+          "correctAnswer": "E"
+        },
+        {
+          "number": 18,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Tanya",
+            "options": [
+              {
+                "label": "A",
+                "text": "overcome physical difficulties"
+              },
+              {
+                "label": "B",
+                "text": "rediscover skills not used for a long time"
+              },
+              {
+                "label": "C",
+                "text": "improve their communication skills"
+              },
+              {
+                "label": "D",
+                "text": "solve problems independently"
+              },
+              {
+                "label": "E",
+                "text": "escape isolation"
+              },
+              {
+                "label": "F",
+                "text": "remember past times"
+              },
+              {
+                "label": "G",
+                "text": "start a new hobby"
+              }
+            ]
+          },
+          "correctAnswer": "G"
+        },
+        {
+          "number": 19,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Alexei",
+            "options": [
+              {
+                "label": "A",
+                "text": "overcome physical difficulties"
+              },
+              {
+                "label": "B",
+                "text": "rediscover skills not used for a long time"
+              },
+              {
+                "label": "C",
+                "text": "improve their communication skills"
+              },
+              {
+                "label": "D",
+                "text": "solve problems independently"
+              },
+              {
+                "label": "E",
+                "text": "escape isolation"
+              },
+              {
+                "label": "F",
+                "text": "remember past times"
+              },
+              {
+                "label": "G",
+                "text": "start a new hobby"
+              }
+            ]
+          },
+          "correctAnswer": "D"
+        },
+        {
+          "number": 20,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Juba",
+            "options": [
+              {
+                "label": "A",
+                "text": "overcome physical difficulties"
+              },
+              {
+                "label": "B",
+                "text": "rediscover skills not used for a long time"
+              },
+              {
+                "label": "C",
+                "text": "improve their communication skills"
+              },
+              {
+                "label": "D",
+                "text": "solve problems independently"
+              },
+              {
+                "label": "E",
+                "text": "escape isolation"
+              },
+              {
+                "label": "F",
+                "text": "remember past times"
+              },
+              {
+                "label": "G",
+                "text": "start a new hobby"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-49-section-2.m4a"
+      },
+      "order": 1
+    },
+    {
+      "title": "Section 3",
+      "content": "Questions 21–26\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]Background on school marching band[[/ntitle]]\n\nIt consists of around 21 ............... students.\nIt is due to play in a 22 ............... band competition.\nIt has been invited to play in the town's 23 ............... .\nThey have listened to a talk by a 24 ............... .\nJoe will discuss a 25 ............... with the band.\nJoe hopes the band will attend a 26 ............... next month.\n[[/box]]\n\nQuestions 27–30\nWhat problem does Joe mention in connection with each of the following band members?\nChoose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.\n\nProblems\nA makes a lot of mistakes in rehearsals\nB keeps making unhelpful suggestions\nC has difficulty with rhythm\nD misses too many rehearsals\nE has a health problem\nF doesn't mix with other students\n\nBand members\n27 flautist\n28 trumpeter\n29 trombonist\n30 percussionist",
+      "questions": [
+        {
+          "number": 21,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "It consists of around ________ students.",
+            "blank": true
+          },
+          "correctAnswer": "50",
+          "acceptableAnswers": [
+            "50",
+            "fifty"
+          ]
+        },
+        {
+          "number": 22,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "It is due to play in a ________ band competition.",
+            "blank": true
+          },
+          "correctAnswer": "regional"
+        },
+        {
+          "number": 23,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "It has been invited to play in the town's ________ .",
+            "blank": true
+          },
+          "correctAnswer": "carnival"
+        },
+        {
+          "number": 24,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "They have listened to a talk by a ________ .",
+            "blank": true
+          },
+          "correctAnswer": "drummer"
+        },
+        {
+          "number": 25,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Joe will discuss a ________ with the band.",
+            "blank": true
+          },
+          "correctAnswer": "film"
+        },
+        {
+          "number": 26,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Joe hopes the band will attend a ________ next month.",
+            "blank": true
+          },
+          "correctAnswer": "parade"
+        },
+        {
+          "number": 27,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "flautist",
+            "options": [
+              {
+                "label": "A",
+                "text": "makes a lot of mistakes in rehearsals"
+              },
+              {
+                "label": "B",
+                "text": "keeps making unhelpful suggestions"
+              },
+              {
+                "label": "C",
+                "text": "has difficulty with rhythm"
+              },
+              {
+                "label": "D",
+                "text": "misses too many rehearsals"
+              },
+              {
+                "label": "E",
+                "text": "has a health problem"
+              },
+              {
+                "label": "F",
+                "text": "doesn't mix with other students"
+              }
+            ]
+          },
+          "correctAnswer": "D"
+        },
+        {
+          "number": 28,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "trumpeter",
+            "options": [
+              {
+                "label": "A",
+                "text": "makes a lot of mistakes in rehearsals"
+              },
+              {
+                "label": "B",
+                "text": "keeps making unhelpful suggestions"
+              },
+              {
+                "label": "C",
+                "text": "has difficulty with rhythm"
+              },
+              {
+                "label": "D",
+                "text": "misses too many rehearsals"
+              },
+              {
+                "label": "E",
+                "text": "has a health problem"
+              },
+              {
+                "label": "F",
+                "text": "doesn't mix with other students"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 29,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "trombonist",
+            "options": [
+              {
+                "label": "A",
+                "text": "makes a lot of mistakes in rehearsals"
+              },
+              {
+                "label": "B",
+                "text": "keeps making unhelpful suggestions"
+              },
+              {
+                "label": "C",
+                "text": "has difficulty with rhythm"
+              },
+              {
+                "label": "D",
+                "text": "misses too many rehearsals"
+              },
+              {
+                "label": "E",
+                "text": "has a health problem"
+              },
+              {
+                "label": "F",
+                "text": "doesn't mix with other students"
+              }
+            ]
+          },
+          "correctAnswer": "E"
+        },
+        {
+          "number": 30,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "percussionist",
+            "options": [
+              {
+                "label": "A",
+                "text": "makes a lot of mistakes in rehearsals"
+              },
+              {
+                "label": "B",
+                "text": "keeps making unhelpful suggestions"
+              },
+              {
+                "label": "C",
+                "text": "has difficulty with rhythm"
+              },
+              {
+                "label": "D",
+                "text": "misses too many rehearsals"
+              },
+              {
+                "label": "E",
+                "text": "has a health problem"
+              },
+              {
+                "label": "F",
+                "text": "doesn't mix with other students"
+              }
+            ]
+          },
+          "correctAnswer": "F"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-49-section-3.m4a"
+      },
+      "order": 2
+    },
+    {
+      "title": "Section 4",
+      "content": "Questions 31–40\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]Concerts in university arts festival[[/ntitle]]\n\nConcert 1\n[[b0]]Australian composer: Liza Lim\n[[b0]]studied piano and 31 ............... before turning to composition\n[[b0]]performers and festivals around the world have given her a lot of commissions\n[[b0]]compositions show a great deal of 32 ............... and are drawn from various cultural sources\n[[b0]]her music is very expressive and also 33 ...............\n[[b0]]festival will include her 34 ............... called *The Oresteia*\n[[b0]]Lim described the sounds in *The Oresteia* as 35 ...............\n[[b0]]British composers: Ralph Vaughan Williams, Frederick Delius\n\nConcert 2\n[[b0]]British composers: Benjamin Britten, Judith Weir\n[[b0]]Australian composer: Ross Edwards\n[[b0]]festival will include *The Tower of Remoteness*, inspired by nature\n[[b0]]*The Tower of Remoteness* is performed by piano and 36 ...............\n[[b0]]compositions include music for children\n[[b0]]celebrates Australia's cultural 37 ...............\n\nConcert 3\n[[b0]]Australian composer: Carl Vine\n[[b0]]played cornet then piano\n[[b0]]studied 38 ............... before studying music\n[[b0]]worked in Sydney as a pianist and composer\n[[b0]]became well known as composer of music for 39 ...............\n[[b0]]festival will include his music for the 1996 40 ...............\n[[b0]]British composers: Edward Elgar, Thomas Adès\n[[/box]]",
+      "questions": [
+        {
+          "number": 31,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "studied piano and ________ before turning to composition",
+            "blank": true
+          },
+          "correctAnswer": "violin"
+        },
+        {
+          "number": 32,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "compositions show a great deal of ________ and are drawn from various cultural sources",
+            "blank": true
+          },
+          "correctAnswer": "energy"
+        },
+        {
+          "number": 33,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "her music is very expressive and also ________",
+            "blank": true
+          },
+          "correctAnswer": "complex"
+        },
+        {
+          "number": 34,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "festival will include her ________ called The Oresteia",
+            "blank": true
+          },
+          "correctAnswer": "opera"
+        },
+        {
+          "number": 35,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Lim described the sounds in The Oresteia as ________",
+            "blank": true
+          },
+          "correctAnswer": "disturbing"
+        },
+        {
+          "number": 36,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "The Tower of Remoteness is performed by piano and ________",
+            "blank": true
+          },
+          "correctAnswer": "clarinet"
+        },
+        {
+          "number": 37,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "celebrates Australia's cultural ________",
+            "blank": true
+          },
+          "correctAnswer": "diversity"
+        },
+        {
+          "number": 38,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "studied ________ before studying music",
+            "blank": true
+          },
+          "correctAnswer": "physics"
+        },
+        {
+          "number": 39,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "became well known as composer of music for ________",
+            "blank": true
+          },
+          "correctAnswer": "dance"
+        },
+        {
+          "number": 40,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "festival will include his music for the 1996 ________",
+            "blank": true
+          },
+          "correctAnswer": "Olympics"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-49-section-4.m4a"
+      },
+      "order": 3
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "title": "Test 50.C14.04 - Speaking",
+  "slug": "test-50-speaking",
+  "skill": "SPEAKING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 15,
+  "tags": [
+    "#IELTS Academic",
+    "#Speaking",
+    "#Cambridge 14"
+  ],
+  "description": "IELTS Academic Speaking practice test 50 (Part 1 · Part 2 · Part 3).",
+  "parts": [
+    {
+      "title": "Part 1",
+      "order": 0,
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you like the neighbourhood you live in? [Why/Why not?]",
+            "topic": "Your neighbourhood",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What do you do in your neighbourhood in your free time? [Why/Why not?]",
+            "topic": "Your neighbourhood",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What new things would you like to have in your neighbourhood? [Why/Why not?]",
+            "topic": "Your neighbourhood",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Would you like to live in another neighbourhood in your town or city? [Why/Why not?]",
+            "topic": "Your neighbourhood",
+            "speakingPart": 1
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "order": 1,
+      "questions": [
+        {
+          "number": 5,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Describe a website you have bought something from.\n\nYou should say:\n• what the website is\n• what you bought from this website\n• how satisfied you were with what you bought\nand explain what you liked and disliked about using this website.",
+            "speakingPart": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "order": 2,
+      "questions": [
+        {
+          "number": 6,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What kinds of things do people in your country often buy from online shops?",
+            "topic": "Shopping online",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 7,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why has online shopping become so popular in many countries?",
+            "topic": "Shopping online",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 8,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What are some possible disadvantages of buying things from online shops?",
+            "topic": "Shopping online",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 9,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you agree that the prices of all goods should be lower on internet shopping sites than in shops?",
+            "topic": "Online retail businesses",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 10,
+          "order": 4,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Will large shopping malls continue to be popular, despite the growth of internet shopping?",
+            "topic": "Online retail businesses",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 11,
+          "order": 5,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you think that some businesses (e.g. banks and travel agents) will only operate online in the future?",
+            "topic": "Online retail businesses",
+            "speakingPart": 3
+          }
+        }
+      ]
+    }
+  ]
+}

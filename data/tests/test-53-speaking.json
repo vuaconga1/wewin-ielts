@@ -1,0 +1,142 @@
+{
+  "title": "Test 53.C15.03 - Speaking",
+  "slug": "test-53-speaking",
+  "skill": "SPEAKING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 15,
+  "tags": [
+    "#IELTS Academic",
+    "#Speaking",
+    "#Cambridge 15"
+  ],
+  "description": "IELTS Academic Speaking practice test 53 (Part 1 · Part 2 · Part 3).",
+  "parts": [
+    {
+      "title": "Part 1",
+      "order": 0,
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Did you learn to swim when you were a child? [Why/Why not?]",
+            "topic": "Swimming",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "How often do you go swimming now? [Why/Why not?]",
+            "topic": "Swimming",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What places are there for swimming where you live? [Why?]",
+            "topic": "Swimming",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you think it would be more enjoyable to go swimming outdoors or at an indoor pool? [Why?]",
+            "topic": "Swimming",
+            "speakingPart": 1
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "order": 1,
+      "questions": [
+        {
+          "number": 5,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Describe a famous business person that you know about.\n\nYou should say:\n• who this person is\n• what kind of business this person is involved in\n• what you know about this business person\nand explain what you think of this business person.",
+            "speakingPart": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "order": 2,
+      "questions": [
+        {
+          "number": 6,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What kinds of people are most famous in your country today?",
+            "topic": "Famous people today",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 7,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why are there so many stories about famous people in the news?",
+            "topic": "Famous people today",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 8,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you agree or disagree that many young people today want to be famous?",
+            "topic": "Famous people today",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 9,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you think it is easy for famous people to earn a lot of money?",
+            "topic": "Advantages of being famous",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 10,
+          "order": 4,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why might famous people enjoy having fans?",
+            "topic": "Advantages of being famous",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 11,
+          "order": 5,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "In what ways could famous people use their influence to do good things in the world?",
+            "topic": "Advantages of being famous",
+            "speakingPart": 3
+          }
+        }
+      ]
+    }
+  ]
+}

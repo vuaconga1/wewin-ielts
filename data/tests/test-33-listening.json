@@ -907,5 +907,11 @@
   ],
   "examType": "ACADEMIC",
   "sourceFolder": "Cambridge 18.pdf",
-  "savedAt": "2026-11-17T08:22:48.056136+00:00"
+  "savedAt": "2026-11-17T08:22:48.056136+00:00",
+  "audioFiles": [
+    "/uploads/audio/test-33-section-1.mp3",
+    "/uploads/audio/test-33-section-2.mp3",
+    "/uploads/audio/test-33-section-3.mp3",
+    "/uploads/audio/test-33-section-4.mp3"
+  ]
 }

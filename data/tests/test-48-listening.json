@@ -1,0 +1,807 @@
+{
+  "title": "Test 48.C14.02 - Listening",
+  "slug": "test-48-listening",
+  "skill": "LISTENING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 40,
+  "tags": [
+    "#IELTS Academic",
+    "#Listening",
+    "#Cambridge 14"
+  ],
+  "description": "IELTS 14 Academic Practice Test 2 - Listening",
+  "audioFiles": [
+    "/uploads/audio/test-48-section-1.m4a",
+    "/uploads/audio/test-48-section-2.m4a",
+    "/uploads/audio/test-48-section-3.m4a",
+    "/uploads/audio/test-48-section-4.m4a"
+  ],
+  "parts": [
+    {
+      "title": "Section 1",
+      "content": "Questions 1–10\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]TOTAL HEALTH CLINIC[[/ntitle]]\n\n**PATIENT DETAILS**\n**Personal information**\n*Example*\nName: Julie Anne *Garcia*\nContact phone: 1 ...............\nDate of birth: 2 ............... , 1992\nOccupation: works as a 3 ...............\nInsurance company: 4 ............... Life Insurance\n\n**Details of the problem**\nType of problem: pain in her left 5 ...............\nWhen it began: 6 ............... ago\nAction already taken: has taken painkillers and applied ice\n\n**Other information**\nSports played:\n[[b0]]belongs to a 7 ............... club\n[[b0]]goes 8 ............... regularly\nMedical history:\n[[b0]]injured her 9 ............... last year\n[[b0]]no allergies\n[[b0]]no regular medication apart from 10 ...............\n[[/box]]",
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Contact phone: ________",
+            "blank": true
+          },
+          "correctAnswer": "219 442 9785",
+          "acceptableAnswers": [
+            "219 442 9785",
+            "2194429785"
+          ]
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Date of birth: ________ , 1992",
+            "blank": true
+          },
+          "correctAnswer": "10(th) October",
+          "acceptableAnswers": [
+            "10 October",
+            "10th October",
+            "October 10",
+            "October 10th"
+          ]
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "works as a ________",
+            "blank": true
+          },
+          "correctAnswer": "manager"
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Insurance company: ________ Life Insurance",
+            "blank": true
+          },
+          "correctAnswer": "Cawley"
+        },
+        {
+          "number": 5,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "pain in her left ________",
+            "blank": true
+          },
+          "correctAnswer": "knee"
+        },
+        {
+          "number": 6,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "When it began: ________ ago",
+            "blank": true
+          },
+          "correctAnswer": "3 weeks",
+          "acceptableAnswers": [
+            "3 weeks",
+            "three weeks"
+          ]
+        },
+        {
+          "number": 7,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "belongs to a ________ club",
+            "blank": true
+          },
+          "correctAnswer": "tennis"
+        },
+        {
+          "number": 8,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "goes ________ regularly",
+            "blank": true
+          },
+          "correctAnswer": "running"
+        },
+        {
+          "number": 9,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "injured her ________ last year",
+            "blank": true
+          },
+          "correctAnswer": "shoulder"
+        },
+        {
+          "number": 10,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "no regular medication apart from ________",
+            "blank": true
+          },
+          "correctAnswer": "vitamins"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-48-section-1.m4a"
+      },
+      "order": 0
+    },
+    {
+      "title": "Section 2",
+      "content": "Questions 11–15\nChoose the correct letter, A, B or C.\n\nVisit to Branley Castle\n11 Before Queen Elizabeth I visited the castle in 1576,\nA repairs were carried out to the guest rooms.\nB a new building was constructed for her.\nC a fire damaged part of the main hall.\n\n12 In 1982, the castle was sold to\nA the government.\nB the Fenys family.\nC an entertainment company.\n\n13 In some of the rooms, visitors can\nA speak to experts on the history of the castle.\nB interact with actors dressed as famous characters.\nC see models of historical figures moving and talking.\n\n14 In the castle park, visitors can\nA see an 800-year-old tree.\nB go to an art exhibition.\nC visit a small zoo.\n\n15 At the end of the visit, the group will have\nA afternoon tea in the conservatory.\nB the chance to meet the castle's owners.\nC a photograph together on the Great Staircase.\n\nQuestions 16–20\nLabel the plan below.\nWrite the correct letter, A–H, next to Questions 16–20.\n\n[[title]]Branley Castle[[/title]]",
+      "meta": {
+        "imageUrl": "/uploads/images/test-48-map.png",
+        "mediaUrl": "/uploads/images/test-48-map.png",
+        "audioUrl": "/uploads/audio/test-48-section-2.m4a"
+      },
+      "questions": [
+        {
+          "number": 11,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Before Queen Elizabeth I visited the castle in 1576,",
+            "options": [
+              {
+                "label": "A",
+                "text": "repairs were carried out to the guest rooms."
+              },
+              {
+                "label": "B",
+                "text": "a new building was constructed for her."
+              },
+              {
+                "label": "C",
+                "text": "a fire damaged part of the main hall."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 12,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "In 1982, the castle was sold to",
+            "options": [
+              {
+                "label": "A",
+                "text": "the government."
+              },
+              {
+                "label": "B",
+                "text": "the Fenys family."
+              },
+              {
+                "label": "C",
+                "text": "an entertainment company."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 13,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "In some of the rooms, visitors can",
+            "options": [
+              {
+                "label": "A",
+                "text": "speak to experts on the history of the castle."
+              },
+              {
+                "label": "B",
+                "text": "interact with actors dressed as famous characters."
+              },
+              {
+                "label": "C",
+                "text": "see models of historical figures moving and talking."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 14,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "In the castle park, visitors can",
+            "options": [
+              {
+                "label": "A",
+                "text": "see an 800-year-old tree."
+              },
+              {
+                "label": "B",
+                "text": "go to an art exhibition."
+              },
+              {
+                "label": "C",
+                "text": "visit a small zoo."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 15,
+          "order": 4,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "At the end of the visit, the group will have",
+            "options": [
+              {
+                "label": "A",
+                "text": "afternoon tea in the conservatory."
+              },
+              {
+                "label": "B",
+                "text": "the chance to meet the castle's owners."
+              },
+              {
+                "label": "C",
+                "text": "a photograph together on the Great Staircase."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 16,
+          "order": 5,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-48-map.png",
+          "content": {
+            "stem": "Starting point for walking the walls _____",
+            "blank": true,
+            "variant": "PLAN_LABELING",
+            "imageUrl": "/uploads/images/test-48-map.png"
+          },
+          "correctAnswer": "H"
+        },
+        {
+          "number": 17,
+          "order": 6,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-48-map.png",
+          "content": {
+            "stem": "Bow and arrow display _____",
+            "blank": true,
+            "variant": "PLAN_LABELING",
+            "imageUrl": "/uploads/images/test-48-map.png"
+          },
+          "correctAnswer": "D"
+        },
+        {
+          "number": 18,
+          "order": 7,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-48-map.png",
+          "content": {
+            "stem": "Hunting birds display _____",
+            "blank": true,
+            "variant": "PLAN_LABELING",
+            "imageUrl": "/uploads/images/test-48-map.png"
+          },
+          "correctAnswer": "F"
+        },
+        {
+          "number": 19,
+          "order": 8,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-48-map.png",
+          "content": {
+            "stem": "Traditional dancing _____",
+            "blank": true,
+            "variant": "PLAN_LABELING",
+            "imageUrl": "/uploads/images/test-48-map.png"
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 20,
+          "order": 9,
+          "type": "MAP_LABELING",
+          "mediaUrl": "/uploads/images/test-48-map.png",
+          "content": {
+            "stem": "Shop _____",
+            "blank": true,
+            "variant": "PLAN_LABELING",
+            "imageUrl": "/uploads/images/test-48-map.png"
+          },
+          "correctAnswer": "E"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "title": "Section 3",
+      "content": "Questions 21–24\nChoose the correct letter, A, B or C.\n\nWoolly mammoths on St Paul's Island\n21 How will Rosie and Martin introduce their presentation?\nA with a drawing of woolly mammoths in their natural habitat\nB with a timeline showing when woolly mammoths lived\nC with a video clip about woolly mammoths\n\n22 What was surprising about the mammoth tooth found by Russell Graham?\nA It was still embedded in the mammoth's jawbone.\nB It was from an unknown species of mammoth.\nC It was not as old as mammoth remains from elsewhere.\n\n23 The students will use an animated diagram to demonstrate how the mammoths\nA became isolated on the island.\nB spread from the island to other areas.\nC coexisted with other animals on the island.\n\n24 According to Martin, what is unusual about the date of the mammoths' extinction on the island?\nA how exact it is\nB how early it is\nC how it was established\n\nQuestions 25–30\nWhat action will the students take for each of the following sections of their presentation?\nChoose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nActions\nA make it more interactive\nB reduce visual input\nC add personal opinions\nD contact one of the researchers\nE make detailed notes\nF find information online\nG check timing\nH organise the content more clearly\n\nSections of presentation\n25 Introduction\n26 Discovery of the mammoth tooth\n27 Initial questions asked by the researchers\n28 Further research carried out on the island\n29 Findings and possible explanations\n30 Relevance to the present day",
+      "questions": [
+        {
+          "number": 21,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "How will Rosie and Martin introduce their presentation?",
+            "options": [
+              {
+                "label": "A",
+                "text": "with a drawing of woolly mammoths in their natural habitat"
+              },
+              {
+                "label": "B",
+                "text": "with a timeline showing when woolly mammoths lived"
+              },
+              {
+                "label": "C",
+                "text": "with a video clip about woolly mammoths"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 22,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What was surprising about the mammoth tooth found by Russell Graham?",
+            "options": [
+              {
+                "label": "A",
+                "text": "It was still embedded in the mammoth's jawbone."
+              },
+              {
+                "label": "B",
+                "text": "It was from an unknown species of mammoth."
+              },
+              {
+                "label": "C",
+                "text": "It was not as old as mammoth remains from elsewhere."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 23,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "The students will use an animated diagram to demonstrate how the mammoths",
+            "options": [
+              {
+                "label": "A",
+                "text": "became isolated on the island."
+              },
+              {
+                "label": "B",
+                "text": "spread from the island to other areas."
+              },
+              {
+                "label": "C",
+                "text": "coexisted with other animals on the island."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 24,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "According to Martin, what is unusual about the date of the mammoths' extinction on the island?",
+            "options": [
+              {
+                "label": "A",
+                "text": "how exact it is"
+              },
+              {
+                "label": "B",
+                "text": "how early it is"
+              },
+              {
+                "label": "C",
+                "text": "how it was established"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 25,
+          "order": 4,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Introduction",
+            "options": [
+              {
+                "label": "A",
+                "text": "make it more interactive"
+              },
+              {
+                "label": "B",
+                "text": "reduce visual input"
+              },
+              {
+                "label": "C",
+                "text": "add personal opinions"
+              },
+              {
+                "label": "D",
+                "text": "contact one of the researchers"
+              },
+              {
+                "label": "E",
+                "text": "make detailed notes"
+              },
+              {
+                "label": "F",
+                "text": "find information online"
+              },
+              {
+                "label": "G",
+                "text": "check timing"
+              },
+              {
+                "label": "H",
+                "text": "organise the content more clearly"
+              }
+            ]
+          },
+          "correctAnswer": "E"
+        },
+        {
+          "number": 26,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Discovery of the mammoth tooth",
+            "options": [
+              {
+                "label": "A",
+                "text": "make it more interactive"
+              },
+              {
+                "label": "B",
+                "text": "reduce visual input"
+              },
+              {
+                "label": "C",
+                "text": "add personal opinions"
+              },
+              {
+                "label": "D",
+                "text": "contact one of the researchers"
+              },
+              {
+                "label": "E",
+                "text": "make detailed notes"
+              },
+              {
+                "label": "F",
+                "text": "find information online"
+              },
+              {
+                "label": "G",
+                "text": "check timing"
+              },
+              {
+                "label": "H",
+                "text": "organise the content more clearly"
+              }
+            ]
+          },
+          "correctAnswer": "D"
+        },
+        {
+          "number": 27,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Initial questions asked by the researchers",
+            "options": [
+              {
+                "label": "A",
+                "text": "make it more interactive"
+              },
+              {
+                "label": "B",
+                "text": "reduce visual input"
+              },
+              {
+                "label": "C",
+                "text": "add personal opinions"
+              },
+              {
+                "label": "D",
+                "text": "contact one of the researchers"
+              },
+              {
+                "label": "E",
+                "text": "make detailed notes"
+              },
+              {
+                "label": "F",
+                "text": "find information online"
+              },
+              {
+                "label": "G",
+                "text": "check timing"
+              },
+              {
+                "label": "H",
+                "text": "organise the content more clearly"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 28,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Further research carried out on the island",
+            "options": [
+              {
+                "label": "A",
+                "text": "make it more interactive"
+              },
+              {
+                "label": "B",
+                "text": "reduce visual input"
+              },
+              {
+                "label": "C",
+                "text": "add personal opinions"
+              },
+              {
+                "label": "D",
+                "text": "contact one of the researchers"
+              },
+              {
+                "label": "E",
+                "text": "make detailed notes"
+              },
+              {
+                "label": "F",
+                "text": "find information online"
+              },
+              {
+                "label": "G",
+                "text": "check timing"
+              },
+              {
+                "label": "H",
+                "text": "organise the content more clearly"
+              }
+            ]
+          },
+          "correctAnswer": "H"
+        },
+        {
+          "number": 29,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Findings and possible explanations",
+            "options": [
+              {
+                "label": "A",
+                "text": "make it more interactive"
+              },
+              {
+                "label": "B",
+                "text": "reduce visual input"
+              },
+              {
+                "label": "C",
+                "text": "add personal opinions"
+              },
+              {
+                "label": "D",
+                "text": "contact one of the researchers"
+              },
+              {
+                "label": "E",
+                "text": "make detailed notes"
+              },
+              {
+                "label": "F",
+                "text": "find information online"
+              },
+              {
+                "label": "G",
+                "text": "check timing"
+              },
+              {
+                "label": "H",
+                "text": "organise the content more clearly"
+              }
+            ]
+          },
+          "correctAnswer": "G"
+        },
+        {
+          "number": 30,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "Relevance to the present day",
+            "options": [
+              {
+                "label": "A",
+                "text": "make it more interactive"
+              },
+              {
+                "label": "B",
+                "text": "reduce visual input"
+              },
+              {
+                "label": "C",
+                "text": "add personal opinions"
+              },
+              {
+                "label": "D",
+                "text": "contact one of the researchers"
+              },
+              {
+                "label": "E",
+                "text": "make detailed notes"
+              },
+              {
+                "label": "F",
+                "text": "find information online"
+              },
+              {
+                "label": "G",
+                "text": "check timing"
+              },
+              {
+                "label": "H",
+                "text": "organise the content more clearly"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-48-section-3.m4a"
+      },
+      "order": 2
+    },
+    {
+      "title": "Section 4",
+      "content": "Questions 31–40\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]The history of weather forecasting[[/ntitle]]\n\nAncient cultures\n[[b0]]many cultures believed that floods and other disasters were involved in the creation of the world\n[[b0]]many cultures invented 31 ............... and other ceremonies to make the weather gods friendly\n[[b0]]people needed to observe and interpret the sky to ensure their 32 ...............\n[[b0]]around 650 BC, Babylonians started forecasting, using weather phenomena such as 33 ...............\n[[b0]]by 300 BC, the Chinese had a calendar made up of a number of 34 ............... connected with the weather\n\nAncient Greeks\n[[b0]]a more scientific approach\n[[b0]]Aristotle tried to explain the formation of various weather phenomena\n[[b0]]Aristotle also described haloes and 35 ...............\n\nMiddle Ages\n[[b0]]Aristotle's work considered accurate\n[[b0]]many proverbs, e.g. about the significance of the colour of the 36 ............... , passed on accurate information.\n\n15th–19th centuries\n[[b0]]15th century: scientists recognised value of 37 ............... for the first time\n[[b0]]Galileo invented the 38 ...............\n[[b0]]Pascal showed relationship between atmospheric pressure and altitude\n[[b0]]from the 17th century, scientists could measure atmospheric pressure and temperature\n[[b0]]18th century: Franklin identified the movement of 39 ...............\n[[b0]]19th century: data from different locations could be sent to the same place by 40 ...............\n[[/box]]",
+      "questions": [
+        {
+          "number": 31,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "many cultures invented ________ and other ceremonies to make the weather gods friendly",
+            "blank": true
+          },
+          "correctAnswer": "dances"
+        },
+        {
+          "number": 32,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "observe and interpret the sky to ensure their ________",
+            "blank": true
+          },
+          "correctAnswer": "survival"
+        },
+        {
+          "number": 33,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "using weather phenomena such as ________",
+            "blank": true
+          },
+          "correctAnswer": "clouds"
+        },
+        {
+          "number": 34,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "a calendar made up of a number of ________ connected with the weather",
+            "blank": true
+          },
+          "correctAnswer": "festivals"
+        },
+        {
+          "number": 35,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Aristotle also described haloes and ________",
+            "blank": true
+          },
+          "correctAnswer": "comets"
+        },
+        {
+          "number": 36,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "significance of the colour of the ________ , passed on accurate information",
+            "blank": true
+          },
+          "correctAnswer": "sky"
+        },
+        {
+          "number": 37,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "scientists recognised value of ________ for the first time",
+            "blank": true
+          },
+          "correctAnswer": "instruments"
+        },
+        {
+          "number": 38,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Galileo invented the ________",
+            "blank": true
+          },
+          "correctAnswer": "thermometer"
+        },
+        {
+          "number": 39,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Franklin identified the movement of ________",
+            "blank": true
+          },
+          "correctAnswer": "storms"
+        },
+        {
+          "number": 40,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "sent to the same place by ________",
+            "blank": true
+          },
+          "correctAnswer": "telegraph"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-48-section-4.m4a"
+      },
+      "order": 3
+    }
+  ]
+}

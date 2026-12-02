@@ -29473,6 +29473,3600 @@
       "exercises": [],
       "id": "vocab-flyer-33-housing-and-architecture",
       "stub": false
+    },
+    {
+      "slug": "essentials-01-technology",
+      "track": "vocabulary",
+      "collection": "topics",
+      "order": 134,
+      "title": {
+        "vi": "Technology – Essentials",
+        "en": "Technology – Essentials"
+      },
+      "summary": {
+        "vi": "Công nghệ · từ vựng cốt lõi",
+        "en": "Technology · core words"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS cốt lõi: Công nghệ · từ vựng cốt lõi qua flashcard.</p>",
+        "en": "<p>Learn 20 core IELTS words — Technology · core words — with flashcards.</p>"
+      },
+      "words": [
+        {
+          "word": "artificial intelligence",
+          "pos": "phrase",
+          "ipa": "/ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/",
+          "meaningVi": "trí tuệ nhân tạo (AI)"
+        },
+        {
+          "word": "innovation",
+          "pos": "n",
+          "ipa": "/ˌɪnəˈveɪʃən/",
+          "meaningVi": "sự đổi mới"
+        },
+        {
+          "word": "breakthrough",
+          "pos": "n",
+          "ipa": "/ˈbreɪkθruː/",
+          "meaningVi": "đột phá"
+        },
+        {
+          "word": "digital device",
+          "pos": "phrase",
+          "ipa": "/ˈdɪdʒɪtl dɪˈvaɪs/",
+          "meaningVi": "thiết bị kỹ thuật số"
+        },
+        {
+          "word": "cybersecurity",
+          "pos": "n",
+          "ipa": "/ˌsaɪbəsɪˈkjʊərəti/",
+          "meaningVi": "an ninh mạng"
+        },
+        {
+          "word": "automation",
+          "pos": "n",
+          "ipa": "/ˌɔːtəˈmeɪʃən/",
+          "meaningVi": "tự động hóa"
+        },
+        {
+          "word": "virtual reality",
+          "pos": "phrase",
+          "ipa": "/ˌvɜːtʃuəl riˈælɪti/",
+          "meaningVi": "thực tế ảo"
+        },
+        {
+          "word": "wearable technology",
+          "pos": "phrase",
+          "ipa": "/ˈweərəbl tekˈnɒlədʒi/",
+          "meaningVi": "công nghệ đeo được"
+        },
+        {
+          "word": "smartphone",
+          "pos": "n",
+          "ipa": "/ˈsmɑːtfəʊn/",
+          "meaningVi": "điện thoại thông minh"
+        },
+        {
+          "word": "app (application)",
+          "pos": "n",
+          "ipa": "/æp/",
+          "meaningVi": "ứng dụng"
+        },
+        {
+          "word": "upgrade",
+          "pos": "v, n",
+          "ipa": "/ʌpˈɡreɪd/",
+          "meaningVi": "nâng cấp"
+        },
+        {
+          "word": "user-friendly",
+          "pos": "adj",
+          "ipa": "/ˌjuːzə ˈfrendli/",
+          "meaningVi": "thân thiện với người dùng"
+        },
+        {
+          "word": "cloud computing",
+          "pos": "phrase",
+          "ipa": "/klaʊd kəmˈpjuːtɪŋ/",
+          "meaningVi": "điện toán đám mây"
+        },
+        {
+          "word": "data breach",
+          "pos": "phrase",
+          "ipa": "/ˈdeɪtə briːtʃ/",
+          "meaningVi": "rò rỉ dữ liệu"
+        },
+        {
+          "word": "hacker",
+          "pos": "n",
+          "ipa": "/ˈhækə(r)/",
+          "meaningVi": "tin tặc"
+        },
+        {
+          "word": "innovation hub",
+          "pos": "phrase",
+          "ipa": "/ˌɪnəˈveɪʃən hʌb/",
+          "meaningVi": "trung tâm đổi mới sáng tạo"
+        },
+        {
+          "word": "tech-savvy",
+          "pos": "adj",
+          "ipa": "/tek ˈsævi/",
+          "meaningVi": "am hiểu công nghệ"
+        },
+        {
+          "word": "e-commerce",
+          "pos": "n",
+          "ipa": "/ˌiːˈkɒmɜːs/",
+          "meaningVi": "thương mại điện tử"
+        },
+        {
+          "word": "screen time",
+          "pos": "phrase",
+          "ipa": "/skriːn taɪm/",
+          "meaningVi": "thời gian sử dụng thiết bị"
+        },
+        {
+          "word": "facial recognition",
+          "pos": "phrase",
+          "ipa": "/ˈfeɪʃl ˌrekəɡˈnɪʃn/",
+          "meaningVi": "nhận diện khuôn mặt"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-essentials-01-technology",
+      "stub": false
+    },
+    {
+      "slug": "essentials-02-environment",
+      "track": "vocabulary",
+      "collection": "topics",
+      "order": 135,
+      "title": {
+        "vi": "Environment – Essentials",
+        "en": "Environment – Essentials"
+      },
+      "summary": {
+        "vi": "Môi trường · từ vựng cốt lõi",
+        "en": "Environment · core words"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS cốt lõi: Môi trường · từ vựng cốt lõi qua flashcard.</p>",
+        "en": "<p>Learn 20 core IELTS words — Environment · core words — with flashcards.</p>"
+      },
+      "words": [
+        {
+          "word": "sustainability",
+          "pos": "n",
+          "ipa": "/səˌsteɪnəˈbɪləti/",
+          "meaningVi": "sự bền vững"
+        },
+        {
+          "word": "deforestation",
+          "pos": "n",
+          "ipa": "/ˌdiːˌfɒrɪˈsteɪʃən/",
+          "meaningVi": "nạn phá rừng"
+        },
+        {
+          "word": "renewable energy",
+          "pos": "phrase",
+          "ipa": "/rɪˈnjuːəbl ˈenəʤi/",
+          "meaningVi": "năng lượng tái tạo"
+        },
+        {
+          "word": "fossil fuels",
+          "pos": "phrase",
+          "ipa": "/ˈfɒsl fjʊəlz/",
+          "meaningVi": "nhiên liệu hóa thạch"
+        },
+        {
+          "word": "greenhouse effect",
+          "pos": "phrase",
+          "ipa": "/ˈɡriːnhaʊs ɪˌfekt/",
+          "meaningVi": "hiệu ứng nhà kính"
+        },
+        {
+          "word": "climate change",
+          "pos": "phrase",
+          "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+          "meaningVi": "biến đổi khí hậu"
+        },
+        {
+          "word": "pollution",
+          "pos": "n",
+          "ipa": "/pəˈluːʃən/",
+          "meaningVi": "ô nhiễm"
+        },
+        {
+          "word": "emission",
+          "pos": "n",
+          "ipa": "/ɪˈmɪʃən/",
+          "meaningVi": "sự thải ra (khí, chất độc...)"
+        },
+        {
+          "word": "biodegradable",
+          "pos": "adj",
+          "ipa": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+          "meaningVi": "có thể phân hủy sinh học"
+        },
+        {
+          "word": "ecosystem",
+          "pos": "n",
+          "ipa": "/ˈiːkəʊsɪstəm/",
+          "meaningVi": "hệ sinh thái"
+        },
+        {
+          "word": "endangered species",
+          "pos": "phrase",
+          "ipa": "/ɪnˈdeɪndʒəd ˈspiːʃiːz/",
+          "meaningVi": "loài có nguy cơ tuyệt chủng"
+        },
+        {
+          "word": "conservation",
+          "pos": "n",
+          "ipa": "/ˌkɒnsəˈveɪʃən/",
+          "meaningVi": "bảo tồn"
+        },
+        {
+          "word": "habitat",
+          "pos": "n",
+          "ipa": "/ˈhæbɪtæt/",
+          "meaningVi": "môi trường sống"
+        },
+        {
+          "word": "recycling",
+          "pos": "n",
+          "ipa": "/ˌriːˈsaɪklɪŋ/",
+          "meaningVi": "tái chế"
+        },
+        {
+          "word": "carbon footprint",
+          "pos": "phrase",
+          "ipa": "/ˈkɑːbən ˈfʊtprɪnt/",
+          "meaningVi": "lượng khí CO2 thải ra"
+        },
+        {
+          "word": "environmentally friendly",
+          "pos": "phrase",
+          "ipa": "/ɪnˌvaɪrənˈmentəli ˈfrendli/",
+          "meaningVi": "thân thiện với môi trường"
+        },
+        {
+          "word": "global warming",
+          "pos": "phrase",
+          "ipa": "/ˌɡləʊbəl ˈwɔːmɪŋ/",
+          "meaningVi": "sự nóng lên toàn cầu"
+        },
+        {
+          "word": "overconsumption",
+          "pos": "n",
+          "ipa": "/ˌəʊvəkənˈsʌmpʃən/",
+          "meaningVi": "tiêu dùng quá mức"
+        },
+        {
+          "word": "water scarcity",
+          "pos": "phrase",
+          "ipa": "/ˈwɔːtə ˈskeəsəti/",
+          "meaningVi": "sự khan hiếm nước"
+        },
+        {
+          "word": "waste management",
+          "pos": "phrase",
+          "ipa": "/weɪst ˈmænɪdʒmənt/",
+          "meaningVi": "quản lý chất thải"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-essentials-02-environment",
+      "stub": false
+    },
+    {
+      "slug": "essentials-03-science",
+      "track": "vocabulary",
+      "collection": "topics",
+      "order": 136,
+      "title": {
+        "vi": "Science – Essentials",
+        "en": "Science – Essentials"
+      },
+      "summary": {
+        "vi": "Khoa học · từ vựng cốt lõi",
+        "en": "Science · core words"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS cốt lõi: Khoa học · từ vựng cốt lõi qua flashcard.</p>",
+        "en": "<p>Learn 20 core IELTS words — Science · core words — with flashcards.</p>"
+      },
+      "words": [
+        {
+          "word": "hypothesis",
+          "pos": "n",
+          "ipa": "/haɪˈpɒθəsɪs/",
+          "meaningVi": "giả thuyết"
+        },
+        {
+          "word": "experiment",
+          "pos": "n",
+          "ipa": "/ɪkˈsperɪmənt/",
+          "meaningVi": "thí nghiệm"
+        },
+        {
+          "word": "research",
+          "pos": "n",
+          "ipa": "/rɪˈsɜːtʃ/",
+          "meaningVi": "nghiên cứu"
+        },
+        {
+          "word": "scientist",
+          "pos": "n",
+          "ipa": "/ˈsaɪəntɪst/",
+          "meaningVi": "nhà khoa học"
+        },
+        {
+          "word": "laboratory",
+          "pos": "n",
+          "ipa": "/ləˈbɒrətri/",
+          "meaningVi": "phòng thí nghiệm"
+        },
+        {
+          "word": "chemical",
+          "pos": "n, adj",
+          "ipa": "/ˈkemɪkəl/",
+          "meaningVi": "hóa chất"
+        },
+        {
+          "word": "physics",
+          "pos": "n",
+          "ipa": "/ˈfɪzɪks/",
+          "meaningVi": "vật lý học"
+        },
+        {
+          "word": "biology",
+          "pos": "n",
+          "ipa": "/baɪˈɒlədʒi/",
+          "meaningVi": "sinh học"
+        },
+        {
+          "word": "theory",
+          "pos": "n",
+          "ipa": "/ˈθɪəri/",
+          "meaningVi": "lý thuyết"
+        },
+        {
+          "word": "data",
+          "pos": "n",
+          "ipa": "/ˈdeɪtə/",
+          "meaningVi": "dữ liệu"
+        },
+        {
+          "word": "formula",
+          "pos": "n",
+          "ipa": "/ˈfɔːmjələ/",
+          "meaningVi": "công thức"
+        },
+        {
+          "word": "innovation",
+          "pos": "n",
+          "ipa": "/ˌɪnəˈveɪʃən/",
+          "meaningVi": "sự đổi mới"
+        },
+        {
+          "word": "invention",
+          "pos": "n",
+          "ipa": "/ɪnˈvenʃən/",
+          "meaningVi": "phát minh"
+        },
+        {
+          "word": "discovery",
+          "pos": "n",
+          "ipa": "/dɪˈskʌvəri/",
+          "meaningVi": "khám phá"
+        },
+        {
+          "word": "microscope",
+          "pos": "n",
+          "ipa": "/ˈmaɪkrəskəʊp/",
+          "meaningVi": "kính hiển vi"
+        },
+        {
+          "word": "experimenter",
+          "pos": "n",
+          "ipa": "/ɪkˈsperɪmɛntə/",
+          "meaningVi": "người làm thí nghiệm"
+        },
+        {
+          "word": "conclusion",
+          "pos": "n",
+          "ipa": "/kənˈkluːʒən/",
+          "meaningVi": "kết luận"
+        },
+        {
+          "word": "nuclear",
+          "pos": "adj",
+          "ipa": "/ˈnjuːkliə/",
+          "meaningVi": "hạt nhân"
+        },
+        {
+          "word": "genetic",
+          "pos": "adj",
+          "ipa": "/dʒəˈnetɪk/",
+          "meaningVi": "di truyền học"
+        },
+        {
+          "word": "astronomy",
+          "pos": "n",
+          "ipa": "/əˈstrɒnəmi/",
+          "meaningVi": "thiên văn học"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-essentials-03-science",
+      "stub": false
+    },
+    {
+      "slug": "band-70-01",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 201,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 01",
+        "en": "IELTS Band 7.0 – Vocab 01"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 7.0: alleviate, cohesive, discrepancy…",
+        "en": "Band 7.0 vocabulary: alleviate, cohesive, discrepancy…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "alleviate",
+          "pos": "v",
+          "ipa": "/əˈlɪvieɪt/",
+          "meaningVi": "Giảm bớt, làm dịu bớt"
+        },
+        {
+          "word": "cohesive",
+          "pos": "adj",
+          "ipa": "/kəʊˈhiːsɪv/",
+          "meaningVi": "Gắn kết, mạch lạc"
+        },
+        {
+          "word": "discrepancy",
+          "pos": "n",
+          "ipa": "/dɪsˈkrɛpənsi/",
+          "meaningVi": "Sự khác biệt, sự bất đồng"
+        },
+        {
+          "word": "eloquent",
+          "pos": "adj",
+          "ipa": "/ˈɛləkwənt/",
+          "meaningVi": "Hùng hồn, có khả năng diễn đạt tốt"
+        },
+        {
+          "word": "exacerbate",
+          "pos": "v",
+          "ipa": "/ɪɡˈzæsərbeɪt/",
+          "meaningVi": "Làm trầm trọng thêm"
+        },
+        {
+          "word": "flourish",
+          "pos": "v",
+          "ipa": "/ˈflʌrɪʃ/",
+          "meaningVi": "Phát triển mạnh mẽ"
+        },
+        {
+          "word": "inevitable",
+          "pos": "adj",
+          "ipa": "/ɪˈnɛvɪtəbl/",
+          "meaningVi": "Không thể tránh khỏi"
+        },
+        {
+          "word": "juxtapose",
+          "pos": "v",
+          "ipa": "/ˈdʒʌkstəˌpəʊz/",
+          "meaningVi": "Đặt cạnh nhau, so sánh"
+        },
+        {
+          "word": "mandate",
+          "pos": "n, v",
+          "ipa": "/ˈmændeɪt/",
+          "meaningVi": "Lệnh, sự ủy thác"
+        },
+        {
+          "word": "notorious",
+          "pos": "adj",
+          "ipa": "/nəˈtɔːriəs/",
+          "meaningVi": "Nổi tiếng, tai tiếng"
+        },
+        {
+          "word": "perpetuate",
+          "pos": "v",
+          "ipa": "/pərˈpɛtʃueɪt/",
+          "meaningVi": "Làm cho lâu dài, kéo dài mãi mãi"
+        },
+        {
+          "word": "plausible",
+          "pos": "adj",
+          "ipa": "/ˈplɔːzɪbəl/",
+          "meaningVi": "Hợp lý, đáng tin cậy"
+        },
+        {
+          "word": "quaint",
+          "pos": "adj",
+          "ipa": "/kweɪnt/",
+          "meaningVi": "Cổ kính, lạ mắt"
+        },
+        {
+          "word": "resilient",
+          "pos": "adj",
+          "ipa": "/rɪˈzɪliənt/",
+          "meaningVi": "Kiên cường, có khả năng phục hồi"
+        },
+        {
+          "word": "substantiate",
+          "pos": "v",
+          "ipa": "/səbˈstænʃieɪt/",
+          "meaningVi": "Cung cấp bằng chứng, chứng minh"
+        },
+        {
+          "word": "tangible",
+          "pos": "adj",
+          "ipa": "/ˈtændʒɪbəl/",
+          "meaningVi": "Hữu hình, có thể cảm nhận được"
+        },
+        {
+          "word": "ubiquitous",
+          "pos": "adj",
+          "ipa": "/juːˈbɪkwɪtəs/",
+          "meaningVi": "Phổ biến, ở đâu cũng có"
+        },
+        {
+          "word": "vibrant",
+          "pos": "adj",
+          "ipa": "/ˈvaɪbrənt/",
+          "meaningVi": "Sôi động, đầy sức sống"
+        },
+        {
+          "word": "whimsical",
+          "pos": "adj",
+          "ipa": "/ˈwɪmzɪkəl/",
+          "meaningVi": "Kỳ quái, hay thay đổi"
+        },
+        {
+          "word": "zealous",
+          "pos": "adj",
+          "ipa": "/ˈzɛləs/",
+          "meaningVi": "Nhiệt huyết, say mê"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-01",
+      "stub": false
+    },
+    {
+      "slug": "band-70-02",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 202,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 02",
+        "en": "IELTS Band 7.0 – Vocab 02"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 7.0: abundant, adequate, ambiguous…",
+        "en": "Band 7.0 vocabulary: abundant, adequate, ambiguous…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "abundant",
+          "pos": "adj",
+          "ipa": "/əˈbʌndənt/",
+          "meaningVi": "Dồi dào, phong phú"
+        },
+        {
+          "word": "adequate",
+          "pos": "adj",
+          "ipa": "/ˈædɪkwət/",
+          "meaningVi": "Đầy đủ, thích hợp"
+        },
+        {
+          "word": "ambiguous",
+          "pos": "adj",
+          "ipa": "/æmˈbɪɡjʊəs/",
+          "meaningVi": "Mơ hồ, không rõ ràng"
+        },
+        {
+          "word": "beneficial",
+          "pos": "adj",
+          "ipa": "/ˌbɛnɪˈfɪʃəl/",
+          "meaningVi": "Có lợi, có ích"
+        },
+        {
+          "word": "cumbersome",
+          "pos": "adj",
+          "ipa": "/ˈkʌmbəsəm/",
+          "meaningVi": "Cồng kềnh, khó khăn"
+        },
+        {
+          "word": "conducive",
+          "pos": "adj",
+          "ipa": "/kənˈdjuːsɪv/",
+          "meaningVi": "Góp phần, thuận lợi"
+        },
+        {
+          "word": "contradictory",
+          "pos": "adj",
+          "ipa": "/ˌkɒntrəˈdɪktəri/",
+          "meaningVi": "Mâu thuẫn, trái ngược"
+        },
+        {
+          "word": "deteriorate",
+          "pos": "v",
+          "ipa": "/dɪˈtɪəreɪt/",
+          "meaningVi": "Xấu đi, suy giảm"
+        },
+        {
+          "word": "diligent",
+          "pos": "adj",
+          "ipa": "/ˈdɪlɪdʒənt/",
+          "meaningVi": "Chăm chỉ, siêng năng"
+        },
+        {
+          "word": "empathy",
+          "pos": "n",
+          "ipa": "/ˈɛmpəθi/",
+          "meaningVi": "Sự đồng cảm"
+        },
+        {
+          "word": "entourage",
+          "pos": "n",
+          "ipa": "/ˈɒntʊrɑːʒ/",
+          "meaningVi": "Đoàn tùy tùng, nhóm người đi theo"
+        },
+        {
+          "word": "feasible",
+          "pos": "adj",
+          "ipa": "/ˈfiːzəbl/",
+          "meaningVi": "Khả thi, có thể thực hiện"
+        },
+        {
+          "word": "implication",
+          "pos": "n",
+          "ipa": "/ˌɪmplɪˈkeɪʃən/",
+          "meaningVi": "Ý nghĩa, hệ quả"
+        },
+        {
+          "word": "inconsistent",
+          "pos": "adj",
+          "ipa": "/ˌɪnkənˈsɪstənt/",
+          "meaningVi": "Không nhất quán"
+        },
+        {
+          "word": "intricate",
+          "pos": "adj",
+          "ipa": "/ˈɪntrɪkət/",
+          "meaningVi": "Phức tạp, rắc rối"
+        },
+        {
+          "word": "magnificent",
+          "pos": "adj",
+          "ipa": "/mæɡˈnɪfɪsənt/",
+          "meaningVi": "Tráng lệ, lộng lẫy"
+        },
+        {
+          "word": "malicious",
+          "pos": "adj",
+          "ipa": "/məˈlɪʃəs/",
+          "meaningVi": "Độc ác, có ác ý"
+        },
+        {
+          "word": "noteworthy",
+          "pos": "adj",
+          "ipa": "/ˈnəʊtwɜːði/",
+          "meaningVi": "Đáng chú ý, nổi bật"
+        },
+        {
+          "word": "paradoxical",
+          "pos": "adj",
+          "ipa": "/ˌpærəˈdɒksɪkəl/",
+          "meaningVi": "Mâu thuẫn, nghịch lý"
+        },
+        {
+          "word": "tangible",
+          "pos": "adj",
+          "ipa": "/ˈtændʒɪbəl/",
+          "meaningVi": "Hữu hình, có thể cảm nhận được"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-02",
+      "stub": false
+    },
+    {
+      "slug": "band-70-03",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 203,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 03",
+        "en": "IELTS Band 7.0 – Vocab 03"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 7.0: assertive, baffle, cumbersome…",
+        "en": "Band 7.0 vocabulary: assertive, baffle, cumbersome…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "assertive",
+          "pos": "adj",
+          "ipa": "/əˈsɜːtɪv/",
+          "meaningVi": "Quả quyết, mạnh mẽ, tự tin"
+        },
+        {
+          "word": "baffle",
+          "pos": "v",
+          "ipa": "/ˈbæfl/",
+          "meaningVi": "Làm bối rối, làm khó hiểu"
+        },
+        {
+          "word": "cumbersome",
+          "pos": "adj",
+          "ipa": "/ˈkʌmbəsəm/",
+          "meaningVi": "Cồng kềnh, khó vận chuyển"
+        },
+        {
+          "word": "decisive",
+          "pos": "adj",
+          "ipa": "/dɪˈsaɪsɪv/",
+          "meaningVi": "Quyết đoán, kiên quyết"
+        },
+        {
+          "word": "elicit",
+          "pos": "v",
+          "ipa": "/ɪˈlɪsɪt/",
+          "meaningVi": "Kéo ra, gợi ra (thông tin, cảm xúc)"
+        },
+        {
+          "word": "encompass",
+          "pos": "v",
+          "ipa": "/ɪnˈkʌmpəs/",
+          "meaningVi": "Bao gồm, bao phủ"
+        },
+        {
+          "word": "flourish",
+          "pos": "v",
+          "ipa": "/ˈflʌrɪʃ/",
+          "meaningVi": "Phát triển mạnh mẽ, nở rộ"
+        },
+        {
+          "word": "incessant",
+          "pos": "adj",
+          "ipa": "/ɪnˈsɛsənt/",
+          "meaningVi": "Không ngừng, liên tục"
+        },
+        {
+          "word": "magnitude",
+          "pos": "n",
+          "ipa": "/ˈmæɡnɪtjuːd/",
+          "meaningVi": "Quy mô, tầm quan trọng"
+        },
+        {
+          "word": "meticulous",
+          "pos": "adj",
+          "ipa": "/mɪˈtɪkjʊləs/",
+          "meaningVi": "Tỉ mỉ, cẩn thận"
+        },
+        {
+          "word": "mundane",
+          "pos": "adj",
+          "ipa": "/ˈmʌndeɪn/",
+          "meaningVi": "Bình thường, tầm thường"
+        },
+        {
+          "word": "obsolete",
+          "pos": "adj",
+          "ipa": "/ˈɒbsəliːt/",
+          "meaningVi": "Lỗi thời, không còn sử dụng"
+        },
+        {
+          "word": "overt",
+          "pos": "adj",
+          "ipa": "/ˈəʊvɜːt/",
+          "meaningVi": "Rõ ràng, công khai"
+        },
+        {
+          "word": "plausible",
+          "pos": "adj",
+          "ipa": "/ˈplɔːzɪbəl/",
+          "meaningVi": "Hợp lý, có thể tin tưởng"
+        },
+        {
+          "word": "prevalent",
+          "pos": "adj",
+          "ipa": "/ˈprɛvələnt/",
+          "meaningVi": "Phổ biến, thịnh hành"
+        },
+        {
+          "word": "redundant",
+          "pos": "adj",
+          "ipa": "/rɪˈdʌndənt/",
+          "meaningVi": "Dư thừa, không cần thiết"
+        },
+        {
+          "word": "subtle",
+          "pos": "adj",
+          "ipa": "/ˈsʌtl/",
+          "meaningVi": "Tinh tế, khôn khéo"
+        },
+        {
+          "word": "trivial",
+          "pos": "adj",
+          "ipa": "/ˈtrɪviəl/",
+          "meaningVi": "Tầm thường, không quan trọng"
+        },
+        {
+          "word": "ubiquitous",
+          "pos": "adj",
+          "ipa": "/juːˈbɪkwɪtəs/",
+          "meaningVi": "Phổ biến, có mặt khắp nơi"
+        },
+        {
+          "word": "viable",
+          "pos": "adj",
+          "ipa": "/ˈvaɪəbl/",
+          "meaningVi": "Khả thi, có thể thực hiện"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-03",
+      "stub": false
+    },
+    {
+      "slug": "band-70-04",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 204,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 04",
+        "en": "IELTS Band 7.0 – Vocab 04"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 7.0: conspicuous, derive, detrimental…",
+        "en": "Band 7.0 vocabulary: conspicuous, derive, detrimental…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "conspicuous",
+          "pos": "adj",
+          "ipa": "/kənˈspɪkjʊəs/",
+          "meaningVi": "Dễ nhận thấy, dễ chú ý"
+        },
+        {
+          "word": "derive",
+          "pos": "v",
+          "ipa": "/dɪˈraɪv/",
+          "meaningVi": "Xuất phát từ, lấy từ"
+        },
+        {
+          "word": "detrimental",
+          "pos": "adj",
+          "ipa": "/ˌdɛtrɪˈmɛntəl/",
+          "meaningVi": "Có hại, tổn hại"
+        },
+        {
+          "word": "discern",
+          "pos": "v",
+          "ipa": "/dɪsˈɜːn/",
+          "meaningVi": "Nhận thức, phân biệt"
+        },
+        {
+          "word": "exemplify",
+          "pos": "v",
+          "ipa": "/ɪɡˈzɛmplɪfaɪ/",
+          "meaningVi": "Minh họa, làm ví dụ"
+        },
+        {
+          "word": "facilitate",
+          "pos": "v",
+          "ipa": "/fəˈsɪlɪteɪt/",
+          "meaningVi": "Tạo điều kiện, làm dễ dàng"
+        },
+        {
+          "word": "feasible",
+          "pos": "adj",
+          "ipa": "/ˈfiːzəbl/",
+          "meaningVi": "Khả thi, có thể thực hiện"
+        },
+        {
+          "word": "fragile",
+          "pos": "adj",
+          "ipa": "/ˈfrædʒaɪl/",
+          "meaningVi": "Mỏng manh, dễ vỡ"
+        },
+        {
+          "word": "implicit",
+          "pos": "adj",
+          "ipa": "/ɪmˈplɪsɪt/",
+          "meaningVi": "Ngầm, không rõ ràng"
+        },
+        {
+          "word": "indispensable",
+          "pos": "adj",
+          "ipa": "/ˌɪndɪˈspɛnsəbl/",
+          "meaningVi": "Không thể thiếu, cần thiết"
+        },
+        {
+          "word": "inhibit",
+          "pos": "v",
+          "ipa": "/ɪnˈhɪbɪt/",
+          "meaningVi": "Cản trở, ngăn chặn"
+        },
+        {
+          "word": "insightful",
+          "pos": "adj",
+          "ipa": "/ˈɪnsaɪtfʊl/",
+          "meaningVi": "Sâu sắc, thấu đáo"
+        },
+        {
+          "word": "lament",
+          "pos": "v",
+          "ipa": "/ləˈmɛnt/",
+          "meaningVi": "Than khóc, tiếc nuối"
+        },
+        {
+          "word": "lucrative",
+          "pos": "adj",
+          "ipa": "/ˈluːkrətɪv/",
+          "meaningVi": "Sinh lời, có lợi"
+        },
+        {
+          "word": "notion",
+          "pos": "n",
+          "ipa": "/ˈnəʊʃən/",
+          "meaningVi": "Quan niệm, khái niệm"
+        },
+        {
+          "word": "obscure",
+          "pos": "adj",
+          "ipa": "/əbˈskjʊə(r)/",
+          "meaningVi": "Mờ mịt, không rõ ràng"
+        },
+        {
+          "word": "pervasive",
+          "pos": "adj",
+          "ipa": "/pərˈveɪsɪv/",
+          "meaningVi": "Phổ biến, lan tỏa rộng rãi"
+        },
+        {
+          "word": "pragmatic",
+          "pos": "adj",
+          "ipa": "/præɡˈmætɪk/",
+          "meaningVi": "Thực tế, thực dụng"
+        },
+        {
+          "word": "quantitative",
+          "pos": "adj",
+          "ipa": "/ˈkwɒntɪtətɪv/",
+          "meaningVi": "Mang tính định lượng"
+        },
+        {
+          "word": "rigorous",
+          "pos": "adj",
+          "ipa": "/ˈrɪɡərəs/",
+          "meaningVi": "Nghiêm ngặt, chặt chẽ"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-04",
+      "stub": false
+    },
+    {
+      "slug": "band-70-05",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 205,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 05",
+        "en": "IELTS Band 7.0 – Vocab 05"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 7.0: ambiguous, apprehensive, arduous…",
+        "en": "Band 7.0 vocabulary: ambiguous, apprehensive, arduous…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "ambiguous",
+          "pos": "adj",
+          "ipa": "/æmˈbɪɡjʊəs/",
+          "meaningVi": "Mơ hồ, không rõ ràng"
+        },
+        {
+          "word": "apprehensive",
+          "pos": "adj",
+          "ipa": "/ˌæprɪˈhɛnsɪv/",
+          "meaningVi": "Lo lắng, sợ hãi"
+        },
+        {
+          "word": "arduous",
+          "pos": "adj",
+          "ipa": "/ˈɑːdjuəs/",
+          "meaningVi": "Gian khổ, vất vả"
+        },
+        {
+          "word": "autonomous",
+          "pos": "adj",
+          "ipa": "/ɔːˈtɒnəməs/",
+          "meaningVi": "Tự trị, độc lập"
+        },
+        {
+          "word": "commence",
+          "pos": "v",
+          "ipa": "/kəˈmɛns/",
+          "meaningVi": "Bắt đầu"
+        },
+        {
+          "word": "concise",
+          "pos": "adj",
+          "ipa": "/kənˈsaɪs/",
+          "meaningVi": "Ngắn gọn, súc tích"
+        },
+        {
+          "word": "convoluted",
+          "pos": "adj",
+          "ipa": "/ˈkɒnvəˌluːtɪd/",
+          "meaningVi": "Phức tạp, rối rắm"
+        },
+        {
+          "word": "deliberate",
+          "pos": "adj",
+          "ipa": "/dɪˈlɪbərət/",
+          "meaningVi": "Cố ý, có chủ đích"
+        },
+        {
+          "word": "discreet",
+          "pos": "adj",
+          "ipa": "/dɪsˈkriːt/",
+          "meaningVi": "Thận trọng, kín đáo"
+        },
+        {
+          "word": "elaborate",
+          "pos": "adj",
+          "ipa": "/ɪˈlæbərət/",
+          "meaningVi": "Chi tiết, tỉ mỉ"
+        },
+        {
+          "word": "entail",
+          "pos": "v",
+          "ipa": "/ɪnˈteɪl/",
+          "meaningVi": "Để lại, kéo theo"
+        },
+        {
+          "word": "exemplary",
+          "pos": "adj",
+          "ipa": "/ɪɡˈzɛmpləri/",
+          "meaningVi": "Gương mẫu, mẫu mực"
+        },
+        {
+          "word": "feign",
+          "pos": "v",
+          "ipa": "/feɪn/",
+          "meaningVi": "Giả vờ, giả bộ"
+        },
+        {
+          "word": "gratify",
+          "pos": "v",
+          "ipa": "/ˈɡrætɪfaɪ/",
+          "meaningVi": "Làm hài lòng, thỏa mãn"
+        },
+        {
+          "word": "hypothetical",
+          "pos": "adj",
+          "ipa": "/ˌhaɪpəˈθɛtɪkəl/",
+          "meaningVi": "Giả thuyết, giả định"
+        },
+        {
+          "word": "impartial",
+          "pos": "adj",
+          "ipa": "/ɪmˈpɑːʃəl/",
+          "meaningVi": "Công bằng, không thiên vị"
+        },
+        {
+          "word": "inconvenience",
+          "pos": "n",
+          "ipa": "/ˌɪnkənˈviːnɪəns/",
+          "meaningVi": "Sự bất tiện, sự phiền phức"
+        },
+        {
+          "word": "insinuate",
+          "pos": "v",
+          "ipa": "/ɪnˈsɪnjʊeɪt/",
+          "meaningVi": "Ám chỉ, ngụ ý"
+        },
+        {
+          "word": "misinterpret",
+          "pos": "v",
+          "ipa": "/ˌmɪsɪnˈtɜːprət/",
+          "meaningVi": "Hiểu sai, giải thích sai"
+        },
+        {
+          "word": "resilient",
+          "pos": "adj",
+          "ipa": "/rɪˈzɪlɪənt/",
+          "meaningVi": "Kiên cường, có khả năng phục hồi"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-05",
+      "stub": false
+    },
+    {
+      "slug": "band-70-06",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 206,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 06",
+        "en": "IELTS Band 7.0 – Vocab 06"
+      },
+      "summary": {
+        "vi": "Từ nối và cụm liên kết: moreover, furthermore, however…",
+        "en": "Từ nối và cụm liên kết: moreover, furthermore, however…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 19 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 19 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "moreover",
+          "pos": "adv",
+          "ipa": "/mɔːˈrəʊvə/",
+          "meaningVi": "Hơn nữa, ngoài ra"
+        },
+        {
+          "word": "furthermore",
+          "pos": "adv",
+          "ipa": "/ˈfɜːðəˌmɔːr/",
+          "meaningVi": "Hơn nữa, ngoài ra"
+        },
+        {
+          "word": "however",
+          "pos": "adv",
+          "ipa": "/haʊˈɛvə/",
+          "meaningVi": "Tuy nhiên, tuy vậy"
+        },
+        {
+          "word": "consequently",
+          "pos": "adv",
+          "ipa": "/ˈkɒnsɪkwəntli/",
+          "meaningVi": "Do đó, vì vậy"
+        },
+        {
+          "word": "therefore",
+          "pos": "adv",
+          "ipa": "/ˈðɛəfɔːr/",
+          "meaningVi": "Vì vậy, do đó"
+        },
+        {
+          "word": "in addition",
+          "pos": "phrase",
+          "ipa": "/ɪn əˈdɪʃən/",
+          "meaningVi": "Thêm vào đó"
+        },
+        {
+          "word": "on the other hand",
+          "pos": "phrase",
+          "ipa": "/ɒn ðə ˈʌðə hænd/",
+          "meaningVi": "Mặt khác, ngược lại"
+        },
+        {
+          "word": "in contrast",
+          "pos": "phrase",
+          "ipa": "/ɪn ˈkɒntrɑːst/",
+          "meaningVi": "Trái ngược, đối lập"
+        },
+        {
+          "word": "for instance",
+          "pos": "phrase",
+          "ipa": "/fɔːr ˈɪnstəns/",
+          "meaningVi": "Ví dụ như"
+        },
+        {
+          "word": "in conclusion",
+          "pos": "phrase",
+          "ipa": "/ɪn kənˈkluːʒən/",
+          "meaningVi": "Tóm lại, kết luận"
+        },
+        {
+          "word": "to illustrate",
+          "pos": "phrase",
+          "ipa": "/tuː ˈɪləstreɪt/",
+          "meaningVi": "Để minh họa"
+        },
+        {
+          "word": "according to",
+          "pos": "phrase",
+          "ipa": "/əˈkɔːdɪŋ tuː/",
+          "meaningVi": "Theo như"
+        },
+        {
+          "word": "significantly",
+          "pos": "adv",
+          "ipa": "/sɪɡˈnɪfɪkəntli/",
+          "meaningVi": "Đáng kể, một cách quan trọng"
+        },
+        {
+          "word": "in spite of",
+          "pos": "phrase",
+          "ipa": "/ɪn spaɪt əv/",
+          "meaningVi": "Mặc dù, bất chấp"
+        },
+        {
+          "word": "despite",
+          "pos": "prep",
+          "ipa": "/dɪˈspaɪt/",
+          "meaningVi": "Mặc dù, bất chấp"
+        },
+        {
+          "word": "to some extent",
+          "pos": "phrase",
+          "ipa": "/tuː sʌm ɪksˈtɛnt/",
+          "meaningVi": "Đến một mức độ nào đó"
+        },
+        {
+          "word": "to a certain extent",
+          "pos": "phrase",
+          "ipa": "/tuː ə ˈsɜːtn ɪksˈtɛnt/",
+          "meaningVi": "Đến một mức độ nhất định"
+        },
+        {
+          "word": "it is widely believed",
+          "pos": "phrase",
+          "ipa": "/ɪt ɪz ˈwaɪdli bɪˈliːvd/",
+          "meaningVi": "Người ta tin rằng"
+        },
+        {
+          "word": "on the whole",
+          "pos": "phrase",
+          "ipa": "/ɒn ðə həʊl/",
+          "meaningVi": "Nhìn chung, tổng thể"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-06",
+      "stub": false
+    },
+    {
+      "slug": "band-70-07",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 207,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 07",
+        "en": "IELTS Band 7.0 – Vocab 07"
+      },
+      "summary": {
+        "vi": "Cụm diễn đạt học thuật: in terms of, it is essential to, it can be argued that…",
+        "en": "Cụm diễn đạt học thuật: in terms of, it is essential to, it can be argued that…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "in terms of",
+          "pos": "phrase",
+          "ipa": "/ɪn tɜːmz əv/",
+          "meaningVi": "Về mặt, về phương diện"
+        },
+        {
+          "word": "it is essential to",
+          "pos": "phrase",
+          "ipa": "/ɪt ɪz ɪˈsɛnʃəl tuː/",
+          "meaningVi": "Điều cần thiết là"
+        },
+        {
+          "word": "it can be argued that",
+          "pos": "phrase",
+          "ipa": "/ɪt kæn biː ˈɑːɡjuːd ðæt/",
+          "meaningVi": "Có thể cho rằng"
+        },
+        {
+          "word": "there is no doubt that",
+          "pos": "phrase",
+          "ipa": "/ðeər ɪz nəʊ daʊt ðæt/",
+          "meaningVi": "Không có nghi ngờ rằng"
+        },
+        {
+          "word": "it is widely acknowledged",
+          "pos": "phrase",
+          "ipa": "/ɪt ɪz ˈwaɪdli əkˈnɒlɪdʒd/",
+          "meaningVi": "Được công nhận rộng rãi"
+        },
+        {
+          "word": "from my perspective",
+          "pos": "phrase",
+          "ipa": "/frɒm maɪ pəˈspɛktɪv/",
+          "meaningVi": "Theo quan điểm của tôi"
+        },
+        {
+          "word": "one possible solution is",
+          "pos": "phrase",
+          "ipa": "/wʌn ˈpɒsɪbəl səˈluːʃən ɪz/",
+          "meaningVi": "Một giải pháp có thể là"
+        },
+        {
+          "word": "a key factor to consider",
+          "pos": "phrase",
+          "ipa": "/ə kiː ˈfæktər tə kənˈsɪdə/",
+          "meaningVi": "Một yếu tố quan trọng cần xem xét"
+        },
+        {
+          "word": "to draw a conclusion",
+          "pos": "phrase",
+          "ipa": "/tuː drɔː ə kənˈkluːʒən/",
+          "meaningVi": "Đưa ra kết luận"
+        },
+        {
+          "word": "the evidence suggests that",
+          "pos": "phrase",
+          "ipa": "/ðə ˈɛvɪdəns səˈdʒɛsts ðæt/",
+          "meaningVi": "Bằng chứng chỉ ra rằng"
+        },
+        {
+          "word": "it is often said that",
+          "pos": "phrase",
+          "ipa": "/ɪt ɪz ˈɒftən sɛd ðæt/",
+          "meaningVi": "Người ta thường nói rằng"
+        },
+        {
+          "word": "the main advantage of",
+          "pos": "phrase",
+          "ipa": "/ðə meɪn ædˈvɑːntɪdʒ əv/",
+          "meaningVi": "Lợi thế chính của"
+        },
+        {
+          "word": "in contrast to",
+          "pos": "phrase",
+          "ipa": "/ɪn ˈkɒntrɑːst tuː/",
+          "meaningVi": "Trái ngược với"
+        },
+        {
+          "word": "it is crucial to",
+          "pos": "phrase",
+          "ipa": "/ɪt ɪz ˈkruːʃəl tuː/",
+          "meaningVi": "Điều quan trọng là"
+        },
+        {
+          "word": "on the contrary",
+          "pos": "phrase",
+          "ipa": "/ɒn ðə ˈkɒntrəri/",
+          "meaningVi": "Ngược lại"
+        },
+        {
+          "word": "with regard to",
+          "pos": "phrase",
+          "ipa": "/wɪð rɪˈɡɑːd tuː/",
+          "meaningVi": "Liên quan đến"
+        },
+        {
+          "word": "it is commonly believed",
+          "pos": "phrase",
+          "ipa": "/ɪt ɪz ˈkɒmənli bɪˈliːvd/",
+          "meaningVi": "Người ta tin rằng"
+        },
+        {
+          "word": "as a result of",
+          "pos": "phrase",
+          "ipa": "/æz ə rɪˈzʌlt əv/",
+          "meaningVi": "Là kết quả của"
+        },
+        {
+          "word": "a growing body of evidence",
+          "pos": "phrase",
+          "ipa": "/ə ˈɡrəʊɪŋ ˈbɒdi əv ˈɛvɪdəns/",
+          "meaningVi": "Một lượng lớn bằng chứng"
+        },
+        {
+          "word": "it can be concluded that",
+          "pos": "phrase",
+          "ipa": "/ɪt kæn biː kənˈkluːdɪd ðæt/",
+          "meaningVi": "Có thể kết luận rằng"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-07",
+      "stub": false
+    },
+    {
+      "slug": "band-70-08",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 208,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 08",
+        "en": "IELTS Band 7.0 – Vocab 08"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 7.0: abandon, adverse, allegedly…",
+        "en": "Band 7.0 vocabulary: abandon, adverse, allegedly…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "abandon",
+          "pos": "v",
+          "ipa": "/əˈbændən/",
+          "meaningVi": "Bỏ rơi, từ bỏ"
+        },
+        {
+          "word": "adverse",
+          "pos": "adj",
+          "ipa": "/ˈædvɜːs/",
+          "meaningVi": "Tồi tệ, bất lợi"
+        },
+        {
+          "word": "allegedly",
+          "pos": "adv",
+          "ipa": "/əˈlɛdʒɪdli/",
+          "meaningVi": "Theo như cáo buộc, được cho là"
+        },
+        {
+          "word": "ambiguous",
+          "pos": "adj",
+          "ipa": "/æmˈbɪɡjʊəs/",
+          "meaningVi": "Mơ hồ, không rõ ràng"
+        },
+        {
+          "word": "anomaly",
+          "pos": "n",
+          "ipa": "/əˈnɒməli/",
+          "meaningVi": "Sự bất thường, sự dị thường"
+        },
+        {
+          "word": "cumbersome",
+          "pos": "adj",
+          "ipa": "/ˈkʌmbəsəm/",
+          "meaningVi": "Cồng kềnh, khó vận chuyển"
+        },
+        {
+          "word": "deteriorate",
+          "pos": "v",
+          "ipa": "/dɪˈtɪəreɪt/",
+          "meaningVi": "Xấu đi, suy giảm"
+        },
+        {
+          "word": "exacerbate",
+          "pos": "v",
+          "ipa": "/ɪɡˈzæsərbeɪt/",
+          "meaningVi": "Làm trầm trọng thêm"
+        },
+        {
+          "word": "feasible",
+          "pos": "adj",
+          "ipa": "/ˈfiːzəbl/",
+          "meaningVi": "Khả thi, có thể thực hiện"
+        },
+        {
+          "word": "implement",
+          "pos": "v",
+          "ipa": "/ˈɪmplɪment/",
+          "meaningVi": "Thực hiện, triển khai"
+        },
+        {
+          "word": "inevitably",
+          "pos": "adv",
+          "ipa": "/ɪˈnɛvɪtəbli/",
+          "meaningVi": "Không thể tránh khỏi"
+        },
+        {
+          "word": "irrelevant",
+          "pos": "adj",
+          "ipa": "/ɪˈrɛləvənt/",
+          "meaningVi": "Không liên quan, không thích hợp"
+        },
+        {
+          "word": "perplexing",
+          "pos": "adj",
+          "ipa": "/pəˈplɛksɪŋ/",
+          "meaningVi": "Khó hiểu, bối rối"
+        },
+        {
+          "word": "plausible",
+          "pos": "adj",
+          "ipa": "/ˈplɔːzɪbəl/",
+          "meaningVi": "Hợp lý, có thể tin tưởng"
+        },
+        {
+          "word": "resilient",
+          "pos": "adj",
+          "ipa": "/rɪˈzɪlɪənt/",
+          "meaningVi": "Kiên cường, có khả năng phục hồi"
+        },
+        {
+          "word": "simultaneously",
+          "pos": "adv",
+          "ipa": "/ˌsɪməlˈteɪnɪəsli/",
+          "meaningVi": "Đồng thời"
+        },
+        {
+          "word": "substantiate",
+          "pos": "v",
+          "ipa": "/səbˈstænʃieɪt/",
+          "meaningVi": "Cung cấp bằng chứng, chứng minh"
+        },
+        {
+          "word": "tangible",
+          "pos": "adj",
+          "ipa": "/ˈtændʒɪbəl/",
+          "meaningVi": "Hữu hình, có thể cảm nhận được"
+        },
+        {
+          "word": "ubiquitous",
+          "pos": "adj",
+          "ipa": "/juːˈbɪkwɪtəs/",
+          "meaningVi": "Phổ biến, có mặt khắp nơi"
+        },
+        {
+          "word": "vulnerable",
+          "pos": "adj",
+          "ipa": "/ˈvʌlnərəbl/",
+          "meaningVi": "Dễ bị tổn thương, dễ bị tấn công"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-08",
+      "stub": false
+    },
+    {
+      "slug": "band-70-09",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 209,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 09",
+        "en": "IELTS Band 7.0 – Vocab 09"
+      },
+      "summary": {
+        "vi": "Tính từ miêu tả: articulate, beneficial, challenging…",
+        "en": "Tính từ miêu tả: articulate, beneficial, challenging…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "articulate",
+          "pos": "adj, v",
+          "ipa": "/ɑːˈtɪkjʊlət/",
+          "meaningVi": "Diễn đạt rõ ràng, mạch lạc"
+        },
+        {
+          "word": "beneficial",
+          "pos": "adj",
+          "ipa": "/ˌbɛnɪˈfɪʃəl/",
+          "meaningVi": "Có lợi, có ích"
+        },
+        {
+          "word": "challenging",
+          "pos": "adj",
+          "ipa": "/ˈtʃælɪndʒɪŋ/",
+          "meaningVi": "Thử thách, đầy khó khăn"
+        },
+        {
+          "word": "contribute",
+          "pos": "v",
+          "ipa": "/kənˈtrɪbjuːt/",
+          "meaningVi": "Đóng góp"
+        },
+        {
+          "word": "diverse",
+          "pos": "adj",
+          "ipa": "/daɪˈvɜːs/",
+          "meaningVi": "Đa dạng, phong phú"
+        },
+        {
+          "word": "enthusiastic",
+          "pos": "adj",
+          "ipa": "/ɪnˌθjuːzɪˈæstɪk/",
+          "meaningVi": "Nhiệt huyết, say mê"
+        },
+        {
+          "word": "fulfilling",
+          "pos": "adj",
+          "ipa": "/fʊlˈfɪlɪŋ/",
+          "meaningVi": "Thỏa mãn, trọn vẹn"
+        },
+        {
+          "word": "insightful",
+          "pos": "adj",
+          "ipa": "/ˈɪnsaɪtfʊl/",
+          "meaningVi": "Sâu sắc, thấu đáo"
+        },
+        {
+          "word": "memorable",
+          "pos": "adj",
+          "ipa": "/ˈmɛmərebl/",
+          "meaningVi": "Đáng nhớ, dễ nhớ"
+        },
+        {
+          "word": "motivated",
+          "pos": "adj",
+          "ipa": "/ˈməʊtɪveɪtɪd/",
+          "meaningVi": "Có động lực"
+        },
+        {
+          "word": "outstanding",
+          "pos": "adj",
+          "ipa": "/ˌaʊtˈstændɪŋ/",
+          "meaningVi": "Xuất sắc, nổi bật"
+        },
+        {
+          "word": "perceptive",
+          "pos": "adj",
+          "ipa": "/pərˈsɛptɪv/",
+          "meaningVi": "Nhạy bén, hiểu rõ"
+        },
+        {
+          "word": "pragmatic",
+          "pos": "adj",
+          "ipa": "/præɡˈmætɪk/",
+          "meaningVi": "Thực tế, thực dụng"
+        },
+        {
+          "word": "productive",
+          "pos": "adj",
+          "ipa": "/prəˈdʌktɪv/",
+          "meaningVi": "Năng suất, hiệu quả"
+        },
+        {
+          "word": "resilient",
+          "pos": "adj",
+          "ipa": "/rɪˈzɪlɪənt/",
+          "meaningVi": "Kiên cường, có khả năng phục hồi"
+        },
+        {
+          "word": "stimulating",
+          "pos": "adj",
+          "ipa": "/ˈstɪmjʊleɪtɪŋ/",
+          "meaningVi": "Kích thích, thú vị"
+        },
+        {
+          "word": "versatile",
+          "pos": "adj",
+          "ipa": "/ˈvɜːsətʌɪl/",
+          "meaningVi": "Linh hoạt, đa năng"
+        },
+        {
+          "word": "vigorous",
+          "pos": "adj",
+          "ipa": "/ˈvɪɡərəs/",
+          "meaningVi": "Mạnh mẽ, đầy năng lượng"
+        },
+        {
+          "word": "wealthy",
+          "pos": "adj",
+          "ipa": "/ˈwɛlθi/",
+          "meaningVi": "Giàu có"
+        },
+        {
+          "word": "worthwhile",
+          "pos": "adj",
+          "ipa": "/ˈwɜːθwaɪl/",
+          "meaningVi": "Xứng đáng, đáng giá"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-09",
+      "stub": false
+    },
+    {
+      "slug": "band-70-10",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 210,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 10",
+        "en": "IELTS Band 7.0 – Vocab 10"
+      },
+      "summary": {
+        "vi": "Tính cách và phẩm chất: adaptable, altruistic, clarify…",
+        "en": "Tính cách và phẩm chất: adaptable, altruistic, clarify…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "adaptable",
+          "pos": "adj",
+          "ipa": "/əˈdæptəbl/",
+          "meaningVi": "Có thể thích nghi, linh hoạt"
+        },
+        {
+          "word": "altruistic",
+          "pos": "adj",
+          "ipa": "/ˌæltrʊˈɪstɪk/",
+          "meaningVi": "Vị tha, nhân ái"
+        },
+        {
+          "word": "clarify",
+          "pos": "v",
+          "ipa": "/ˈklærɪfaɪ/",
+          "meaningVi": "Làm rõ, giải thích"
+        },
+        {
+          "word": "coherent",
+          "pos": "adj",
+          "ipa": "/kəʊˈhɪərənt/",
+          "meaningVi": "Mạch lạc, chặt chẽ"
+        },
+        {
+          "word": "conscientious",
+          "pos": "adj",
+          "ipa": "/ˌkɒnʃɪˈɛnʃəs/",
+          "meaningVi": "Cẩn thận, chu đáo"
+        },
+        {
+          "word": "considerate",
+          "pos": "adj",
+          "ipa": "/kənˈsɪdərət/",
+          "meaningVi": "Chu đáo, quan tâm"
+        },
+        {
+          "word": "creative",
+          "pos": "adj",
+          "ipa": "/kriˈeɪtɪv/",
+          "meaningVi": "Sáng tạo, đầy ý tưởng"
+        },
+        {
+          "word": "dependable",
+          "pos": "adj",
+          "ipa": "/dɪˈpɛndəbl/",
+          "meaningVi": "Đáng tin cậy"
+        },
+        {
+          "word": "discreet",
+          "pos": "adj",
+          "ipa": "/dɪsˈkriːt/",
+          "meaningVi": "Thận trọng, kín đáo"
+        },
+        {
+          "word": "diligent",
+          "pos": "adj",
+          "ipa": "/ˈdɪlɪdʒənt/",
+          "meaningVi": "Chăm chỉ, siêng năng"
+        },
+        {
+          "word": "enthusiast",
+          "pos": "n",
+          "ipa": "/ɪnˈθjuːzɪæst/",
+          "meaningVi": "Người nhiệt huyết, người đam mê"
+        },
+        {
+          "word": "flexible",
+          "pos": "adj",
+          "ipa": "/ˈflɛksɪbl/",
+          "meaningVi": "Linh hoạt, dễ thay đổi"
+        },
+        {
+          "word": "impartial",
+          "pos": "adj",
+          "ipa": "/ɪmˈpɑːʃəl/",
+          "meaningVi": "Công bằng, không thiên vị"
+        },
+        {
+          "word": "independent",
+          "pos": "adj",
+          "ipa": "/ˌɪndɪˈpɛndənt/",
+          "meaningVi": "Độc lập"
+        },
+        {
+          "word": "innovative",
+          "pos": "adj",
+          "ipa": "/ˈɪnəveɪtɪv/",
+          "meaningVi": "Đổi mới, sáng tạo"
+        },
+        {
+          "word": "optimistic",
+          "pos": "adj",
+          "ipa": "/ˌɒptɪˈmɪstɪk/",
+          "meaningVi": "Lạc quan, tích cực"
+        },
+        {
+          "word": "proactive",
+          "pos": "adj",
+          "ipa": "/prəʊˈæktɪv/",
+          "meaningVi": "Chủ động"
+        },
+        {
+          "word": "sociable",
+          "pos": "adj",
+          "ipa": "/ˈsəʊʃəbl/",
+          "meaningVi": "Hòa đồng, dễ gần"
+        },
+        {
+          "word": "spontaneous",
+          "pos": "adj",
+          "ipa": "/spɒnˈteɪnɪəs/",
+          "meaningVi": "Tự phát, ngẫu hứng"
+        },
+        {
+          "word": "supportive",
+          "pos": "adj",
+          "ipa": "/səˈpɔːtɪv/",
+          "meaningVi": "Hỗ trợ, ủng hộ"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-10",
+      "stub": false
+    },
+    {
+      "slug": "band-70-11",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 211,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 11",
+        "en": "IELTS Band 7.0 – Vocab 11"
+      },
+      "summary": {
+        "vi": "Động từ học thuật: achieve, assess, capable…",
+        "en": "Động từ học thuật: achieve, assess, capable…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "achieve",
+          "pos": "v",
+          "ipa": "/əˈtʃiːv/",
+          "meaningVi": "Đạt được, hoàn thành"
+        },
+        {
+          "word": "assess",
+          "pos": "v",
+          "ipa": "/əˈsɛs/",
+          "meaningVi": "Đánh giá"
+        },
+        {
+          "word": "capable",
+          "pos": "adj",
+          "ipa": "/ˈkeɪpəbl/",
+          "meaningVi": "Có khả năng, có năng lực"
+        },
+        {
+          "word": "contribute",
+          "pos": "v",
+          "ipa": "/kənˈtrɪbjuːt/",
+          "meaningVi": "Đóng góp"
+        },
+        {
+          "word": "develop",
+          "pos": "v",
+          "ipa": "/dɪˈvɛləp/",
+          "meaningVi": "Phát triển"
+        },
+        {
+          "word": "emphasize",
+          "pos": "v",
+          "ipa": "/ˈɛmfəsaɪz/",
+          "meaningVi": "Nhấn mạnh"
+        },
+        {
+          "word": "expand",
+          "pos": "v",
+          "ipa": "/ɪkˈspænd/",
+          "meaningVi": "Mở rộng, phát triển"
+        },
+        {
+          "word": "focus",
+          "pos": "v, n",
+          "ipa": "/ˈfəʊkəs/",
+          "meaningVi": "Tập trung"
+        },
+        {
+          "word": "improve",
+          "pos": "v",
+          "ipa": "/ɪmˈpruːv/",
+          "meaningVi": "Cải thiện, nâng cao"
+        },
+        {
+          "word": "influence",
+          "pos": "v, n",
+          "ipa": "/ˈɪnflʊəns/",
+          "meaningVi": "Ảnh hưởng"
+        },
+        {
+          "word": "maintain",
+          "pos": "v",
+          "ipa": "/meɪnˈteɪn/",
+          "meaningVi": "Duy trì"
+        },
+        {
+          "word": "manage",
+          "pos": "v",
+          "ipa": "/ˈmænɪdʒ/",
+          "meaningVi": "Quản lý"
+        },
+        {
+          "word": "necessary",
+          "pos": "adj",
+          "ipa": "/ˈnɛsəsəri/",
+          "meaningVi": "Cần thiết"
+        },
+        {
+          "word": "participate",
+          "pos": "v",
+          "ipa": "/pɑːˈtɪsɪpeɪt/",
+          "meaningVi": "Tham gia"
+        },
+        {
+          "word": "predict",
+          "pos": "v",
+          "ipa": "/prɪˈdɪkt/",
+          "meaningVi": "Dự đoán, tiên đoán"
+        },
+        {
+          "word": "react",
+          "pos": "v",
+          "ipa": "/riˈækt/",
+          "meaningVi": "Phản ứng, trả lời"
+        },
+        {
+          "word": "respond",
+          "pos": "v",
+          "ipa": "/rɪˈspɒnd/",
+          "meaningVi": "Phản hồi, trả lời"
+        },
+        {
+          "word": "significantly",
+          "pos": "adv",
+          "ipa": "/sɪɡˈnɪfɪkəntli/",
+          "meaningVi": "Đáng kể, quan trọng"
+        },
+        {
+          "word": "suggest",
+          "pos": "v",
+          "ipa": "/səˈdʒɛst/",
+          "meaningVi": "Gợi ý, đề nghị"
+        },
+        {
+          "word": "trend",
+          "pos": "n",
+          "ipa": "/trɛnd/",
+          "meaningVi": "Xu hướng"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-11",
+      "stub": false
+    },
+    {
+      "slug": "band-70-12",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 212,
+      "title": {
+        "vi": "IELTS Band 7.0 – Vocab 12",
+        "en": "IELTS Band 7.0 – Vocab 12"
+      },
+      "summary": {
+        "vi": "Động từ học thuật: accomplish, analyze, avoid…",
+        "en": "Động từ học thuật: accomplish, analyze, avoid…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "accomplish",
+          "pos": "v",
+          "ipa": "/əˈkəmplɪʃ/",
+          "meaningVi": "Hoàn thành, đạt được"
+        },
+        {
+          "word": "analyze",
+          "pos": "v",
+          "ipa": "/ˈænəlaɪz/",
+          "meaningVi": "Phân tích"
+        },
+        {
+          "word": "avoid",
+          "pos": "v",
+          "ipa": "/əˈvɔɪd/",
+          "meaningVi": "Tránh khỏi"
+        },
+        {
+          "word": "clarify",
+          "pos": "v",
+          "ipa": "/ˈklærɪfaɪ/",
+          "meaningVi": "Làm rõ, giải thích"
+        },
+        {
+          "word": "conclude",
+          "pos": "v",
+          "ipa": "/kənˈkluːd/",
+          "meaningVi": "Kết luận"
+        },
+        {
+          "word": "consequence",
+          "pos": "n",
+          "ipa": "/ˈkɒnsɪkwəns/",
+          "meaningVi": "Hậu quả"
+        },
+        {
+          "word": "criticize",
+          "pos": "v",
+          "ipa": "/ˈkrɪtɪsaɪz/",
+          "meaningVi": "Phê bình, chỉ trích"
+        },
+        {
+          "word": "encourage",
+          "pos": "v",
+          "ipa": "/ɪnˈkʌrɪdʒ/",
+          "meaningVi": "Khuyến khích"
+        },
+        {
+          "word": "evaluate",
+          "pos": "v",
+          "ipa": "/ɪˈvæljʊeɪt/",
+          "meaningVi": "Đánh giá, ước lượng"
+        },
+        {
+          "word": "expand",
+          "pos": "v",
+          "ipa": "/ɪkˈspænd/",
+          "meaningVi": "Mở rộng, phát triển"
+        },
+        {
+          "word": "highlight",
+          "pos": "v",
+          "ipa": "/ˈhaɪˌlɑːɪt/",
+          "meaningVi": "Nổi bật, làm rõ, nhấn mạnh"
+        },
+        {
+          "word": "impact",
+          "pos": "n, v",
+          "ipa": "/ˈɪmpækt/",
+          "meaningVi": "Tác động"
+        },
+        {
+          "word": "influence",
+          "pos": "v, n",
+          "ipa": "/ˈɪnflʊəns/",
+          "meaningVi": "Ảnh hưởng"
+        },
+        {
+          "word": "interpret",
+          "pos": "v",
+          "ipa": "/ɪnˈtɜːprɪt/",
+          "meaningVi": "Giải thích, diễn giải"
+        },
+        {
+          "word": "justify",
+          "pos": "v",
+          "ipa": "/ˈdʒʌstɪfaɪ/",
+          "meaningVi": "Biện minh"
+        },
+        {
+          "word": "neglect",
+          "pos": "v",
+          "ipa": "/nɪˈɡlɛkt/",
+          "meaningVi": "Bỏ bê, sao nhãng"
+        },
+        {
+          "word": "participate",
+          "pos": "v",
+          "ipa": "/pɑːˈtɪsɪpeɪt/",
+          "meaningVi": "Tham gia"
+        },
+        {
+          "word": "perceive",
+          "pos": "v",
+          "ipa": "/pəˈsiːv/",
+          "meaningVi": "Nhận thức, cảm nhận"
+        },
+        {
+          "word": "prove",
+          "pos": "v",
+          "ipa": "/pruːv/",
+          "meaningVi": "Chứng minh, chứng tỏ"
+        },
+        {
+          "word": "respond",
+          "pos": "v",
+          "ipa": "/rɪˈspɒnd/",
+          "meaningVi": "Phản hồi, trả lời"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-70-12",
+      "stub": false
+    },
+    {
+      "slug": "band-80-01",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 213,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 01",
+        "en": "IELTS Band 8.0 – Set 01"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: alleviate, advocate, allocate…",
+        "en": "Band 8.0 vocabulary: alleviate, advocate, allocate…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "alleviate",
+          "pos": "v",
+          "ipa": "/əˈlɪvieɪt/",
+          "meaningVi": "giảm bớt"
+        },
+        {
+          "word": "advocate",
+          "pos": "v, n",
+          "ipa": "/ˈædvəkeɪt/",
+          "meaningVi": "ủng hộ"
+        },
+        {
+          "word": "allocate",
+          "pos": "v",
+          "ipa": "/ˈæləkət/",
+          "meaningVi": "phân bổ"
+        },
+        {
+          "word": "analytical",
+          "pos": "adj",
+          "ipa": "/ˌænəˈlɪtɪkəl/",
+          "meaningVi": "mang tính phân tích"
+        },
+        {
+          "word": "articulate",
+          "pos": "adj, v",
+          "ipa": "/ɑːˈtɪkjʊleɪt/",
+          "meaningVi": "diễn đạt rõ ràng"
+        },
+        {
+          "word": "ascertain",
+          "pos": "v",
+          "ipa": "/ˌæsəˈteɪn/",
+          "meaningVi": "xác định"
+        },
+        {
+          "word": "attain",
+          "pos": "v",
+          "ipa": "/əˈteɪn/",
+          "meaningVi": "đạt được"
+        },
+        {
+          "word": "authentic",
+          "pos": "adj",
+          "ipa": "/ɔːˈθentɪk/",
+          "meaningVi": "chân thực"
+        },
+        {
+          "word": "beneficial",
+          "pos": "adj",
+          "ipa": "/ˌbenɪˈfɪʃəl/",
+          "meaningVi": "có lợi"
+        },
+        {
+          "word": "bolster",
+          "pos": "v",
+          "ipa": "/ˈbəʊlstə(r)/",
+          "meaningVi": "củng cố"
+        },
+        {
+          "word": "coherent",
+          "pos": "adj",
+          "ipa": "/kəʊˈhɪərənt/",
+          "meaningVi": "mạch lạc"
+        },
+        {
+          "word": "compelling",
+          "pos": "adj",
+          "ipa": "/kəmˈpelɪŋ/",
+          "meaningVi": "thuyết phục"
+        },
+        {
+          "word": "comprehensive",
+          "pos": "adj",
+          "ipa": "/ˌkɒmprɪˈhensɪv/",
+          "meaningVi": "toàn diện"
+        },
+        {
+          "word": "controversial",
+          "pos": "adj",
+          "ipa": "/ˌkɒntrəˈvɜːʃəl/",
+          "meaningVi": "gây tranh cãi"
+        },
+        {
+          "word": "convey",
+          "pos": "v",
+          "ipa": "/kənˈveɪ/",
+          "meaningVi": "truyền đạt"
+        },
+        {
+          "word": "crucial",
+          "pos": "adj",
+          "ipa": "/ˈkruːʃəl/",
+          "meaningVi": "cực kỳ quan trọng"
+        },
+        {
+          "word": "deduce",
+          "pos": "v",
+          "ipa": "/dɪˈdjuːs/",
+          "meaningVi": "suy luận"
+        },
+        {
+          "word": "depict",
+          "pos": "v",
+          "ipa": "/dɪˈpɪkt/",
+          "meaningVi": "mô tả"
+        },
+        {
+          "word": "derive",
+          "pos": "v",
+          "ipa": "/dɪˈraɪv/",
+          "meaningVi": "bắt nguồn"
+        },
+        {
+          "word": "diverse",
+          "pos": "adj",
+          "ipa": "/daɪˈvɜːs/",
+          "meaningVi": "đa dạng"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-01",
+      "stub": false
+    },
+    {
+      "slug": "band-80-02",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 214,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 02",
+        "en": "IELTS Band 8.0 – Set 02"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: alleviate, advocate, coherent…",
+        "en": "Band 8.0 vocabulary: alleviate, advocate, coherent…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "alleviate",
+          "pos": "v",
+          "ipa": "/əˈlɪvieɪt/",
+          "meaningVi": "giảm bớt"
+        },
+        {
+          "word": "advocate",
+          "pos": "v, n",
+          "ipa": "/ˈædvəkeɪt/",
+          "meaningVi": "ủng hộ"
+        },
+        {
+          "word": "coherent",
+          "pos": "adj",
+          "ipa": "/kəʊˈhɪərənt/",
+          "meaningVi": "mạch lạc"
+        },
+        {
+          "word": "compelling",
+          "pos": "adj",
+          "ipa": "/kəmˈpelɪŋ/",
+          "meaningVi": "thuyết phục"
+        },
+        {
+          "word": "crucial",
+          "pos": "adj",
+          "ipa": "/ˈkruːʃəl/",
+          "meaningVi": "cực kỳ quan trọng"
+        },
+        {
+          "word": "deteriorate",
+          "pos": "v",
+          "ipa": "/dɪˈtɪəriəreɪt/",
+          "meaningVi": "xuống cấp"
+        },
+        {
+          "word": "diminish",
+          "pos": "v",
+          "ipa": "/dɪˈmɪnɪʃ/",
+          "meaningVi": "giảm sút"
+        },
+        {
+          "word": "disparity",
+          "pos": "n",
+          "ipa": "/dɪˈspærəti/",
+          "meaningVi": "sự khác biệt"
+        },
+        {
+          "word": "disseminate",
+          "pos": "v",
+          "ipa": "/dɪˈsemɪneɪt/",
+          "meaningVi": "phổ biến"
+        },
+        {
+          "word": "dynamic",
+          "pos": "adj",
+          "ipa": "/daɪˈnæmɪk/",
+          "meaningVi": "năng động"
+        },
+        {
+          "word": "elaborate",
+          "pos": "adj",
+          "ipa": "/ɪˈlæbərət/",
+          "meaningVi": "chi tiết"
+        },
+        {
+          "word": "empirical",
+          "pos": "adj",
+          "ipa": "/ɪmˈpɪrɪkəl/",
+          "meaningVi": "thực nghiệm"
+        },
+        {
+          "word": "enhance",
+          "pos": "v",
+          "ipa": "/ɪnˈhɑːns/",
+          "meaningVi": "nâng cao"
+        },
+        {
+          "word": "entail",
+          "pos": "v",
+          "ipa": "/ɪnˈteɪl/",
+          "meaningVi": "kéo theo"
+        },
+        {
+          "word": "eradicate",
+          "pos": "v",
+          "ipa": "/ɪˈrædɪkeɪt/",
+          "meaningVi": "loại bỏ hoàn toàn"
+        },
+        {
+          "word": "ethical",
+          "pos": "adj",
+          "ipa": "/ˈeθɪkəl/",
+          "meaningVi": "đạo đức"
+        },
+        {
+          "word": "evident",
+          "pos": "adj",
+          "ipa": "/ˈevɪdənt/",
+          "meaningVi": "rõ ràng"
+        },
+        {
+          "word": "exacerbate",
+          "pos": "v",
+          "ipa": "/ɪɡˈzæsəbeɪt/",
+          "meaningVi": "làm trầm trọng hơn"
+        },
+        {
+          "word": "excessive",
+          "pos": "adj",
+          "ipa": "/ɪkˈsesɪv/",
+          "meaningVi": "quá mức"
+        },
+        {
+          "word": "facilitate",
+          "pos": "v",
+          "ipa": "/fəˈsɪlɪteɪt/",
+          "meaningVi": "tạo điều kiện"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-02",
+      "stub": false
+    },
+    {
+      "slug": "band-80-03",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 215,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 03",
+        "en": "IELTS Band 8.0 – Set 03"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: deteriorate, diminish, disparity…",
+        "en": "Band 8.0 vocabulary: deteriorate, diminish, disparity…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "deteriorate",
+          "pos": "v",
+          "ipa": "/dɪˈtɪəriəreɪt/",
+          "meaningVi": "xuống cấp"
+        },
+        {
+          "word": "diminish",
+          "pos": "v",
+          "ipa": "/dɪˈmɪnɪʃ/",
+          "meaningVi": "giảm sút"
+        },
+        {
+          "word": "disparity",
+          "pos": "n",
+          "ipa": "/dɪˈspærəti/",
+          "meaningVi": "sự khác biệt"
+        },
+        {
+          "word": "disseminate",
+          "pos": "v",
+          "ipa": "/dɪˈsemɪneɪt/",
+          "meaningVi": "phổ biến"
+        },
+        {
+          "word": "dynamic",
+          "pos": "adj",
+          "ipa": "/daɪˈnæmɪk/",
+          "meaningVi": "năng động"
+        },
+        {
+          "word": "feasible",
+          "pos": "adj",
+          "ipa": "/ˈfiːzəbl/",
+          "meaningVi": "khả thi"
+        },
+        {
+          "word": "fluctuate",
+          "pos": "v",
+          "ipa": "/ˈflʌktʃʊəteɪt/",
+          "meaningVi": "dao động"
+        },
+        {
+          "word": "foster",
+          "pos": "v",
+          "ipa": "/ˈfɒstə(r)/",
+          "meaningVi": "thúc đẩy"
+        },
+        {
+          "word": "fundamental",
+          "pos": "adj",
+          "ipa": "/ˌfʌndəˈmentəl/",
+          "meaningVi": "cơ bản"
+        },
+        {
+          "word": "generate",
+          "pos": "v",
+          "ipa": "/ˈdʒenəreɪt/",
+          "meaningVi": "tạo ra"
+        },
+        {
+          "word": "genuine",
+          "pos": "adj",
+          "ipa": "/ˈdʒenjuɪn/",
+          "meaningVi": "chân thật"
+        },
+        {
+          "word": "holistic",
+          "pos": "adj",
+          "ipa": "/həʊˈlɪstɪk/",
+          "meaningVi": "toàn diện"
+        },
+        {
+          "word": "identical",
+          "pos": "adj",
+          "ipa": "/aɪˈdentɪkəl/",
+          "meaningVi": "giống hệt"
+        },
+        {
+          "word": "illustrate",
+          "pos": "v",
+          "ipa": "/ˈɪləstreɪt/",
+          "meaningVi": "minh họa"
+        },
+        {
+          "word": "immense",
+          "pos": "adj",
+          "ipa": "/ɪˈmens/",
+          "meaningVi": "to lớn"
+        },
+        {
+          "word": "implicit",
+          "pos": "adj",
+          "ipa": "/ɪmˈplɪsɪt/",
+          "meaningVi": "ngầm hiểu"
+        },
+        {
+          "word": "inevitable",
+          "pos": "adj",
+          "ipa": "/ɪˈnevɪtəbl/",
+          "meaningVi": "không thể tránh khỏi"
+        },
+        {
+          "word": "infer",
+          "pos": "v",
+          "ipa": "/ɪnˈfɜː(r)/",
+          "meaningVi": "suy ra"
+        },
+        {
+          "word": "inhibit",
+          "pos": "v",
+          "ipa": "/ɪnˈhɪbɪt/",
+          "meaningVi": "cản trở"
+        },
+        {
+          "word": "innovative",
+          "pos": "adj",
+          "ipa": "/ˈɪnəveɪtɪv/",
+          "meaningVi": "đổi mới"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-03",
+      "stub": false
+    },
+    {
+      "slug": "band-80-04",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 216,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 04",
+        "en": "IELTS Band 8.0 – Set 04"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: feasible, fluctuate, foster…",
+        "en": "Band 8.0 vocabulary: feasible, fluctuate, foster…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "feasible",
+          "pos": "adj",
+          "ipa": "/ˈfiːzəbl/",
+          "meaningVi": "khả thi"
+        },
+        {
+          "word": "fluctuate",
+          "pos": "v",
+          "ipa": "/ˈflʌktʃʊəteɪt/",
+          "meaningVi": "dao động"
+        },
+        {
+          "word": "foster",
+          "pos": "v",
+          "ipa": "/ˈfɒstə(r)/",
+          "meaningVi": "thúc đẩy"
+        },
+        {
+          "word": "fundamental",
+          "pos": "adj",
+          "ipa": "/ˌfʌndəˈmentəl/",
+          "meaningVi": "cơ bản"
+        },
+        {
+          "word": "generate",
+          "pos": "v",
+          "ipa": "/ˈdʒenəreɪt/",
+          "meaningVi": "tạo ra"
+        },
+        {
+          "word": "insight",
+          "pos": "n",
+          "ipa": "/ˈɪnsaɪt/",
+          "meaningVi": "sự thấu hiểu"
+        },
+        {
+          "word": "integral",
+          "pos": "adj",
+          "ipa": "/ˈɪntɪɡrəl/",
+          "meaningVi": "thiết yếu"
+        },
+        {
+          "word": "interact",
+          "pos": "v",
+          "ipa": "/ˌɪntərˈækt/",
+          "meaningVi": "tương tác"
+        },
+        {
+          "word": "interpret",
+          "pos": "v",
+          "ipa": "/ɪnˈtɜːprɪt/",
+          "meaningVi": "diễn giải"
+        },
+        {
+          "word": "justify",
+          "pos": "v",
+          "ipa": "/ˈdʒʌstɪfaɪ/",
+          "meaningVi": "biện minh"
+        },
+        {
+          "word": "legitimate",
+          "pos": "adj",
+          "ipa": "/lɪˈdʒɪtɪmət/",
+          "meaningVi": "hợp pháp"
+        },
+        {
+          "word": "lucrative",
+          "pos": "adj",
+          "ipa": "/ˈluːkrətɪv/",
+          "meaningVi": "sinh lợi"
+        },
+        {
+          "word": "maintain",
+          "pos": "v",
+          "ipa": "/meɪnˈteɪn/",
+          "meaningVi": "duy trì"
+        },
+        {
+          "word": "manipulate",
+          "pos": "v",
+          "ipa": "/məˈnɪpjʊleɪt/",
+          "meaningVi": "thao túng"
+        },
+        {
+          "word": "marginal",
+          "pos": "adj",
+          "ipa": "/ˈmɑːdʒɪnəl/",
+          "meaningVi": "không đáng kể"
+        },
+        {
+          "word": "maximize",
+          "pos": "v",
+          "ipa": "/ˈmæksaɪmaɪz/",
+          "meaningVi": "tối đa hóa"
+        },
+        {
+          "word": "mechanism",
+          "pos": "n",
+          "ipa": "/ˈmekənɪzəm/",
+          "meaningVi": "cơ chế"
+        },
+        {
+          "word": "mitigate",
+          "pos": "v",
+          "ipa": "/ˈmɪtɪɡeɪt/",
+          "meaningVi": "giảm nhẹ"
+        },
+        {
+          "word": "notable",
+          "pos": "adj",
+          "ipa": "/ˈnəʊtəbl/",
+          "meaningVi": "đáng chú ý"
+        },
+        {
+          "word": "obtain",
+          "pos": "v",
+          "ipa": "/əbˈteɪn/",
+          "meaningVi": "đạt được"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-04",
+      "stub": false
+    },
+    {
+      "slug": "band-80-05",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 217,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 05",
+        "en": "IELTS Band 8.0 – Set 05"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: insight, integral, interact…",
+        "en": "Band 8.0 vocabulary: insight, integral, interact…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "insight",
+          "pos": "n",
+          "ipa": "/ˈɪnsaɪt/",
+          "meaningVi": "sự thấu hiểu"
+        },
+        {
+          "word": "integral",
+          "pos": "adj",
+          "ipa": "/ˈɪntɪɡrəl/",
+          "meaningVi": "thiết yếu"
+        },
+        {
+          "word": "interact",
+          "pos": "v",
+          "ipa": "/ˌɪntərˈækt/",
+          "meaningVi": "tương tác"
+        },
+        {
+          "word": "interpret",
+          "pos": "v",
+          "ipa": "/ɪnˈtɜːprɪt/",
+          "meaningVi": "diễn giải"
+        },
+        {
+          "word": "justify",
+          "pos": "v",
+          "ipa": "/ˈdʒʌstɪfaɪ/",
+          "meaningVi": "biện minh"
+        },
+        {
+          "word": "obscure",
+          "pos": "adj",
+          "ipa": "/əbˈskjʊə(r)/",
+          "meaningVi": "khó hiểu"
+        },
+        {
+          "word": "occur",
+          "pos": "v",
+          "ipa": "/əˈkɜː(r)/",
+          "meaningVi": "xảy ra"
+        },
+        {
+          "word": "outcome",
+          "pos": "n",
+          "ipa": "/ˈaʊtkʌm/",
+          "meaningVi": "kết quả"
+        },
+        {
+          "word": "perceive",
+          "pos": "v",
+          "ipa": "/pəˈsiːv/",
+          "meaningVi": "nhận thức"
+        },
+        {
+          "word": "persistent",
+          "pos": "adj",
+          "ipa": "/pəˈsɪstənt/",
+          "meaningVi": "dai dẳng"
+        },
+        {
+          "word": "phenomenon",
+          "pos": "n",
+          "ipa": "/fɪˈnɒmɪnən/",
+          "meaningVi": "hiện tượng"
+        },
+        {
+          "word": "plausible",
+          "pos": "adj",
+          "ipa": "/ˈplɔːzəbl/",
+          "meaningVi": "hợp lý"
+        },
+        {
+          "word": "prevalent",
+          "pos": "adj",
+          "ipa": "/ˈprevələnt/",
+          "meaningVi": "phổ biến"
+        },
+        {
+          "word": "profound",
+          "pos": "adj",
+          "ipa": "/prəˈfaʊnd/",
+          "meaningVi": "sâu sắc"
+        },
+        {
+          "word": "promote",
+          "pos": "v",
+          "ipa": "/prəˈməʊt/",
+          "meaningVi": "thúc đẩy"
+        },
+        {
+          "word": "proportion",
+          "pos": "n",
+          "ipa": "/prəˈpɔːʃən/",
+          "meaningVi": "tỷ lệ"
+        },
+        {
+          "word": "rational",
+          "pos": "adj",
+          "ipa": "/ˈræʃənəl/",
+          "meaningVi": "hợp lý"
+        },
+        {
+          "word": "reinforce",
+          "pos": "v",
+          "ipa": "/ˌriːɪnˈfɔːs/",
+          "meaningVi": "củng cố"
+        },
+        {
+          "word": "relevant",
+          "pos": "adj",
+          "ipa": "/ˈreləvənt/",
+          "meaningVi": "liên quan"
+        },
+        {
+          "word": "reliable",
+          "pos": "adj",
+          "ipa": "/rɪˈlaɪəbl/",
+          "meaningVi": "đáng tin cậy"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-05",
+      "stub": false
+    },
+    {
+      "slug": "band-80-06",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 218,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 06",
+        "en": "IELTS Band 8.0 – Set 06"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: obscure, occur, outcome…",
+        "en": "Band 8.0 vocabulary: obscure, occur, outcome…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "obscure",
+          "pos": "adj",
+          "ipa": "/əbˈskjʊə(r)/",
+          "meaningVi": "khó hiểu"
+        },
+        {
+          "word": "occur",
+          "pos": "v",
+          "ipa": "/əˈkɜː(r)/",
+          "meaningVi": "xảy ra"
+        },
+        {
+          "word": "outcome",
+          "pos": "n",
+          "ipa": "/ˈaʊtkʌm/",
+          "meaningVi": "kết quả"
+        },
+        {
+          "word": "perceive",
+          "pos": "v",
+          "ipa": "/pəˈsiːv/",
+          "meaningVi": "nhận thức"
+        },
+        {
+          "word": "persistent",
+          "pos": "adj",
+          "ipa": "/pəˈsɪstənt/",
+          "meaningVi": "dai dẳng"
+        },
+        {
+          "word": "retain",
+          "pos": "v",
+          "ipa": "/rɪˈteɪn/",
+          "meaningVi": "duy trì"
+        },
+        {
+          "word": "significant",
+          "pos": "adj",
+          "ipa": "/sɪɡˈnɪfɪkənt/",
+          "meaningVi": "đáng kể"
+        },
+        {
+          "word": "sophisticated",
+          "pos": "adj",
+          "ipa": "/səˈfɪstɪkeɪtɪd/",
+          "meaningVi": "tinh vi"
+        },
+        {
+          "word": "substantial",
+          "pos": "adj",
+          "ipa": "/səbˈstænʃəl/",
+          "meaningVi": "đáng kể"
+        },
+        {
+          "word": "sustainable",
+          "pos": "adj",
+          "ipa": "/səˈsteɪnəbl/",
+          "meaningVi": "bền vững"
+        },
+        {
+          "word": "transform",
+          "pos": "v",
+          "ipa": "/trænsˈfɔːm/",
+          "meaningVi": "biến đổi"
+        },
+        {
+          "word": "undermine",
+          "pos": "v",
+          "ipa": "/ˌʌndəˈmaɪn/",
+          "meaningVi": "làm suy yếu"
+        },
+        {
+          "word": "undertake",
+          "pos": "v",
+          "ipa": "/ˌʌndəˈteɪk/",
+          "meaningVi": "đảm nhận"
+        },
+        {
+          "word": "valid",
+          "pos": "adj",
+          "ipa": "/ˈvælɪd/",
+          "meaningVi": "hợp lệ"
+        },
+        {
+          "word": "viable",
+          "pos": "adj",
+          "ipa": "/ˈvaɪəbl/",
+          "meaningVi": "khả thi"
+        },
+        {
+          "word": "ambiguous",
+          "pos": "adj",
+          "ipa": "/æmˈbɪɡjʊəs/",
+          "meaningVi": "mơ hồ"
+        },
+        {
+          "word": "ample",
+          "pos": "adj",
+          "ipa": "/ˈæmpl/",
+          "meaningVi": "dồi dào"
+        },
+        {
+          "word": "apparent",
+          "pos": "adj",
+          "ipa": "/əˈpærənt/",
+          "meaningVi": "rõ ràng"
+        },
+        {
+          "word": "arbitrary",
+          "pos": "adj",
+          "ipa": "/ˈɑːbɪtrəri/",
+          "meaningVi": "tùy tiện"
+        },
+        {
+          "word": "assumption",
+          "pos": "n",
+          "ipa": "/əˈsʌmpʃən/",
+          "meaningVi": "giả định"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-06",
+      "stub": false
+    },
+    {
+      "slug": "band-80-07",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 219,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 07",
+        "en": "IELTS Band 8.0 – Set 07"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: retain, significant, sophisticated…",
+        "en": "Band 8.0 vocabulary: retain, significant, sophisticated…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "retain",
+          "pos": "v",
+          "ipa": "/rɪˈteɪn/",
+          "meaningVi": "duy trì"
+        },
+        {
+          "word": "significant",
+          "pos": "adj",
+          "ipa": "/sɪɡˈnɪfɪkənt/",
+          "meaningVi": "đáng kể"
+        },
+        {
+          "word": "sophisticated",
+          "pos": "adj",
+          "ipa": "/səˈfɪstɪkeɪtɪd/",
+          "meaningVi": "tinh vi"
+        },
+        {
+          "word": "substantial",
+          "pos": "adj",
+          "ipa": "/səbˈstænʃəl/",
+          "meaningVi": "đáng kể"
+        },
+        {
+          "word": "sustainable",
+          "pos": "adj",
+          "ipa": "/səˈsteɪnəbl/",
+          "meaningVi": "bền vững"
+        },
+        {
+          "word": "attribute",
+          "pos": "v, n",
+          "ipa": "/əˈtrɪbjuːt/",
+          "meaningVi": "quy cho"
+        },
+        {
+          "word": "catalyst",
+          "pos": "n",
+          "ipa": "/ˈkætəlɪst/",
+          "meaningVi": "chất xúc tác"
+        },
+        {
+          "word": "consecutive",
+          "pos": "adj",
+          "ipa": "/kənˈsekjʊtɪv/",
+          "meaningVi": "liên tiếp"
+        },
+        {
+          "word": "considerable",
+          "pos": "adj",
+          "ipa": "/kənˈsɪdərəbl/",
+          "meaningVi": "đáng kể"
+        },
+        {
+          "word": "constitute",
+          "pos": "v",
+          "ipa": "/ˈkɒnstɪtʃuːt/",
+          "meaningVi": "cấu thành"
+        },
+        {
+          "word": "cumulative",
+          "pos": "adj",
+          "ipa": "/ˈkjuːmjʊlətɪv/",
+          "meaningVi": "tích lũy"
+        },
+        {
+          "word": "decline",
+          "pos": "v, n",
+          "ipa": "/dɪˈklaɪn/",
+          "meaningVi": "suy giảm"
+        },
+        {
+          "word": "environment",
+          "pos": "n",
+          "ipa": "/ɪnˈvaɪrənmənt/",
+          "meaningVi": "môi trường"
+        },
+        {
+          "word": "impact",
+          "pos": "n, v",
+          "ipa": "/ˈɪmpækt/",
+          "meaningVi": "tác động"
+        },
+        {
+          "word": "incentive",
+          "pos": "n",
+          "ipa": "/ɪnˈsentɪv/",
+          "meaningVi": "động lực"
+        },
+        {
+          "word": "indicator",
+          "pos": "n",
+          "ipa": "/ˈɪndɪkeɪtə(r)/",
+          "meaningVi": "chỉ số"
+        },
+        {
+          "word": "infrastructure",
+          "pos": "n",
+          "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
+          "meaningVi": "cơ sở hạ tầng"
+        },
+        {
+          "word": "initiative",
+          "pos": "n",
+          "ipa": "/ɪˈnɪʃətɪv/",
+          "meaningVi": "sáng kiến"
+        },
+        {
+          "word": "investment",
+          "pos": "n",
+          "ipa": "/ɪnˈvestmənt/",
+          "meaningVi": "đầu tư"
+        },
+        {
+          "word": "legislation",
+          "pos": "n",
+          "ipa": "/ˌledʒɪˈsleɪʃən/",
+          "meaningVi": "luật pháp"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-07",
+      "stub": false
+    },
+    {
+      "slug": "band-80-08",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 220,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 08",
+        "en": "IELTS Band 8.0 – Set 08"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: attribute, catalyst, consecutive…",
+        "en": "Band 8.0 vocabulary: attribute, catalyst, consecutive…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "attribute",
+          "pos": "v, n",
+          "ipa": "/əˈtrɪbjuːt/",
+          "meaningVi": "quy cho"
+        },
+        {
+          "word": "catalyst",
+          "pos": "n",
+          "ipa": "/ˈkætəlɪst/",
+          "meaningVi": "chất xúc tác"
+        },
+        {
+          "word": "consecutive",
+          "pos": "adj",
+          "ipa": "/kənˈsekjʊtɪv/",
+          "meaningVi": "liên tiếp"
+        },
+        {
+          "word": "considerable",
+          "pos": "adj",
+          "ipa": "/kənˈsɪdərəbl/",
+          "meaningVi": "đáng kể"
+        },
+        {
+          "word": "constitute",
+          "pos": "v",
+          "ipa": "/ˈkɒnstɪtʃuːt/",
+          "meaningVi": "cấu thành"
+        },
+        {
+          "word": "literacy",
+          "pos": "n",
+          "ipa": "/ˈlɪtərəsi/",
+          "meaningVi": "khả năng đọc viết"
+        },
+        {
+          "word": "migration",
+          "pos": "n",
+          "ipa": "/mɪˈɡreɪʃən/",
+          "meaningVi": "sự di cư"
+        },
+        {
+          "word": "objective",
+          "pos": "n, adj",
+          "ipa": "/əbˈdʒektɪv/",
+          "meaningVi": "mục tiêu"
+        },
+        {
+          "word": "participation",
+          "pos": "n",
+          "ipa": "/pɑːˌtɪsɪˈpeɪʃən/",
+          "meaningVi": "sự tham gia"
+        },
+        {
+          "word": "priority",
+          "pos": "n",
+          "ipa": "/praɪˈɒrəti/",
+          "meaningVi": "ưu tiên"
+        },
+        {
+          "word": "productivity",
+          "pos": "n",
+          "ipa": "/ˌprɒdʌkˈtɪvəti/",
+          "meaningVi": "năng suất"
+        },
+        {
+          "word": "regulation",
+          "pos": "n",
+          "ipa": "/ˌreɡjʊˈleɪʃən/",
+          "meaningVi": "quy định"
+        },
+        {
+          "word": "resilience",
+          "pos": "n",
+          "ipa": "/rɪˈzɪliəns/",
+          "meaningVi": "khả năng phục hồi"
+        },
+        {
+          "word": "resource",
+          "pos": "n",
+          "ipa": "/rɪˈzɔːs/",
+          "meaningVi": "nguồn lực"
+        },
+        {
+          "word": "revenue",
+          "pos": "n",
+          "ipa": "/ˈrevənjuː/",
+          "meaningVi": "doanh thu"
+        },
+        {
+          "word": "shortage",
+          "pos": "n",
+          "ipa": "/ˈʃɔːtɪdʒ/",
+          "meaningVi": "sự thiếu hụt"
+        },
+        {
+          "word": "strategy",
+          "pos": "n",
+          "ipa": "/ˈstrætədʒi/",
+          "meaningVi": "chiến lược"
+        },
+        {
+          "word": "technology",
+          "pos": "n",
+          "ipa": "/tekˈnɒlədʒi/",
+          "meaningVi": "công nghệ"
+        },
+        {
+          "word": "tendency",
+          "pos": "n",
+          "ipa": "/ˈtendənsi/",
+          "meaningVi": "xu hướng"
+        },
+        {
+          "word": "welfare",
+          "pos": "n",
+          "ipa": "/ˈwelfeə(r)/",
+          "meaningVi": "phúc lợi"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-08",
+      "stub": false
+    },
+    {
+      "slug": "band-80-09",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 221,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 09",
+        "en": "IELTS Band 8.0 – Set 09"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: literacy, migration, objective…",
+        "en": "Band 8.0 vocabulary: literacy, migration, objective…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "literacy",
+          "pos": "n",
+          "ipa": "/ˈlɪtərəsi/",
+          "meaningVi": "khả năng đọc viết"
+        },
+        {
+          "word": "migration",
+          "pos": "n",
+          "ipa": "/mɪˈɡreɪʃən/",
+          "meaningVi": "sự di cư"
+        },
+        {
+          "word": "objective",
+          "pos": "n, adj",
+          "ipa": "/əbˈdʒektɪv/",
+          "meaningVi": "mục tiêu"
+        },
+        {
+          "word": "participation",
+          "pos": "n",
+          "ipa": "/pɑːˌtɪsɪˈpeɪʃən/",
+          "meaningVi": "sự tham gia"
+        },
+        {
+          "word": "priority",
+          "pos": "n",
+          "ipa": "/praɪˈɒrəti/",
+          "meaningVi": "ưu tiên"
+        },
+        {
+          "word": "adaptation",
+          "pos": "n",
+          "ipa": "/ˌædæpˈteɪʃən/",
+          "meaningVi": "sự thích nghi"
+        },
+        {
+          "word": "biodiversity",
+          "pos": "n",
+          "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+          "meaningVi": "đa dạng sinh học"
+        },
+        {
+          "word": "collaboration",
+          "pos": "n",
+          "ipa": "/kəˌlæbəˈreɪʃən/",
+          "meaningVi": "sự hợp tác"
+        },
+        {
+          "word": "conservation",
+          "pos": "n",
+          "ipa": "/ˌkɒnsəˈveɪʃən/",
+          "meaningVi": "bảo tồn"
+        },
+        {
+          "word": "consumption",
+          "pos": "n",
+          "ipa": "/kənˈsʌmpʃən/",
+          "meaningVi": "sự tiêu thụ"
+        },
+        {
+          "word": "demographic",
+          "pos": "adj",
+          "ipa": "/ˌdeməˈɡræfɪk/",
+          "meaningVi": "nhân khẩu học"
+        },
+        {
+          "word": "ecosystem",
+          "pos": "n",
+          "ipa": "/ˈiːkəʊsɪstəm/",
+          "meaningVi": "hệ sinh thái"
+        },
+        {
+          "word": "emission",
+          "pos": "n",
+          "ipa": "/ɪˈmɪʃən/",
+          "meaningVi": "khí thải"
+        },
+        {
+          "word": "employment",
+          "pos": "n",
+          "ipa": "/ɪmˈplɔɪmənt/",
+          "meaningVi": "việc làm"
+        },
+        {
+          "word": "globalization",
+          "pos": "n",
+          "ipa": "/ˌɡləʊbəlaɪˈzeɪʃən/",
+          "meaningVi": "toàn cầu hóa"
+        },
+        {
+          "word": "innovation",
+          "pos": "n",
+          "ipa": "/ˌɪnəˈveɪʃən/",
+          "meaningVi": "sự đổi mới"
+        },
+        {
+          "word": "nutrition",
+          "pos": "n",
+          "ipa": "/nuːˈtrɪʃən/",
+          "meaningVi": "dinh dưỡng"
+        },
+        {
+          "word": "poverty",
+          "pos": "n",
+          "ipa": "/ˈpɒvəti/",
+          "meaningVi": "nghèo đói"
+        },
+        {
+          "word": "qualification",
+          "pos": "n",
+          "ipa": "/ˌkwɒlɪfɪˈkeɪʃən/",
+          "meaningVi": "trình độ"
+        },
+        {
+          "word": "urbanization",
+          "pos": "n",
+          "ipa": "/ˌɜːbənaɪˈzeɪʃən/",
+          "meaningVi": "đô thị hóa"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-09",
+      "stub": false
+    },
+    {
+      "slug": "band-80-10",
+      "track": "vocabulary",
+      "collection": "band",
+      "order": 222,
+      "title": {
+        "vi": "IELTS Band 8.0 – Set 10",
+        "en": "IELTS Band 8.0 – Set 10"
+      },
+      "summary": {
+        "vi": "Từ vựng Band 8.0: adaptation, biodiversity, collaboration…",
+        "en": "Band 8.0 vocabulary: adaptation, biodiversity, collaboration…"
+      },
+      "videoUrl": "",
+      "theoryHtml": {
+        "vi": "<p>Học 20 từ vựng IELTS Band 7.0–8.0 qua flashcard — phiên âm, từ loại và nghĩa tiếng Việt.</p>",
+        "en": "<p>Learn 20 IELTS Band 7.0–8.0 words with flashcards — pronunciation, part of speech, and Vietnamese meaning.</p>"
+      },
+      "words": [
+        {
+          "word": "adaptation",
+          "pos": "n",
+          "ipa": "/ˌædæpˈteɪʃən/",
+          "meaningVi": "sự thích nghi"
+        },
+        {
+          "word": "biodiversity",
+          "pos": "n",
+          "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+          "meaningVi": "đa dạng sinh học"
+        },
+        {
+          "word": "collaboration",
+          "pos": "n",
+          "ipa": "/kəˌlæbəˈreɪʃən/",
+          "meaningVi": "sự hợp tác"
+        },
+        {
+          "word": "conservation",
+          "pos": "n",
+          "ipa": "/ˌkɒnsəˈveɪʃən/",
+          "meaningVi": "bảo tồn"
+        },
+        {
+          "word": "consumption",
+          "pos": "n",
+          "ipa": "/kənˈsʌmpʃən/",
+          "meaningVi": "sự tiêu thụ"
+        },
+        {
+          "word": "accessibility",
+          "pos": "n",
+          "ipa": "/əkˌsesəˈbɪləti/",
+          "meaningVi": "khả năng tiếp cận"
+        },
+        {
+          "word": "accountability",
+          "pos": "n",
+          "ipa": "/əˌkaʊntəˈbɪləti/",
+          "meaningVi": "trách nhiệm giải trình"
+        },
+        {
+          "word": "advancement",
+          "pos": "n",
+          "ipa": "/ədˈvɑːnsmənt/",
+          "meaningVi": "sự tiến bộ"
+        },
+        {
+          "word": "assessment",
+          "pos": "n",
+          "ipa": "/əˈsesmənt/",
+          "meaningVi": "đánh giá"
+        },
+        {
+          "word": "competency",
+          "pos": "n",
+          "ipa": "/ˈkɒmpɪtənsi/",
+          "meaningVi": "năng lực"
+        },
+        {
+          "word": "diversity",
+          "pos": "n",
+          "ipa": "/daɪˈvɜːsəti/",
+          "meaningVi": "sự đa dạng"
+        },
+        {
+          "word": "efficiency",
+          "pos": "n",
+          "ipa": "/ɪˈfɪʃənsi/",
+          "meaningVi": "hiệu quả"
+        },
+        {
+          "word": "entrepreneurship",
+          "pos": "n",
+          "ipa": "/ˌɒntrəprəˈnɜːʃəp/",
+          "meaningVi": "tinh thần khởi nghiệp"
+        },
+        {
+          "word": "equality",
+          "pos": "n",
+          "ipa": "/ɪˈkwɒləti/",
+          "meaningVi": "sự bình đẳng"
+        },
+        {
+          "word": "expenditure",
+          "pos": "n",
+          "ipa": "/ɪkˈspendɪtʃə(r)/",
+          "meaningVi": "chi tiêu"
+        },
+        {
+          "word": "implementation",
+          "pos": "n",
+          "ipa": "/ˌɪmplɪmenˈteɪʃən/",
+          "meaningVi": "sự triển khai"
+        },
+        {
+          "word": "intervention",
+          "pos": "n",
+          "ipa": "/ˌɪntəˈvenʃən/",
+          "meaningVi": "sự can thiệp"
+        },
+        {
+          "word": "optimization",
+          "pos": "n",
+          "ipa": "/ˌɒptaɪˈmeɪʃən/",
+          "meaningVi": "tối ưu hóa"
+        },
+        {
+          "word": "sustainability",
+          "pos": "n",
+          "ipa": "/səˌsteɪnəˈbɪləti/",
+          "meaningVi": "tính bền vững"
+        },
+        {
+          "word": "transparency",
+          "pos": "n",
+          "ipa": "/trænˈspærənsi/",
+          "meaningVi": "tính minh bạch"
+        }
+      ],
+      "exercises": [],
+      "id": "vocab-band-80-10",
+      "stub": false
     }
   ]
 }

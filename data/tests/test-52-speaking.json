@@ -1,0 +1,142 @@
+{
+  "title": "Test 52.C15.02 - Speaking",
+  "slug": "test-52-speaking",
+  "skill": "SPEAKING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 15,
+  "tags": [
+    "#IELTS Academic",
+    "#Speaking",
+    "#Cambridge 15"
+  ],
+  "description": "IELTS Academic Speaking practice test 52 (Part 1 · Part 2 · Part 3).",
+  "parts": [
+    {
+      "title": "Part 1",
+      "order": 0,
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "How many languages can you speak? [Why/Why not?]",
+            "topic": "Languages",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "How useful will English be to you in your future? [Why/Why not?]",
+            "topic": "Languages",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What do you remember about learning languages at school? [Why/Why not?]",
+            "topic": "Languages",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What do you think would be the hardest language for you to learn? [Why?]",
+            "topic": "Languages",
+            "speakingPart": 1
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "order": 1,
+      "questions": [
+        {
+          "number": 5,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Describe a website that you bought something from.\n\nYou should say:\n• what the website is\n• what you bought from this website\n• how satisfied you were with what you bought\nand explain what you liked or disliked about using this website.",
+            "speakingPart": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "order": 2,
+      "questions": [
+        {
+          "number": 6,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What kinds of things do people in your country often buy from online shops?",
+            "topic": "Shopping online",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 7,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why do you think online shopping has become so popular nowadays?",
+            "topic": "Shopping online",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 8,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What are some possible disadvantages of buying things from online shops?",
+            "topic": "Shopping online",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 9,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why do many people today keep buying things which they do not need?",
+            "topic": "The culture of consumerism",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 10,
+          "order": 4,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you believe the benefits of a consumer society outweigh the disadvantages?",
+            "topic": "The culture of consumerism",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 11,
+          "order": 5,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "How possible is it to avoid the culture of consumerism?",
+            "topic": "The culture of consumerism",
+            "speakingPart": 3
+          }
+        }
+      ]
+    }
+  ]
+}

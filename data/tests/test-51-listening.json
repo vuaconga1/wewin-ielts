@@ -1,0 +1,783 @@
+{
+  "title": "Test 51.C15.01 - Listening",
+  "slug": "test-51-listening",
+  "skill": "LISTENING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 40,
+  "tags": [
+    "#IELTS Academic",
+    "#Listening",
+    "#Cambridge 15"
+  ],
+  "description": "IELTS 15 Academic Practice Test 1 - Listening",
+  "audioFiles": [
+    "/uploads/audio/test-51-section-1.m4a",
+    "/uploads/audio/test-51-section-2.m4a",
+    "/uploads/audio/test-51-section-3.m4a",
+    "/uploads/audio/test-51-section-4.m4a"
+  ],
+  "parts": [
+    {
+      "title": "Part 1",
+      "content": "Questions 1–10\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]Bankside Recruitment Agency[[/ntitle]]\n\n[[b0]]Address of agency: 497 Eastside, Docklands\n[[b0]]Name of agent: Becky 1 ...............\n[[b0]]Phone number: 07866 510333\n[[b0]]Best to call her in the 2 ...............\n\n**Typical jobs**\n[[b0]]Clerical and admin roles, mainly in the finance industry\n[[b0]]Must have good 3 ............... skills\n[[b0]]Jobs are usually for at least one 4 ...............\n[[b0]]Pay is usually £ 5 ............... per hour\n\n**Registration process**\n[[b0]]Wear a 6 ............... to the interview\n[[b0]]Must bring your 7 ............... to the interview\n[[b0]]They will ask questions about each applicant's 8 ...............\n\n**Advantages of using an agency**\n[[b0]]The 9 ............... you receive at interview will benefit you\n[[b0]]Will get access to vacancies which are not advertised\n[[b0]]Less 10 ............... is involved in applying for jobs\n[[/box]]",
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Name of agent: Becky ________",
+            "blank": true
+          },
+          "correctAnswer": "Jamieson"
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Best to call her in the ________",
+            "blank": true
+          },
+          "correctAnswer": "afternoon"
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Must have good ________ skills",
+            "blank": true
+          },
+          "correctAnswer": "communication"
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Jobs are usually for at least one ________",
+            "blank": true
+          },
+          "correctAnswer": "week"
+        },
+        {
+          "number": 5,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Pay is usually £ ________ per hour",
+            "blank": true
+          },
+          "correctAnswer": "10/ten",
+          "acceptableAnswers": [
+            "10",
+            "ten"
+          ]
+        },
+        {
+          "number": 6,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Wear a ________ to the interview",
+            "blank": true
+          },
+          "correctAnswer": "suit"
+        },
+        {
+          "number": 7,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Must bring your ________ to the interview",
+            "blank": true
+          },
+          "correctAnswer": "passport"
+        },
+        {
+          "number": 8,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "They will ask questions about each applicant's ________",
+            "blank": true
+          },
+          "correctAnswer": "personality"
+        },
+        {
+          "number": 9,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "The ________ you receive at interview will benefit you",
+            "blank": true
+          },
+          "correctAnswer": "feedback"
+        },
+        {
+          "number": 10,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Less ________ is involved in applying for jobs",
+            "blank": true
+          },
+          "correctAnswer": "time"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-51-section-1.m4a"
+      },
+      "order": 0
+    },
+    {
+      "title": "Part 2",
+      "content": "Questions 11–14\nChoose the correct letter, A, B or C.\n\nMatthews Island Holidays\n11 According to the speaker, the company\nA has been in business for longer than most of its competitors.\nB arranges holidays to more destinations than its competitors.\nC has more customers than its competitors.\n\n12 Where can customers meet the tour manager before travelling to the Isle of Man?\nA Liverpool\nB Heysham\nC Luton\n\n13 How many lunches are included in the price of the holiday?\nA three\nB four\nC five\n\n14 Customers have to pay extra for\nA guaranteeing themselves a larger room.\nB booking at short notice.\nC transferring to another date.\n\nQuestions 15–20\nComplete the table below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\nTimetable for Isle of Man holiday\n| Day | Activity | Notes |\n| --- | --- | --- |\n| Day 1 | Arrive | Introduction by manager<br>Hotel dining room has view of the 15 ............... |\n| Day 2 | Tynwald Exhibition and Peel | Tynwald may have been founded in 16 ............... not 979. |\n| Day 3 | Trip to Snaefell | Travel along promenade in a tram; train to Laxey; train to the 17 ............... of Snaefell |\n| Day 4 | Free day | Company provides a 18 ............... for local transport and heritage sites. |\n| Day 5 | Take the 19 ............... railway train from Douglas to Port Erin | Free time, then coach to Castletown – former 20 ............... has old castle. |\n| Day 6 | Leave | Leave the island by ferry or plane |",
+      "questions": [
+        {
+          "number": 11,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "According to the speaker, the company",
+            "options": [
+              {
+                "label": "A",
+                "text": "has been in business for longer than most of its competitors."
+              },
+              {
+                "label": "B",
+                "text": "arranges holidays to more destinations than its competitors."
+              },
+              {
+                "label": "C",
+                "text": "has more customers than its competitors."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 12,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Where can customers meet the tour manager before travelling to the Isle of Man?",
+            "options": [
+              {
+                "label": "A",
+                "text": "Liverpool"
+              },
+              {
+                "label": "B",
+                "text": "Heysham"
+              },
+              {
+                "label": "C",
+                "text": "Luton"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 13,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "How many lunches are included in the price of the holiday?",
+            "options": [
+              {
+                "label": "A",
+                "text": "three"
+              },
+              {
+                "label": "B",
+                "text": "four"
+              },
+              {
+                "label": "C",
+                "text": "five"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 14,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Customers have to pay extra for",
+            "options": [
+              {
+                "label": "A",
+                "text": "guaranteeing themselves a larger room."
+              },
+              {
+                "label": "B",
+                "text": "booking at short notice."
+              },
+              {
+                "label": "C",
+                "text": "transferring to another date."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 15,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Hotel dining room has view of the ________",
+            "blank": true
+          },
+          "correctAnswer": "river"
+        },
+        {
+          "number": 16,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Tynwald may have been founded in ________ not 979.",
+            "blank": true
+          },
+          "correctAnswer": "1422"
+        },
+        {
+          "number": 17,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "train to the ________ of Snaefell",
+            "blank": true
+          },
+          "correctAnswer": "top"
+        },
+        {
+          "number": 18,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Company provides a ________ for local transport and heritage sites.",
+            "blank": true
+          },
+          "correctAnswer": "pass"
+        },
+        {
+          "number": 19,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Take the ________ railway train from Douglas to Port Erin",
+            "blank": true
+          },
+          "correctAnswer": "steam"
+        },
+        {
+          "number": 20,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Castletown – former ________ has old castle.",
+            "blank": true
+          },
+          "correctAnswer": "capital"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-51-section-2.m4a"
+      },
+      "order": 1
+    },
+    {
+      "title": "Part 3",
+      "content": "Questions 21–26\nWhat did findings of previous research claim about the personality traits a child is likely to have because of their position in the family?\nChoose SIX answers from the box and write the correct letter, A–H, next to Questions 21–26.\n\nPersonality Traits\nA outgoing\nB selfish\nC independent\nD attention-seeking\nE introverted\nF co-operative\nG caring\nH competitive\n\nPosition in family\n21 the eldest child\n22 a middle child\n23 the youngest child\n24 a twin\n25 an only child\n26 a child with much older siblings\n\nQuestions 27 and 28\nChoose the correct letter, A, B or C.\n\n27 What do the speakers say about the evidence relating to birth order and academic success?\nA There is conflicting evidence about whether oldest children perform best in intelligence tests.\nB There is little doubt that birth order has less influence on academic achievement than socio-economic status.\nC Some studies have neglected to include important factors such as family size.\n\n28 What does Ruth think is surprising about the difference in oldest children's academic performance?\nA It is mainly thanks to their roles as teachers for their younger siblings.\nB The advantages they have only lead to a slightly higher level of achievement.\nC The extra parental attention they receive at a young age makes little difference.\n\nQuestions 29 and 30\nChoose TWO letters, A–E.\nWhich TWO experiences of sibling rivalry do the speakers agree has been valuable for them?\nA learning to share\nB learning to stand up for oneself\nC learning to be a good loser\nD learning to be tolerant\nE learning to say sorry",
+      "questions": [
+        {
+          "number": 21,
+          "order": 0,
+          "type": "MATCHING",
+          "content": {
+            "stem": "the eldest child",
+            "options": [
+              {
+                "label": "A",
+                "text": "outgoing"
+              },
+              {
+                "label": "B",
+                "text": "selfish"
+              },
+              {
+                "label": "C",
+                "text": "independent"
+              },
+              {
+                "label": "D",
+                "text": "attention-seeking"
+              },
+              {
+                "label": "E",
+                "text": "introverted"
+              },
+              {
+                "label": "F",
+                "text": "co-operative"
+              },
+              {
+                "label": "G",
+                "text": "caring"
+              },
+              {
+                "label": "H",
+                "text": "competitive"
+              }
+            ]
+          },
+          "correctAnswer": "G"
+        },
+        {
+          "number": 22,
+          "order": 1,
+          "type": "MATCHING",
+          "content": {
+            "stem": "a middle child",
+            "options": [
+              {
+                "label": "A",
+                "text": "outgoing"
+              },
+              {
+                "label": "B",
+                "text": "selfish"
+              },
+              {
+                "label": "C",
+                "text": "independent"
+              },
+              {
+                "label": "D",
+                "text": "attention-seeking"
+              },
+              {
+                "label": "E",
+                "text": "introverted"
+              },
+              {
+                "label": "F",
+                "text": "co-operative"
+              },
+              {
+                "label": "G",
+                "text": "caring"
+              },
+              {
+                "label": "H",
+                "text": "competitive"
+              }
+            ]
+          },
+          "correctAnswer": "F"
+        },
+        {
+          "number": 23,
+          "order": 2,
+          "type": "MATCHING",
+          "content": {
+            "stem": "the youngest child",
+            "options": [
+              {
+                "label": "A",
+                "text": "outgoing"
+              },
+              {
+                "label": "B",
+                "text": "selfish"
+              },
+              {
+                "label": "C",
+                "text": "independent"
+              },
+              {
+                "label": "D",
+                "text": "attention-seeking"
+              },
+              {
+                "label": "E",
+                "text": "introverted"
+              },
+              {
+                "label": "F",
+                "text": "co-operative"
+              },
+              {
+                "label": "G",
+                "text": "caring"
+              },
+              {
+                "label": "H",
+                "text": "competitive"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 24,
+          "order": 3,
+          "type": "MATCHING",
+          "content": {
+            "stem": "a twin",
+            "options": [
+              {
+                "label": "A",
+                "text": "outgoing"
+              },
+              {
+                "label": "B",
+                "text": "selfish"
+              },
+              {
+                "label": "C",
+                "text": "independent"
+              },
+              {
+                "label": "D",
+                "text": "attention-seeking"
+              },
+              {
+                "label": "E",
+                "text": "introverted"
+              },
+              {
+                "label": "F",
+                "text": "co-operative"
+              },
+              {
+                "label": "G",
+                "text": "caring"
+              },
+              {
+                "label": "H",
+                "text": "competitive"
+              }
+            ]
+          },
+          "correctAnswer": "E"
+        },
+        {
+          "number": 25,
+          "order": 4,
+          "type": "MATCHING",
+          "content": {
+            "stem": "an only child",
+            "options": [
+              {
+                "label": "A",
+                "text": "outgoing"
+              },
+              {
+                "label": "B",
+                "text": "selfish"
+              },
+              {
+                "label": "C",
+                "text": "independent"
+              },
+              {
+                "label": "D",
+                "text": "attention-seeking"
+              },
+              {
+                "label": "E",
+                "text": "introverted"
+              },
+              {
+                "label": "F",
+                "text": "co-operative"
+              },
+              {
+                "label": "G",
+                "text": "caring"
+              },
+              {
+                "label": "H",
+                "text": "competitive"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 26,
+          "order": 5,
+          "type": "MATCHING",
+          "content": {
+            "stem": "a child with much older siblings",
+            "options": [
+              {
+                "label": "A",
+                "text": "outgoing"
+              },
+              {
+                "label": "B",
+                "text": "selfish"
+              },
+              {
+                "label": "C",
+                "text": "independent"
+              },
+              {
+                "label": "D",
+                "text": "attention-seeking"
+              },
+              {
+                "label": "E",
+                "text": "introverted"
+              },
+              {
+                "label": "F",
+                "text": "co-operative"
+              },
+              {
+                "label": "G",
+                "text": "caring"
+              },
+              {
+                "label": "H",
+                "text": "competitive"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 27,
+          "order": 6,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What do the speakers say about the evidence relating to birth order and academic success?",
+            "options": [
+              {
+                "label": "A",
+                "text": "There is conflicting evidence about whether oldest children perform best in intelligence tests."
+              },
+              {
+                "label": "B",
+                "text": "There is little doubt that birth order has less influence on academic achievement than socio-economic status."
+              },
+              {
+                "label": "C",
+                "text": "Some studies have neglected to include important factors such as family size."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 28,
+          "order": 7,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What does Ruth think is surprising about the difference in oldest children's academic performance?",
+            "options": [
+              {
+                "label": "A",
+                "text": "It is mainly thanks to their roles as teachers for their younger siblings."
+              },
+              {
+                "label": "B",
+                "text": "The advantages they have only lead to a slightly higher level of achievement."
+              },
+              {
+                "label": "C",
+                "text": "The extra parental attention they receive at a young age makes little difference."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 29,
+          "order": 8,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO experiences of sibling rivalry do the speakers agree has been valuable for them?",
+            "options": [
+              {
+                "label": "A",
+                "text": "learning to share"
+              },
+              {
+                "label": "B",
+                "text": "learning to stand up for oneself"
+              },
+              {
+                "label": "C",
+                "text": "learning to be a good loser"
+              },
+              {
+                "label": "D",
+                "text": "learning to be tolerant"
+              },
+              {
+                "label": "E",
+                "text": "learning to say sorry"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              29,
+              30
+            ]
+          },
+          "correctAnswer": "B",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "number": 30,
+          "order": 9,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 29
+          },
+          "correctAnswer": "D",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-51-section-3.m4a"
+      },
+      "order": 2
+    },
+    {
+      "title": "Part 4",
+      "content": "Questions 31–40\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]The Eucalyptus Tree in Australia[[/ntitle]]\n\n**Importance**\n[[b0]]it provides 31 ............... and food for a wide range of species\n[[b0]]its leaves provide 32 ............... which is used to make a disinfectant\n\n**Reasons for present decline in number**\n\n**A) Diseases**\n(i) 'Mundulla Yellows'\n[[b0]]Cause – lime used for making 33 ............... was absorbed\n– trees were unable to take in necessary iron through their roots\n(ii) 'Bell-miner Associated Die-back'\n[[b0]]Cause – 34 ............... feed on eucalyptus leaves\n– they secrete a substance containing sugar\n– bell-miner birds are attracted by this and keep away other species\n\n**B) Bushfires**\nWilliam Jackson's theory:\n[[b0]]high-frequency bushfires have impact on vegetation, resulting in the growth of 35 ...............\n[[b0]]mid-frequency bushfires result in the growth of eucalyptus forests, because they:\n[[b1]]– make more 36 ............... available to the trees\n[[b1]]– maintain the quality of the 37 ...............\n[[b0]]low-frequency bushfires result in the growth of '38 ............... rainforest', which is:\n[[b1]]– a 39 ............... ecosystem\n[[b1]]– an ideal environment for the 40 ............... of the bell-miner\n[[/box]]",
+      "questions": [
+        {
+          "number": 31,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "it provides ________ and food for a wide range of species",
+            "blank": true
+          },
+          "correctAnswer": "shelter"
+        },
+        {
+          "number": 32,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "its leaves provide ________ which is used to make a disinfectant",
+            "blank": true
+          },
+          "correctAnswer": "oil"
+        },
+        {
+          "number": 33,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "lime used for making ________ was absorbed",
+            "blank": true
+          },
+          "correctAnswer": "roads"
+        },
+        {
+          "number": 34,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "________ feed on eucalyptus leaves",
+            "blank": true
+          },
+          "correctAnswer": "insects"
+        },
+        {
+          "number": 35,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "resulting in the growth of ________",
+            "blank": true
+          },
+          "correctAnswer": "grass(es)",
+          "acceptableAnswers": [
+            "grass",
+            "grasses"
+          ]
+        },
+        {
+          "number": 36,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "make more ________ available to the trees",
+            "blank": true
+          },
+          "correctAnswer": "water"
+        },
+        {
+          "number": 37,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "maintain the quality of the ________",
+            "blank": true
+          },
+          "correctAnswer": "soil"
+        },
+        {
+          "number": 38,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "result in the growth of '________ rainforest'",
+            "blank": true
+          },
+          "correctAnswer": "dry"
+        },
+        {
+          "number": 39,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "a ________ ecosystem",
+            "blank": true
+          },
+          "correctAnswer": "simple"
+        },
+        {
+          "number": 40,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "an ideal environment for the ________ of the bell-miner",
+            "blank": true
+          },
+          "correctAnswer": "nest(s)",
+          "acceptableAnswers": [
+            "nest",
+            "nests"
+          ]
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-51-section-4.m4a"
+      },
+      "order": 3
+    }
+  ]
+}

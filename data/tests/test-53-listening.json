@@ -1,0 +1,683 @@
+{
+  "title": "Test 53.C15.03 - Listening",
+  "slug": "test-53-listening",
+  "skill": "LISTENING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 40,
+  "tags": [
+    "#IELTS Academic",
+    "#Listening",
+    "#Cambridge 15"
+  ],
+  "description": "IELTS 15 Academic Practice Test 3 - Listening",
+  "audioFiles": [
+    "/uploads/audio/test-53-section-1.m4a",
+    "/uploads/audio/test-53-section-2.m4a",
+    "/uploads/audio/test-53-section-3.m4a",
+    "/uploads/audio/test-53-section-4.m4a"
+  ],
+  "parts": [
+    {
+      "title": "Part 1",
+      "content": "Questions 1–10\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]Employment Agency: Possible Jobs[[/ntitle]]\n\n**First Job**\nAdministrative assistant in a company that produces 1 ............... (North London)\n\nResponsibilities\n[[b0]]data entry\n[[b0]]go to 2 ............... and take notes\n[[b0]]general admin\n[[b0]]management of 3 ...............\n\nRequirements\n[[b0]]good computer skills including spreadsheets\n[[b0]]good interpersonal skills\n[[b0]]attention to 4 ...............\n\nExperience\n[[b0]]need a minimum of 5 ............... of experience of teleconferencing\n\n**Second Job**\nWarehouse assistant in South London\n\nResponsibilities\n[[b0]]stock management\n[[b0]]managing 6 ...............\n\nRequirements\n[[b0]]ability to work with numbers\n[[b0]]good computer skills\n[[b0]]very organised and 7 ...............\n[[b0]]good communication skills\n[[b0]]used to working in a 8 ...............\n[[b0]]able to cope with items that are 9 ...............\n\nNeed experience of\n[[b0]]driving in London\n[[b0]]warehouse work\n[[b0]]10 ............... service\n[[/box]]",
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Administrative assistant in a company that produces ________ (North London)",
+            "blank": true
+          },
+          "correctAnswer": "furniture"
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "go to ________ and take notes",
+            "blank": true
+          },
+          "correctAnswer": "meetings"
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "management of ________",
+            "blank": true
+          },
+          "correctAnswer": "diary"
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "attention to ________",
+            "blank": true
+          },
+          "correctAnswer": "detail(s)",
+          "acceptableAnswers": [
+            "detail",
+            "details"
+          ]
+        },
+        {
+          "number": 5,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "need a minimum of ________ of experience of teleconferencing",
+            "blank": true
+          },
+          "correctAnswer": "1 / one year",
+          "acceptableAnswers": [
+            "1 year",
+            "one year"
+          ]
+        },
+        {
+          "number": 6,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "managing ________",
+            "blank": true
+          },
+          "correctAnswer": "deliveries"
+        },
+        {
+          "number": 7,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "very organised and ________",
+            "blank": true
+          },
+          "correctAnswer": "tidy"
+        },
+        {
+          "number": 8,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "used to working in a ________",
+            "blank": true
+          },
+          "correctAnswer": "team"
+        },
+        {
+          "number": 9,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "able to cope with items that are ________",
+            "blank": true
+          },
+          "correctAnswer": "heavy"
+        },
+        {
+          "number": 10,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Need experience of ________ service",
+            "blank": true
+          },
+          "correctAnswer": "customer"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-53-section-1.m4a"
+      },
+      "order": 0
+    },
+    {
+      "title": "Part 2",
+      "content": "Questions 11–16\nChoose the correct letter, A, B or C.\n\nStreet Play Scheme\n11 When did the Street Play Scheme first take place?\nA two years ago\nB three years ago\nC six years ago\n\n12 How often is Beechwood Road closed to traffic now?\nA once a week\nB on Saturdays and Sundays\nC once a month\n\n13 Who is responsible for closing the road?\nA a council official\nB the police\nC local wardens\n\n14 Residents who want to use their cars\nA have to park in another street.\nB must drive very slowly.\nC need permission from a warden.\n\n15 Alice says that Street Play Schemes are most needed in\nA wealthy areas.\nB quiet suburban areas.\nC areas with heavy traffic.\n\n16 What has been the reaction of residents who are not parents?\nA Many of them were unhappy at first.\nB They like seeing children play in the street.\nC They are surprised by the lack of noise.\n\nQuestions 17 and 18\nChoose TWO letters, A–E.\nWhich TWO benefits for children does Alice think are the most important?\nA increased physical activity\nB increased sense of independence\nC opportunity to learn new games\nD opportunity to be part of a community\nE opportunity to make new friends\n\nQuestions 19 and 20\nChoose TWO letters, A–E.\nWhich TWO results of the King Street experiment surprised Alice?\nA more shoppers\nB improved safety\nC less air pollution\nD more relaxed atmosphere\nE less noise pollution",
+      "questions": [
+        {
+          "number": 11,
+          "order": 0,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "When did the Street Play Scheme first take place?",
+            "options": [
+              {
+                "label": "A",
+                "text": "two years ago"
+              },
+              {
+                "label": "B",
+                "text": "three years ago"
+              },
+              {
+                "label": "C",
+                "text": "six years ago"
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 12,
+          "order": 1,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "How often is Beechwood Road closed to traffic now?",
+            "options": [
+              {
+                "label": "A",
+                "text": "once a week"
+              },
+              {
+                "label": "B",
+                "text": "on Saturdays and Sundays"
+              },
+              {
+                "label": "C",
+                "text": "once a month"
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 13,
+          "order": 2,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Who is responsible for closing the road?",
+            "options": [
+              {
+                "label": "A",
+                "text": "a council official"
+              },
+              {
+                "label": "B",
+                "text": "the police"
+              },
+              {
+                "label": "C",
+                "text": "local wardens"
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 14,
+          "order": 3,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Residents who want to use their cars",
+            "options": [
+              {
+                "label": "A",
+                "text": "have to park in another street."
+              },
+              {
+                "label": "B",
+                "text": "must drive very slowly."
+              },
+              {
+                "label": "C",
+                "text": "need permission from a warden."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 15,
+          "order": 4,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Alice says that Street Play Schemes are most needed in",
+            "options": [
+              {
+                "label": "A",
+                "text": "wealthy areas."
+              },
+              {
+                "label": "B",
+                "text": "quiet suburban areas."
+              },
+              {
+                "label": "C",
+                "text": "areas with heavy traffic."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 16,
+          "order": 5,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "What has been the reaction of residents who are not parents?",
+            "options": [
+              {
+                "label": "A",
+                "text": "Many of them were unhappy at first."
+              },
+              {
+                "label": "B",
+                "text": "They like seeing children play in the street."
+              },
+              {
+                "label": "C",
+                "text": "They are surprised by the lack of noise."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        },
+        {
+          "number": 17,
+          "order": 6,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO benefits for children does Alice think are the most important?",
+            "options": [
+              {
+                "label": "A",
+                "text": "increased physical activity"
+              },
+              {
+                "label": "B",
+                "text": "increased sense of independence"
+              },
+              {
+                "label": "C",
+                "text": "opportunity to learn new games"
+              },
+              {
+                "label": "D",
+                "text": "opportunity to be part of a community"
+              },
+              {
+                "label": "E",
+                "text": "opportunity to make new friends"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              17,
+              18
+            ]
+          },
+          "correctAnswer": "B",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "number": 18,
+          "order": 7,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 17
+          },
+          "correctAnswer": "D",
+          "acceptableAnswers": [
+            "B",
+            "D"
+          ]
+        },
+        {
+          "number": 19,
+          "order": 8,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "Which TWO results of the King Street experiment surprised Alice?",
+            "options": [
+              {
+                "label": "A",
+                "text": "more shoppers"
+              },
+              {
+                "label": "B",
+                "text": "improved safety"
+              },
+              {
+                "label": "C",
+                "text": "less air pollution"
+              },
+              {
+                "label": "D",
+                "text": "more relaxed atmosphere"
+              },
+              {
+                "label": "E",
+                "text": "less noise pollution"
+              }
+            ],
+            "selectCount": 2,
+            "covers": [
+              19,
+              20
+            ]
+          },
+          "correctAnswer": "A",
+          "acceptableAnswers": [
+            "A",
+            "E"
+          ]
+        },
+        {
+          "number": 20,
+          "order": 9,
+          "type": "MULTIPLE_CHOICE",
+          "content": {
+            "stem": "",
+            "pairedFrom": 19
+          },
+          "correctAnswer": "E",
+          "acceptableAnswers": [
+            "A",
+            "E"
+          ]
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-53-section-2.m4a"
+      },
+      "order": 1
+    },
+    {
+      "title": "Part 3",
+      "content": "Questions 21–26\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\nWhat Hazel should analyse about items in newspapers:\n[[b0]]what 21 ............... the item is on\n[[b0]]the 22 ............... of the item, including the headline\n[[b0]]any 23 ............... accompanying the item\n[[b0]]the 24 ............... of the item, e.g. what's made prominent\n[[b0]]the writer's main 25 ...............\n[[b0]]the 26 ............... the writer may make about the reader\n[[/box]]\n\nQuestions 27–30\nWhat does Hazel decide to do about each of the following types of articles?\nWrite the correct letter, A, B or C, next to Questions 27–30.\n\nA She will definitely look for a suitable article.\nB She may look for a suitable article.\nC She definitely won't look for an article.\n\nTypes of articles\n27 national news item\n28 editorial\n29 human interest\n30 arts",
+      "questions": [
+        {
+          "number": 21,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "what ________ the item is on",
+            "blank": true
+          },
+          "correctAnswer": "page"
+        },
+        {
+          "number": 22,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "the ________ of the item, including the headline",
+            "blank": true
+          },
+          "correctAnswer": "size"
+        },
+        {
+          "number": 23,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "any ________ accompanying the item",
+            "blank": true
+          },
+          "correctAnswer": "graphic(s)",
+          "acceptableAnswers": [
+            "graphic",
+            "graphics"
+          ]
+        },
+        {
+          "number": 24,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "the ________ of the item, e.g. what's made prominent",
+            "blank": true
+          },
+          "correctAnswer": "structure"
+        },
+        {
+          "number": 25,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "the writer's main ________",
+            "blank": true
+          },
+          "correctAnswer": "purpose"
+        },
+        {
+          "number": 26,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "the ________ the writer may make about the reader",
+            "blank": true
+          },
+          "correctAnswer": "assumption(s)",
+          "acceptableAnswers": [
+            "assumption",
+            "assumptions"
+          ]
+        },
+        {
+          "number": 27,
+          "order": 6,
+          "type": "MATCHING",
+          "content": {
+            "stem": "national news item",
+            "options": [
+              {
+                "label": "A",
+                "text": "She will definitely look for a suitable article."
+              },
+              {
+                "label": "B",
+                "text": "She may look for a suitable article."
+              },
+              {
+                "label": "C",
+                "text": "She definitely won't look for an article."
+              }
+            ]
+          },
+          "correctAnswer": "A"
+        },
+        {
+          "number": 28,
+          "order": 7,
+          "type": "MATCHING",
+          "content": {
+            "stem": "editorial",
+            "options": [
+              {
+                "label": "A",
+                "text": "She will definitely look for a suitable article."
+              },
+              {
+                "label": "B",
+                "text": "She may look for a suitable article."
+              },
+              {
+                "label": "C",
+                "text": "She definitely won't look for an article."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 29,
+          "order": 8,
+          "type": "MATCHING",
+          "content": {
+            "stem": "human interest",
+            "options": [
+              {
+                "label": "A",
+                "text": "She will definitely look for a suitable article."
+              },
+              {
+                "label": "B",
+                "text": "She may look for a suitable article."
+              },
+              {
+                "label": "C",
+                "text": "She definitely won't look for an article."
+              }
+            ]
+          },
+          "correctAnswer": "C"
+        },
+        {
+          "number": 30,
+          "order": 9,
+          "type": "MATCHING",
+          "content": {
+            "stem": "arts",
+            "options": [
+              {
+                "label": "A",
+                "text": "She will definitely look for a suitable article."
+              },
+              {
+                "label": "B",
+                "text": "She may look for a suitable article."
+              },
+              {
+                "label": "C",
+                "text": "She definitely won't look for an article."
+              }
+            ]
+          },
+          "correctAnswer": "B"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-53-section-3.m4a"
+      },
+      "order": 2
+    },
+    {
+      "title": "Part 4",
+      "content": "Questions 31–40\nComplete the notes below.\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]Early history of keeping clean[[/ntitle]]\n\nPrehistoric times:\n[[b0]]water was used to wash off 31 ...............\n\nAncient Babylon:\n[[b0]]soap-like material found in 32 ............... cylinders\n\nAncient Greece:\n[[b0]]people cleaned themselves with sand and other substances\n[[b0]]used a strigil – scraper made of 33 ...............\n[[b0]]washed clothes in streams\n\nAncient Germany and Gaul:\n[[b0]]used soap to colour their 34 ...............\n\nAncient Rome:\n[[b0]]animal fat, ashes and clay mixed through action of rain, used for washing clothes\n[[b0]]from about 312 BC, water carried to Roman 35 ............... by aqueducts\n\nEurope in Middle Ages:\n[[b0]]decline in bathing contributed to occurrence of 36 ...............\n[[b0]]37 ............... began to be added to soap\n\nEurope from 17th century:\n[[b0]]1600s: cleanliness and bathing started becoming usual\n[[b0]]1791: Leblanc invented a way of making soda ash from 38 ...............\n[[b0]]early 1800s: Chevreul turned soapmaking into a 39 ...............\n[[b0]]from 1800s, there was no longer a 40 ............... on soap\n[[/box]]",
+      "questions": [
+        {
+          "number": 31,
+          "order": 0,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "water was used to wash off ________",
+            "blank": true
+          },
+          "correctAnswer": "mud"
+        },
+        {
+          "number": 32,
+          "order": 1,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "soap-like material found in ________ cylinders",
+            "blank": true
+          },
+          "correctAnswer": "clay"
+        },
+        {
+          "number": 33,
+          "order": 2,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "used a strigil – scraper made of ________",
+            "blank": true
+          },
+          "correctAnswer": "metal"
+        },
+        {
+          "number": 34,
+          "order": 3,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "used soap to colour their ________",
+            "blank": true
+          },
+          "correctAnswer": "hair"
+        },
+        {
+          "number": 35,
+          "order": 4,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "water carried to Roman ________ by aqueducts",
+            "blank": true
+          },
+          "correctAnswer": "bath(s)",
+          "acceptableAnswers": [
+            "bath",
+            "baths"
+          ]
+        },
+        {
+          "number": 36,
+          "order": 5,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "decline in bathing contributed to occurrence of ________",
+            "blank": true
+          },
+          "correctAnswer": "disease(s)",
+          "acceptableAnswers": [
+            "disease",
+            "diseases"
+          ]
+        },
+        {
+          "number": 37,
+          "order": 6,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "________ began to be added to soap",
+            "blank": true
+          },
+          "correctAnswer": "perfume"
+        },
+        {
+          "number": 38,
+          "order": 7,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Leblanc invented a way of making soda ash from ________",
+            "blank": true
+          },
+          "correctAnswer": "salt"
+        },
+        {
+          "number": 39,
+          "order": 8,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "Chevreul turned soapmaking into a ________",
+            "blank": true
+          },
+          "correctAnswer": "science"
+        },
+        {
+          "number": 40,
+          "order": 9,
+          "type": "GAP_FILL",
+          "content": {
+            "stem": "from 1800s, there was no longer a ________ on soap",
+            "blank": true
+          },
+          "correctAnswer": "tax"
+        }
+      ],
+      "meta": {
+        "audioUrl": "/uploads/audio/test-53-section-4.m4a"
+      },
+      "order": 3
+    }
+  ]
+}

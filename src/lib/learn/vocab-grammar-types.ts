@@ -53,7 +53,7 @@ export function topicCourse(topic: { course?: GrammarCourse }): GrammarCourse {
 }
 
 /** Word sets inside the vocabulary track. */
-export const VOCAB_COLLECTIONS = ["cambridge", "topics"] as const;
+export const VOCAB_COLLECTIONS = ["cambridge", "topics", "band"] as const;
 export type VocabCollection = (typeof VOCAB_COLLECTIONS)[number];
 
 export function isVocabCollection(value: unknown): value is VocabCollection {

@@ -40,6 +40,7 @@ export default async function VocabularyCatalogPage({ searchParams }: Props) {
   const labels: Record<VocabCollection, string> = {
     cambridge: t("learn.vocabCollectionCambridge", "Cambridge Vocabulary for IELTS"),
     topics: t("learn.vocabCollectionTopics", "Từ vựng IELTS theo chủ đề"),
+    band: t("learn.vocabCollectionBand", "Từ vựng IELTS Band 7.0-8.0"),
   };
 
   return (

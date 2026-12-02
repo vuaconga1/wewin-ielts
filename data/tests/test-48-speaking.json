@@ -1,0 +1,142 @@
+{
+  "title": "Test 48.C14.02 - Speaking",
+  "slug": "test-48-speaking",
+  "skill": "SPEAKING",
+  "examType": "ACADEMIC",
+  "timeLimitMinutes": 15,
+  "tags": [
+    "#IELTS Academic",
+    "#Speaking",
+    "#Cambridge 14"
+  ],
+  "description": "IELTS Academic Speaking practice test 48 (Part 1 · Part 2 · Part 3).",
+  "parts": [
+    {
+      "title": "Part 1",
+      "order": 0,
+      "questions": [
+        {
+          "number": 1,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Which social media websites do you use?",
+            "topic": "Social media",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 2,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "How much time do you spend on social media sites? [Why/Why not?]",
+            "topic": "Social media",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 3,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "What kind of information about yourself have you put on social media? [Why/Why not?]",
+            "topic": "Social media",
+            "speakingPart": 1
+          }
+        },
+        {
+          "number": 4,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Is there anything you don't like about social media? [Why?]",
+            "topic": "Social media",
+            "speakingPart": 1
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 2",
+      "order": 1,
+      "questions": [
+        {
+          "number": 5,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Describe something you liked very much which you bought for your home.\n\nYou should say:\n• what you bought\n• when and where you bought it\n• why you chose this particular thing\nand explain why you liked it so much.",
+            "speakingPart": 2
+          }
+        }
+      ]
+    },
+    {
+      "title": "Part 3",
+      "order": 2,
+      "questions": [
+        {
+          "number": 6,
+          "order": 0,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why do some people buy lots of things for their home?",
+            "topic": "Creating a nice home",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 7,
+          "order": 1,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you think it is very expensive to make a home look nice?",
+            "topic": "Creating a nice home",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 8,
+          "order": 2,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Why don't some people care about how their home looks?",
+            "topic": "Creating a nice home",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 9,
+          "order": 3,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "In what ways is living in a flat/apartment better than living in a house?",
+            "topic": "Different types of home",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 10,
+          "order": 4,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you think homes will look different in the future?",
+            "topic": "Different types of home",
+            "speakingPart": 3
+          }
+        },
+        {
+          "number": 11,
+          "order": 5,
+          "type": "SPEAKING_PROMPT",
+          "content": {
+            "stem": "Do you agree that the kinds of homes people prefer change as they get older?",
+            "topic": "Different types of home",
+            "speakingPart": 3
+          }
+        }
+      ]
+    }
+  ]
+}
