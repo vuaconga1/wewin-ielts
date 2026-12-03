@@ -2,6 +2,7 @@ import type { LearnExercise } from "@/lib/learn/types";
 import cambridgeVocabUnits from "@/lib/learn/data/cambridge-vocab-units.json";
 import flyerVocabTopics from "@/lib/learn/data/flyer-vocab-topics.json";
 import ieltsBandVocab from "@/lib/learn/data/ielts-band-vocab-topics.json";
+import realIeltsCollocations from "@/lib/learn/data/real-ielts-collocations.json";
 import type {
   LocalizedText,
   TopicLesson,
@@ -860,6 +861,28 @@ const BAND_VOCABULARY: TopicLesson[] = ieltsBandVocab.bands.map((unit) =>
   ),
 );
 
+/** The Real IELTS — 703 topic collocations (45 topics), each with an example sentence. */
+const COLLOCATION_VOCABULARY: TopicLesson[] = realIeltsCollocations.topics.map((unit) =>
+  topic(
+    {
+      slug: unit.slug,
+      track: "vocabulary",
+      collection: "collocations",
+      order: unit.order,
+      title: loc(unit.title.vi, unit.title.en),
+      summary: loc(unit.summary.vi, unit.summary.en),
+      videoUrl: "",
+      theoryHtml: loc(
+        `<p>Học ${unit.words.length} collocations IELTS chủ đề ${unit.summary.vi} qua flashcard — phiên âm, nghĩa và câu ví dụ.</p>`,
+        `<p>Learn ${unit.words.length} IELTS collocations about ${unit.title.en} with flashcards — pronunciation, meaning, and example sentences.</p>`,
+      ),
+      words: unit.words as VocabWord[],
+      exercises: [],
+    },
+    false,
+  ),
+);
+
 export const SEED_VOCAB_GRAMMAR: VocabGrammarCatalog = {
   grammar: GRAMMAR_TOPICS,
   vocabulary: [
@@ -867,5 +890,6 @@ export const SEED_VOCAB_GRAMMAR: VocabGrammarCatalog = {
     ...FLYER_TOPIC_VOCABULARY,
     ...ESSENTIAL_TOPIC_VOCABULARY,
     ...BAND_VOCABULARY,
+    ...COLLOCATION_VOCABULARY,
   ],
 };
