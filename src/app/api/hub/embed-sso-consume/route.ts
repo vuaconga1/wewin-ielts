@@ -13,6 +13,25 @@ const PRODUCT = "ielts";
 const ADMIN_LANDING = "/admin";
 
 /**
+ * Landing after SSO: honor `next` from the AdminPanel attempt bridge
+ * (/api/sso/attempt) only when it is a same-origin relative path;
+ * otherwise fall back to the admin landing. Guards open-redirect:
+ * absolute URLs, protocol-relative `//host`, and backslashes are rejected.
+ */
+function resolveLanding(request: Request, fallback: string): string {
+  const raw = new URL(request.url).searchParams.get("next")?.trim() ?? "";
+  if (!raw || raw.length > 512 || raw.includes("\\")) return fallback;
+  try {
+    const base = new URL(request.url);
+    const parsed = new URL(raw, base);
+    if (parsed.origin !== base.origin) return fallback;
+    return `${parsed.pathname}${parsed.search}${parsed.hash}`;
+  } catch {
+    return fallback;
+  }
+}
+
+/**
  * Admin Panel iframe / new-tab SSO → IELTS admin.
  * Verifies short-lived hub token, sets wewin_session (ADMIN), redirects to /admin.
  */
@@ -43,7 +62,7 @@ export async function GET(request: Request) {
     role: "ADMIN",
   });
 
-  const target = new URL(ADMIN_LANDING, request.url);
+  const target = new URL(resolveLanding(request, ADMIN_LANDING), request.url);
   return NextResponse.redirect(target.toString(), {
     status: 302,
     headers: NO_STORE,
