@@ -42,8 +42,8 @@ const zoomMeetingFrameCsp = [
 const nextConfig: NextConfig = {
   serverExternalPackages: [
     "@prisma/client",
-    "@prisma/adapter-neon",
-    "@neondatabase/serverless",
+    "@prisma/adapter-pg",
+    "pg",
     "mammoth",
   ],
   // Worksheet JSON is read via dynamic paths, which file tracing can miss.

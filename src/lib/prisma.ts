@@ -1,5 +1,5 @@
 import "dotenv/config";
-import { PrismaNeon } from "@prisma/adapter-neon";
+import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "@/generated/prisma/client";
 
 function createPrismaClient() {
@@ -8,7 +8,8 @@ function createPrismaClient() {
     process.env.DATABASE_URL?.trim() ||
     "postgresql://placeholder:placeholder@127.0.0.1:5432/placeholder";
 
-  const adapter = new PrismaNeon({ connectionString });
+  // PrismaPg works with Neon (TCP / pooler) and self-hosted Postgres on a VPS.
+  const adapter = new PrismaPg({ connectionString });
   return new PrismaClient({ adapter });
 }
 

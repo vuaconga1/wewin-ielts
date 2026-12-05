@@ -49,8 +49,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1137.0",
-    "@neondatabase/serverless": "^1.1.0",
-    "@prisma/adapter-neon": "^7.10.0",
+    "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.0",
     "ably": "2.29.0",
     "bcryptjs": "^3.0.3",
@@ -62,6 +61,7 @@
     "mammoth": "^1.12.2",
     "next": "15.5.24",
     "openai": "^7.19.0",
+    "pg": "^8.23.1",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "zod": "^4.5.2"
