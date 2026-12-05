@@ -10,6 +10,7 @@ export type AuditAction =
   | "USER_CREATE"
   | "USER_UPDATE"
   | "USER_PASSWORD_RESET"
+  | "USER_PASSWORD_CHANGE"
   | "USER_ACCESS_UPDATE"
   | "USER_DELETE"
   | "CLASSROOM_JOIN"

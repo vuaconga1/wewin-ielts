@@ -470,6 +470,15 @@
   },
   "profile": {
     "changeAvatar": "Change profile photo",
+    "changePassword": "Change password",
+    "changePasswordHint": "Enter your current password and a new one (at least 8 characters, with a letter and a number).",
+    "changePasswordSubmit": "Change password",
+    "changePasswordSaving": "Updating…",
+    "changePasswordSuccess": "Password updated successfully.",
+    "changePasswordFailed": "Could not change password. Please try again.",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm new password",
     "pickTitle": "Choose profile photo",
     "pickHint": "Pick a default avatar or upload your own.",
     "upload": "Upload photo",
@@ -809,6 +818,7 @@
     "loadingForm": "Loading sign-in form…",
     "loginFailed": "Sign-in failed. Check email/username and password.",
     "registerFailed": "Sign-up failed. Check email and password.",
+    "accountExpired": "This account has expired. Contact an administrator to renew access.",
     "networkError": "Could not reach the server.",
     "meta": {
       "siteDescription": "IELTS practice — automatic test import",
@@ -869,7 +879,10 @@
     "NO_CHANGES": "No changes to save.",
     "NO_USERS_SELECTED": "Select accounts and an access period.",
     "ANSWER_TOO_LONG": "Your writing is too long. Please shorten it and try again.",
-    "TOO_MANY_ANSWERS": "Too many answers in one save."
+    "TOO_MANY_ANSWERS": "Too many answers in one save.",
+    "CURRENT_PASSWORD_WRONG": "Current password is incorrect.",
+    "PASSWORD_MISMATCH": "New password confirmation does not match.",
+    "PASSWORD_UNCHANGED": "New password must be different from the current one."
   },
   "errorPage": {
     "title": "Could not load this content",

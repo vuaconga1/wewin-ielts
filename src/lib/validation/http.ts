@@ -29,6 +29,9 @@ const CODE_MESSAGES_VI: Record<string, string> = {
   NO_USERS_SELECTED: "Chưa chọn tài khoản hoặc thời hạn.",
   ANSWER_TOO_LONG: "Bài viết quá dài. Hãy rút ngắn rồi thử lại.",
   TOO_MANY_ANSWERS: "Quá nhiều câu trả lời trong một lần lưu.",
+  CURRENT_PASSWORD_WRONG: "Mật khẩu hiện tại không đúng.",
+  PASSWORD_MISMATCH: "Mật khẩu mới nhập lại không khớp.",
+  PASSWORD_UNCHANGED: "Mật khẩu mới phải khác mật khẩu hiện tại.",
 };
 
 export function invalidInputResponse(error: z.ZodError) {

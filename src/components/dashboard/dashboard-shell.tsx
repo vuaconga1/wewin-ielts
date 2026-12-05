@@ -109,9 +109,15 @@ export function DashboardShell({
   const pathname = usePathname();
   /** Full-page campus photo + frost — login only; elsewhere solid wewin-bg */
   const showCampusBackground = pathname === "/login";
+  /** Guests: full-width chrome — no left nav rail / drawer. */
+  const showSidebar = Boolean(user);
   const [open, setOpen] = useState(false);
   const [collapsed, setCollapsed] = useState(false);
   const { t } = useTranslations();
+
+  useEffect(() => {
+    if (!showSidebar) setOpen(false);
+  }, [showSidebar]);
 
   useEffect(() => {
     try {
@@ -368,6 +374,7 @@ export function DashboardShell({
           <div
             className="wewin-hero-scene"
             data-collapsed={collapsed ? "true" : "false"}
+            data-sidebar={showSidebar ? "on" : "off"}
             aria-hidden="true"
           >
             <div className="wewin-hero-scene__ticker">
@@ -385,15 +392,23 @@ export function DashboardShell({
         )}
 
         <header className="wewin-site-header fixed inset-x-0 top-0 z-[108] flex min-w-0 items-center bg-wewin-navy text-white">
-          <div className="flex h-full min-w-0 shrink-0 items-center gap-1 border-white/15 px-2 sm:gap-1.5 sm:px-3 lg:w-[var(--wewin-sidebar-width)] lg:justify-center lg:border-r lg:px-4">
-            <button
-              type="button"
-              onClick={() => setOpen(true)}
-              className="shrink-0 rounded-md p-2 text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wewin-gold/70 lg:hidden"
-              aria-label={t("nav.openMenu")}
-            >
-              <Menu className="h-5 w-5" />
-            </button>
+          <div
+            className={`flex h-full min-w-0 shrink-0 items-center gap-1 border-white/15 px-2 sm:gap-1.5 sm:px-3 ${
+              showSidebar
+                ? "lg:w-[var(--wewin-sidebar-width)] lg:justify-center lg:border-r lg:px-4"
+                : "lg:px-4"
+            }`}
+          >
+            {showSidebar ? (
+              <button
+                type="button"
+                onClick={() => setOpen(true)}
+                className="shrink-0 rounded-md p-2 text-white hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wewin-gold/70 lg:hidden"
+                aria-label={t("nav.openMenu")}
+              >
+                <Menu className="h-5 w-5" />
+              </button>
+            ) : null}
 
             <Link
               href="/"
@@ -427,7 +442,7 @@ export function DashboardShell({
           </div>
         </header>
 
-        {open ? (
+        {showSidebar && open ? (
           <div className="fixed inset-0 z-50 lg:hidden">
             <button
               type="button"
@@ -456,38 +471,40 @@ export function DashboardShell({
               : ""
           }`}
         >
-          <aside
-            className={`wewin-sidebar-rail sticky top-16 z-30 hidden shrink-0 self-start wewin-sidebar-surface py-5 lg:flex lg:flex-col h-[calc(100vh-4rem)] ${
-              collapsed ? "px-2" : "px-4"
-            }`}
-            data-collapsed={collapsed ? "true" : "false"}
-          >
-            <div className="min-h-0 flex-1 overflow-x-hidden overflow-y-auto">
-              {renderSidebar(collapsed)}
-            </div>
-            <button
-              type="button"
-              onClick={toggleCollapsed}
-              className="absolute top-1/2 -right-3 z-40 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full border border-wewin-border bg-wewin-white text-wewin-navy shadow-sm transition hover:bg-wewin-navy hover:text-white hover:border-wewin-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wewin-navy/40"
-              aria-label={
-                collapsed
-                  ? t("sidebar.expand", "Mở rộng thanh bên")
-                  : t("sidebar.collapse", "Thu gọn thanh bên")
-              }
-              aria-expanded={!collapsed}
-              title={
-                collapsed
-                  ? t("sidebar.expand", "Mở rộng thanh bên")
-                  : t("sidebar.collapse", "Thu gọn thanh bên")
-              }
+          {showSidebar ? (
+            <aside
+              className={`wewin-sidebar-rail sticky top-16 z-30 hidden shrink-0 self-start wewin-sidebar-surface py-5 lg:flex lg:flex-col h-[calc(100vh-4rem)] ${
+                collapsed ? "px-2" : "px-4"
+              }`}
+              data-collapsed={collapsed ? "true" : "false"}
             >
-              {collapsed ? (
-                <ChevronRight className="h-3.5 w-3.5" aria-hidden />
-              ) : (
-                <ChevronLeft className="h-3.5 w-3.5" aria-hidden />
-              )}
-            </button>
-          </aside>
+              <div className="min-h-0 flex-1 overflow-x-hidden overflow-y-auto">
+                {renderSidebar(collapsed)}
+              </div>
+              <button
+                type="button"
+                onClick={toggleCollapsed}
+                className="absolute top-1/2 -right-3 z-40 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full border border-wewin-border bg-wewin-white text-wewin-navy shadow-sm transition hover:bg-wewin-navy hover:text-white hover:border-wewin-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-wewin-navy/40"
+                aria-label={
+                  collapsed
+                    ? t("sidebar.expand", "Mở rộng thanh bên")
+                    : t("sidebar.collapse", "Thu gọn thanh bên")
+                }
+                aria-expanded={!collapsed}
+                title={
+                  collapsed
+                    ? t("sidebar.expand", "Mở rộng thanh bên")
+                    : t("sidebar.collapse", "Thu gọn thanh bên")
+                }
+              >
+                {collapsed ? (
+                  <ChevronRight className="h-3.5 w-3.5" aria-hidden />
+                ) : (
+                  <ChevronLeft className="h-3.5 w-3.5" aria-hidden />
+                )}
+              </button>
+            </aside>
+          ) : null}
 
           <div
             className={`wewin-sidebar-inset relative flex flex-1 min-w-0 flex-col ${
@@ -496,6 +513,7 @@ export function DashboardShell({
                 : "min-h-[calc(100vh-4rem)]"
             }`}
             data-collapsed={collapsed ? "true" : "false"}
+            data-sidebar={showSidebar ? "on" : "off"}
           >
             <main
               className={`mx-auto w-full min-w-0 flex-1 ${

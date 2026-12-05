@@ -26,6 +26,9 @@ export const VALIDATION_DEFAULTS_VI: Record<string, string> = {
   NO_USERS_SELECTED: "Chưa chọn tài khoản hoặc thời hạn.",
   ANSWER_TOO_LONG: "Bài viết quá dài. Hãy rút ngắn rồi thử lại.",
   TOO_MANY_ANSWERS: "Quá nhiều câu trả lời trong một lần lưu.",
+  CURRENT_PASSWORD_WRONG: "Mật khẩu hiện tại không đúng.",
+  PASSWORD_MISMATCH: "Mật khẩu mới nhập lại không khớp.",
+  PASSWORD_UNCHANGED: "Mật khẩu mới phải khác mật khẩu hiện tại.",
 };
 
 export const VALIDATION_DEFAULTS_EN: Record<string, string> = {
@@ -51,6 +54,9 @@ export const VALIDATION_DEFAULTS_EN: Record<string, string> = {
   NO_USERS_SELECTED: "Select accounts and an access period.",
   ANSWER_TOO_LONG: "Your writing is too long. Please shorten it and try again.",
   TOO_MANY_ANSWERS: "Too many answers in one save.",
+  CURRENT_PASSWORD_WRONG: "Current password is incorrect.",
+  PASSWORD_MISMATCH: "New password confirmation does not match.",
+  PASSWORD_UNCHANGED: "New password must be different from the current one.",
 };
 
 export function formatEmailTypoMessage(

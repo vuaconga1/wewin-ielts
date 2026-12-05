@@ -52,6 +52,16 @@ export function SiteShell({
     void fetchSessionMe();
   }, []);
 
+  // After register/login the cache may omit access expiry — refresh once.
+  useEffect(() => {
+    const u = session.user;
+    if (!u) return;
+    if (u.role !== "VISITOR" && u.role !== "STUDENT") return;
+    if (u.accessPlan === "UNLIMITED" || u.accessStatus === "UNLIMITED") return;
+    if (u.accessExpiresAt) return;
+    void fetchSessionMe({ force: true });
+  }, [session.user]);
+
   return (
     <DashboardShell
       active={active}

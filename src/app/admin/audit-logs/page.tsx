@@ -26,7 +26,7 @@ function validRole(value: string): AppRole | "" {
 }
 
 function validAction(value: string): AuditAction | "" {
-  const actions: AuditAction[] = ["LOGIN", "LOGOUT", "TEST_START", "USER_CREATE", "USER_UPDATE", "USER_PASSWORD_RESET", "USER_ACCESS_UPDATE", "USER_DELETE", "HOMEWORK_ASSIGN", "HOMEWORK_DEADLINE_UPDATE", "HOMEWORK_DELETE"];
+  const actions: AuditAction[] = ["LOGIN", "LOGOUT", "TEST_START", "USER_CREATE", "USER_UPDATE", "USER_PASSWORD_RESET", "USER_PASSWORD_CHANGE", "USER_ACCESS_UPDATE", "USER_DELETE", "HOMEWORK_ASSIGN", "HOMEWORK_DEADLINE_UPDATE", "HOMEWORK_DELETE"];
   return actions.includes(value as AuditAction) ? value as AuditAction : "";
 }
 
@@ -48,7 +48,7 @@ function roleLabel(role: AppRole): string {
 }
 
 function actionLabel(action: string): string {
-  const labels: Record<string, string> = { LOGIN: "Đăng nhập", LOGOUT: "Đăng xuất", TEST_START: "Bắt đầu làm test", USER_CREATE: "Tạo user", USER_UPDATE: "Sửa user", USER_PASSWORD_RESET: "Reset password", USER_ACCESS_UPDATE: "Cập nhật thời hạn", USER_DELETE: "Xóa user", CLASSROOM_JOIN: "Vào lớp Zoom", CLASSROOM_HOST_START: "Mở lớp Zoom (chủ trì)", CLASSROOM_PRESENTATION_UPDATE: "Đổi slide lớp học", CLASSROOM_CREATE: "Tạo lớp", CLASSROOM_UPDATE: "Sửa lớp", CLASSROOM_MEMBERS_UPDATE: "Cập nhật thành viên lớp", CLASS_SESSION_CREATE: "Tạo lịch học", CLASS_SESSION_UPDATE: "Sửa lịch học", CLASS_SESSION_DELETE: "Xóa lịch học", HOMEWORK_ASSIGN: "Giao bài tập", HOMEWORK_DEADLINE_UPDATE: "Sửa hạn nộp", HOMEWORK_DELETE: "Xóa bài tập", ZOOM_ACCOUNT_CREATE: "Thêm tài khoản Zoom", ZOOM_ACCOUNT_UPDATE: "Sửa tài khoản Zoom", ZOOM_ACCOUNT_DELETE: "Xóa tài khoản Zoom", ZOOM_HOST_LINK: "Chọn tài khoản Zoom chủ trì", ZOOM_HOST_UNLINK: "Bỏ tài khoản Zoom chủ trì" };
+  const labels: Record<string, string> = { LOGIN: "Đăng nhập", LOGOUT: "Đăng xuất", TEST_START: "Bắt đầu làm test", USER_CREATE: "Tạo user", USER_UPDATE: "Sửa user", USER_PASSWORD_RESET: "Reset password", USER_PASSWORD_CHANGE: "Đổi mật khẩu", USER_ACCESS_UPDATE: "Cập nhật thời hạn", USER_DELETE: "Xóa user", CLASSROOM_JOIN: "Vào lớp Zoom", CLASSROOM_HOST_START: "Mở lớp Zoom (chủ trì)", CLASSROOM_PRESENTATION_UPDATE: "Đổi slide lớp học", CLASSROOM_CREATE: "Tạo lớp", CLASSROOM_UPDATE: "Sửa lớp", CLASSROOM_MEMBERS_UPDATE: "Cập nhật thành viên lớp", CLASS_SESSION_CREATE: "Tạo lịch học", CLASS_SESSION_UPDATE: "Sửa lịch học", CLASS_SESSION_DELETE: "Xóa lịch học", HOMEWORK_ASSIGN: "Giao bài tập", HOMEWORK_DEADLINE_UPDATE: "Sửa hạn nộp", HOMEWORK_DELETE: "Xóa bài tập", ZOOM_ACCOUNT_CREATE: "Thêm tài khoản Zoom", ZOOM_ACCOUNT_UPDATE: "Sửa tài khoản Zoom", ZOOM_ACCOUNT_DELETE: "Xóa tài khoản Zoom", ZOOM_HOST_LINK: "Chọn tài khoản Zoom chủ trì", ZOOM_HOST_UNLINK: "Bỏ tài khoản Zoom chủ trì" };
   return labels[action] ?? action;
 }
 
@@ -200,6 +200,7 @@ export default async function AuditLogsPage({
             <option value="USER_CREATE">Tạo user</option>
             <option value="USER_UPDATE">Sửa user</option>
             <option value="USER_PASSWORD_RESET">Reset password</option>
+            <option value="USER_PASSWORD_CHANGE">Đổi mật khẩu</option>
             <option value="USER_ACCESS_UPDATE">Cập nhật thời hạn</option>
             <option value="USER_DELETE">Xóa user</option>
             <option value="HOMEWORK_ASSIGN">Giao bài tập</option>

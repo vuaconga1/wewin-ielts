@@ -6,7 +6,12 @@
 import { canUsePrisma } from "@/lib/db";
 import { prisma } from "@/lib/prisma";
 import { hashPassword } from "@/lib/auth";
-import { accessStatus, addCalendarMonths, freeAccessExpiry, type AccessPlan } from "@/lib/access";
+import {
+  accessStatus,
+  addCalendarMonths,
+  freeAccessExpiry,
+  type AccessPlan,
+} from "@/lib/access-policy";
 import { isLearnerRole, learnerRoleForClass, type AppRole } from "@/lib/auth/permissions";
 import { revalidateTag, unstable_cache } from "next/cache";
 import { syncUserClassEnrollments } from "@/lib/classroom/enrollment";
@@ -395,7 +400,17 @@ export async function setAdminUserAccess(
       return { accessPlan: "PAID" as const, accessExpiresAt: addCalendarMonths(base, input.months) };
     }
     if (input.days === 7) {
-      return { accessPlan: "FREE" as const, accessExpiresAt: new Date(base.getTime() + 7 * 86_400_000) };
+      // Admin quick-extend (+7 days) — not the self-register guest window.
+      return {
+        accessPlan: "FREE" as const,
+        accessExpiresAt: new Date(base.getTime() + 7 * 86_400_000),
+      };
+    }
+    if (input.days === 1) {
+      return {
+        accessPlan: "FREE" as const,
+        accessExpiresAt: freeAccessExpiry(base),
+      };
     }
     throw new AdminUsersError("INVALID_DURATION", "Thời hạn không hợp lệ");
   };

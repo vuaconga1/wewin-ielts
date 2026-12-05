@@ -470,6 +470,15 @@
   },
   "profile": {
     "changeAvatar": "Đổi ảnh đại diện",
+    "changePassword": "Đổi mật khẩu",
+    "changePasswordHint": "Nhập mật khẩu hiện tại và mật khẩu mới (tối thiểu 8 ký tự, có chữ và số).",
+    "changePasswordSubmit": "Đổi mật khẩu",
+    "changePasswordSaving": "Đang đổi…",
+    "changePasswordSuccess": "Đã đổi mật khẩu thành công.",
+    "changePasswordFailed": "Không đổi được mật khẩu. Thử lại.",
+    "currentPassword": "Mật khẩu hiện tại",
+    "newPassword": "Mật khẩu mới",
+    "confirmPassword": "Nhập lại mật khẩu mới",
     "pickTitle": "Chọn ảnh đại diện",
     "pickHint": "Chọn một ảnh có sẵn hoặc tải ảnh của bạn lên.",
     "upload": "Tải ảnh lên",
@@ -809,6 +818,7 @@
     "loadingForm": "Đang tải form đăng nhập…",
     "loginFailed": "Đăng nhập thất bại. Kiểm tra email/username và mật khẩu.",
     "registerFailed": "Đăng ký thất bại. Kiểm tra email và mật khẩu.",
+    "accountExpired": "Tài khoản đã hết hạn. Liên hệ quản trị viên để gia hạn.",
     "networkError": "Không kết nối được máy chủ.",
     "meta": {
       "siteDescription": "Luyện thi IELTS — import đề tự động",
@@ -869,7 +879,10 @@
     "NO_CHANGES": "Không có thay đổi nào.",
     "NO_USERS_SELECTED": "Chưa chọn tài khoản hoặc thời hạn.",
     "ANSWER_TOO_LONG": "Bài viết quá dài. Hãy rút ngắn rồi thử lại.",
-    "TOO_MANY_ANSWERS": "Quá nhiều câu trả lời trong một lần lưu."
+    "TOO_MANY_ANSWERS": "Quá nhiều câu trả lời trong một lần lưu.",
+    "CURRENT_PASSWORD_WRONG": "Mật khẩu hiện tại không đúng.",
+    "PASSWORD_MISMATCH": "Mật khẩu mới nhập lại không khớp.",
+    "PASSWORD_UNCHANGED": "Mật khẩu mới phải khác mật khẩu hiện tại."
   },
   "errorPage": {
     "title": "Không tải được nội dung",

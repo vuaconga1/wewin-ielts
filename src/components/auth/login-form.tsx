@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { startNavProgress } from "@/lib/client/nav-progress";
-import Link from "next/link";
 import { friendlyError } from "@/lib/ui/friendly-error";
 import { FriendlyErrorAlert } from "@/components/ui/friendly-error-alert";
 import { useTranslations } from "@/i18n/provider";
@@ -67,6 +66,27 @@ export function LoginForm() {
         ? VALIDATION_DEFAULTS_EN[code] ?? VALIDATION_DEFAULTS_EN.INVALID_INPUT
         : VALIDATION_DEFAULTS_VI[code] ?? VALIDATION_DEFAULTS_VI.INVALID_INPUT;
     return tv(code, fallback);
+  }
+
+  async function continueAsGuest() {
+    setLoading(true);
+    setError(null);
+    try {
+      clearMyRankCache();
+      clearSessionMe();
+      await fetch("/api/auth", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "logout" }),
+      }).catch(() => null);
+      // Ensure shell stays logged-out even if a stale response races in.
+      clearSessionMe();
+      startNavProgress();
+      router.push("/tests");
+      router.refresh();
+    } finally {
+      setLoading(false);
+    }
   }
 
   function switchMode(nextMode: Mode) {
@@ -161,10 +181,23 @@ export function LoginForm() {
           fullName?: string | null;
           role: string;
           avatarUrl?: string | null;
+          accessPlan?: "FREE" | "PAID" | "UNLIMITED";
+          accessExpiresAt?: string | null;
+          accessStatus?: "ACTIVE" | "EXPIRING" | "EXPIRED" | "UNLIMITED";
         };
         canImport?: boolean;
       };
       if (!res.ok) {
+        if (data.code === "ACCOUNT_EXPIRED") {
+          setError({
+            message: ta(
+              "accountExpired",
+              "Tài khoản đã hết hạn. Liên hệ quản trị viên để gia hạn.",
+            ),
+            detail: data.error,
+          });
+          return;
+        }
         if (data.code) {
           const msg = validationMessage(data.code, data.suggestion);
           const nextErrors: FieldErrors = {};
@@ -206,6 +239,9 @@ export function LoginForm() {
             ),
             role: data.user.role,
             avatarUrl: data.user.avatarUrl ?? null,
+            accessPlan: data.user.accessPlan,
+            accessExpiresAt: data.user.accessExpiresAt,
+            accessStatus: data.user.accessStatus,
           },
           canImport:
             typeof data.canImport === "boolean"
@@ -397,9 +433,14 @@ export function LoginForm() {
 
       <p className="text-center text-xs text-zinc-500">
         <br />
-        <Link href="/tests" className="text-wewin-navy hover:underline">
+        <button
+          type="button"
+          disabled={loading}
+          onClick={() => void continueAsGuest()}
+          className="text-wewin-navy hover:underline disabled:opacity-50"
+        >
           {ta("continueAsGuest")}
-        </Link>
+        </button>
       </p>
     </form>
   );

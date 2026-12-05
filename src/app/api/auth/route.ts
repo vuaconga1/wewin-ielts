@@ -5,6 +5,7 @@ import {
   destroySession,
   getSessionUser,
   canAccessAdmin,
+  isLearnerRole,
 } from "@/lib/auth";
 import { getUserDisplayProfile } from "@/lib/user-profile";
 import { getUserAccess } from "@/lib/access";
@@ -30,6 +31,20 @@ export async function GET() {
 
   const profile = await getUserDisplayProfile(user.id);
   const access = await getUserAccess(user.id);
+  const role = profile.role ?? user.role;
+
+  // Expired learner sessions cannot stay signed in.
+  if (isLearnerRole(role) && access?.status === "EXPIRED") {
+    await destroySession();
+    return NextResponse.json(
+      { user: null, canImport: canAccessAdmin(null), code: "ACCOUNT_EXPIRED" },
+      {
+        headers: {
+          "Cache-Control": "private, no-store",
+        },
+      },
+    );
+  }
 
   return NextResponse.json(
     {
@@ -38,13 +53,17 @@ export async function GET() {
         email: user.email,
         username: user.username,
         fullName: profile.fullName ?? user.fullName ?? null,
-        role: profile.role ?? user.role,
+        role,
         avatarUrl: profile.avatarUrl,
-        accessPlan: access?.accessPlan ?? "UNLIMITED",
+        accessPlan:
+          access?.accessPlan ??
+          (isLearnerRole(role) ? "FREE" : "UNLIMITED"),
         accessExpiresAt: access?.accessExpiresAt
           ? access.accessExpiresAt.toISOString()
           : null,
-        accessStatus: access?.status ?? "UNLIMITED",
+        accessStatus:
+          access?.status ??
+          (isLearnerRole(role) ? "ACTIVE" : "UNLIMITED"),
       },
       canImport: canAccessAdmin(user),
     },
@@ -100,18 +119,26 @@ export async function POST(request: Request) {
         ...user,
         fullName: profile.fullName ?? user.fullName,
         avatarUrl: profile.avatarUrl,
-        accessPlan: access?.accessPlan ?? "UNLIMITED",
+        accessPlan:
+          access?.accessPlan ??
+          (isLearnerRole(user.role) ? "FREE" : "UNLIMITED"),
         accessExpiresAt: access?.accessExpiresAt
           ? access.accessExpiresAt.toISOString()
           : null,
-        accessStatus: access?.status ?? "UNLIMITED",
+        accessStatus:
+          access?.status ??
+          (isLearnerRole(user.role) ? "ACTIVE" : "UNLIMITED"),
       },
       canImport: canAccessAdmin(user),
       ...(returnTo ? { returnTo } : {}),
     });
   } catch (e) {
     if (e instanceof AuthError) {
-      return NextResponse.json({ error: e.message, code: e.code }, { status: 401 });
+      const status = e.code === "ACCOUNT_EXPIRED" ? 403 : 401;
+      return NextResponse.json(
+        { error: e.message, code: e.code },
+        { status },
+      );
     }
     const message = e instanceof Error ? e.message : String(e);
     return NextResponse.json({ error: message }, { status: 500 });

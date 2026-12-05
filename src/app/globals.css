@@ -142,6 +142,10 @@ body {
     .wewin-hero-scene[data-collapsed="true"] .wewin-hero-scene__ticker {
       left: var(--wewin-sidebar-collapsed-width);
     }
+
+    .wewin-hero-scene[data-sidebar="off"] .wewin-hero-scene__ticker {
+      left: 0;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {

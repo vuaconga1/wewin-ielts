@@ -7,6 +7,7 @@ import {
   Camera,
   Clock,
   GraduationCap,
+  KeyRound,
   LogOut,
   ShieldCheck,
   Sparkles,
@@ -14,12 +15,13 @@ import {
   User,
 } from "lucide-react";
 import { AvatarPickerModal } from "@/components/dashboard/avatar-picker-modal";
-import { LogoutButton } from "@/components/dashboard/logout-button";
+import { ChangePasswordModal } from "@/components/dashboard/change-password-modal";
 import {
   clearMyRankCache,
   fetchMyRank,
 } from "@/lib/client/ranking-me";
 import { clearSessionMe } from "@/lib/client/session-me";
+import { ACCESS_EXPIRING_WITHIN_MS } from "@/lib/access-policy";
 import { formatPoints } from "@/lib/ranking-shared";
 import { useTranslations } from "@/i18n/provider";
 
@@ -62,6 +64,7 @@ export function SidebarProfile({
   const router = useRouter();
 
   const [pickerOpen, setPickerOpen] = useState(false);
+  const [passwordOpen, setPasswordOpen] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(
     user?.avatarUrl ?? null,
   );
@@ -172,13 +175,13 @@ export function SidebarProfile({
 
   const displayName = user.fullName?.trim() || user.username;
 
-  // Kiểm tra tài khoản có thời hạn vĩnh viễn không
+  // Staff / explicit UNLIMITED only — missing expiry must not look "forever"
+  // (register used to omit access fields in the client session cache).
   const isUnlimited =
-    user.accessPlan === "UNLIMITED" ||
-    user.accessStatus === "UNLIMITED" ||
     user.role === "ADMIN" ||
     user.role === "TEACHER" ||
-    (!user.accessExpiresAt && user.accessPlan !== "FREE" && user.accessPlan !== "PAID");
+    user.accessPlan === "UNLIMITED" ||
+    user.accessStatus === "UNLIMITED";
 
   const now = Date.now();
   const expiresAtMs = user.accessExpiresAt ? Date.parse(user.accessExpiresAt) : null;
@@ -350,7 +353,7 @@ export function SidebarProfile({
             className={`mt-3 w-full rounded-2xl border p-2.5 shadow-2xs transition-all ${
               isExpired
                 ? "border-rose-200/90 bg-rose-50/60"
-                : diffMs <= 7 * 86_400_000
+                : diffMs <= ACCESS_EXPIRING_WITHIN_MS
                 ? "border-amber-200/90 bg-amber-50/60"
                 : "border-indigo-100/90 bg-indigo-50/40"
             }`}
@@ -361,7 +364,7 @@ export function SidebarProfile({
                   className={`h-3.5 w-3.5 ${
                     isExpired
                       ? "text-rose-500"
-                      : diffMs <= 7 * 86_400_000
+                      : diffMs <= ACCESS_EXPIRING_WITHIN_MS
                       ? "text-amber-500"
                       : "text-indigo-600"
                   }`}
@@ -372,7 +375,7 @@ export function SidebarProfile({
                 className={`inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-extrabold border ${
                   isExpired
                     ? "bg-rose-100 text-rose-700 border-rose-200"
-                    : diffMs <= 7 * 86_400_000
+                    : diffMs <= ACCESS_EXPIRING_WITHIN_MS
                     ? "bg-amber-100 text-amber-800 border-amber-200 animate-pulse"
                     : "bg-indigo-100/80 text-indigo-800 border-indigo-200"
                 }`}
@@ -401,6 +404,15 @@ export function SidebarProfile({
             </div>
           </div>
         )}
+
+        <button
+          type="button"
+          onClick={() => setPasswordOpen(true)}
+          className="mt-2.5 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-wewin-border bg-white/80 px-3 py-2 text-xs font-semibold text-wewin-navy shadow-2xs transition hover:border-wewin-navy/30 hover:bg-wewin-accent-blue-bg active:scale-[0.99]"
+        >
+          <KeyRound className="h-3.5 w-3.5 shrink-0" aria-hidden />
+          <span>{t("changePassword", "Đổi mật khẩu")}</span>
+        </button>
 
         {/* Rank & Points Card */}
         <div className="mt-2.5 w-full rounded-2xl border border-slate-200/80 bg-slate-50/60 p-2.5 text-center shadow-2xs">
@@ -460,6 +472,10 @@ export function SidebarProfile({
           setAvatarUrl(next);
           router.refresh();
         }}
+      />
+      <ChangePasswordModal
+        open={passwordOpen}
+        onClose={() => setPasswordOpen(false)}
       />
     </>
   );

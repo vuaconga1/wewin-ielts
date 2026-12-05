@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { AuthError, canAccessAdmin, registerStudent } from "@/lib/auth";
+import { getUserAccess } from "@/lib/access";
 import { getUserAvatarUrl } from "@/lib/user-profile";
 import { registerBodySchema } from "@/lib/validation/auth";
 import { parseJsonBody } from "@/lib/validation/http";
@@ -19,8 +20,17 @@ export async function POST(request: Request) {
       username: parsed.data.username,
     });
     const avatarUrl = await getUserAvatarUrl(user.id);
+    const access = await getUserAccess(user.id);
     return NextResponse.json({
-      user: { ...user, avatarUrl },
+      user: {
+        ...user,
+        avatarUrl,
+        accessPlan: access?.accessPlan ?? "FREE",
+        accessExpiresAt: access?.accessExpiresAt
+          ? access.accessExpiresAt.toISOString()
+          : null,
+        accessStatus: access?.status ?? "ACTIVE",
+      },
       canImport: canAccessAdmin(user),
     });
   } catch (e) {

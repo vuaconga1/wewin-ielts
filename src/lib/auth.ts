@@ -8,15 +8,21 @@ import { cache } from "react";
 import bcrypt from "bcryptjs";
 import { canUsePrisma, isDbConfigured } from "@/lib/db";
 import { prisma } from "@/lib/prisma";
-import { freeAccessExpiry } from "@/lib/access";
+import {
+  accessStatus,
+  freeAccessExpiry,
+  type AccessPlan,
+} from "@/lib/access-policy";
 import {
   findLocalUserByEmail,
   findLocalUserById,
   findLocalUserByUsername,
+  updateLocalUser,
   upsertLocalUser,
 } from "@/lib/store/user-store";
 import {
   canAccessAdmin,
+  isLearnerRole,
   isOpenAdminEnabled,
   type AppRole,
 } from "@/lib/auth/permissions";
@@ -365,6 +371,8 @@ export async function loginWithEmailPassword(
     fullName?: string | null;
     role: AppRole;
     passwordHash: string;
+    accessPlan?: AccessPlan | null;
+    accessExpiresAt?: Date | string | null;
   }): Promise<SessionUser> {
     const ok = await verifyPassword(password, user.passwordHash);
     if (!ok) {
@@ -372,6 +380,16 @@ export async function loginWithEmailPassword(
         "INVALID_CREDENTIALS",
         "Email/username hoặc mật khẩu không đúng",
       );
+    }
+    if (isLearnerRole(user.role)) {
+      const plan = (user.accessPlan ?? "FREE") as AccessPlan;
+      const status = accessStatus(plan, user.accessExpiresAt ?? null);
+      if (status === "EXPIRED") {
+        throw new AuthError(
+          "ACCOUNT_EXPIRED",
+          "Tài khoản đã hết hạn. Liên hệ quản trị viên để gia hạn.",
+        );
+      }
     }
     const session: SessionUser = {
       id: user.id,
@@ -429,6 +447,59 @@ export async function loginWithEmailPassword(
     );
   }
   return verifyAndSession(local);
+}
+
+/**
+ * Logged-in user changes their own password (current password required).
+ */
+export async function changeOwnPassword(
+  userId: string,
+  currentPassword: string,
+  newPassword: string,
+): Promise<void> {
+  if (await canUsePrisma()) {
+    const user = await prisma.user.findUnique({
+      where: { id: userId },
+      select: { id: true, passwordHash: true },
+    });
+    if (!user) {
+      throw new AuthError("INVALID_CREDENTIALS", "Không tìm thấy tài khoản");
+    }
+    const ok = await verifyPassword(currentPassword, user.passwordHash);
+    if (!ok) {
+      throw new AuthError(
+        "CURRENT_PASSWORD_WRONG",
+        "Mật khẩu hiện tại không đúng",
+      );
+    }
+    const passwordHash = await hashPassword(newPassword);
+    await prisma.user.update({
+      where: { id: userId },
+      data: { passwordHash },
+    });
+    return;
+  }
+
+  if (await isDbConfigured()) {
+    throw new AuthError(
+      "DB_UNAVAILABLE",
+      "Không kết nối được database. Thử lại sau.",
+    );
+  }
+
+  const local = await findLocalUserById(userId);
+  if (!local) {
+    throw new AuthError("INVALID_CREDENTIALS", "Không tìm thấy tài khoản");
+  }
+  const ok = await verifyPassword(currentPassword, local.passwordHash);
+  if (!ok) {
+    throw new AuthError(
+      "CURRENT_PASSWORD_WRONG",
+      "Mật khẩu hiện tại không đúng",
+    );
+  }
+  const passwordHash = await hashPassword(newPassword);
+  await updateLocalUser(userId, { passwordHash });
 }
 
 /** Soft check: is Postgres reachable for auth/persist? */

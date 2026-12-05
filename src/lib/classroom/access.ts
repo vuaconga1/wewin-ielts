@@ -1,5 +1,5 @@
 import "server-only";
-import { accessStatus } from "@/lib/access";
+import { accessStatus } from "@/lib/access-policy";
 import { prisma } from "@/lib/prisma";
 import { resolveClassroomPrivileges } from "./authorization";
 import { parseSlideManifest, type ClassroomPresentation } from "./types";

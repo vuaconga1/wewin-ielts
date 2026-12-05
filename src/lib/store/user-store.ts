@@ -5,6 +5,7 @@
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { freeAccessExpiry } from "@/lib/access-policy";
 import { DATA_DIR } from "@/lib/paths";
 import { isLearnerRole, type AppRole } from "@/lib/auth/permissions";
 
@@ -134,7 +135,7 @@ export async function upsertLocalUser(input: {
       input.accessExpiresAt !== undefined
         ? input.accessExpiresAt
         : isLearnerRole(input.role)
-          ? new Date(Date.now() + 7 * 86_400_000).toISOString()
+          ? freeAccessExpiry().toISOString()
           : null,
     createdAt: now,
     updatedAt: now,

@@ -23,6 +23,8 @@ type CacheEntry = {
 
 let memory: CacheEntry | null = null;
 let inflight: Promise<SessionMe> | null = null;
+/** Bumped on clear so a late /api/auth response cannot restore a logged-out UI. */
+let sessionEpoch = 0;
 const listeners = new Set<() => void>();
 
 function notify() {
@@ -71,6 +73,7 @@ export function peekSessionMe(): SessionMe | null {
 }
 
 export function clearSessionMe() {
+  sessionEpoch += 1;
   memory = null;
   inflight = null;
   if (typeof sessionStorage !== "undefined") {
@@ -113,15 +116,18 @@ const EMPTY: SessionMe = { user: null, canImport: false };
 function revalidate(): Promise<SessionMe> {
   if (inflight) return inflight;
 
+  const epoch = sessionEpoch;
   inflight = (async () => {
     try {
       const res = await fetch("/api/auth", { cache: "no-store" });
+      if (epoch !== sessionEpoch) return peekSessionMe() ?? EMPTY;
       // Server/network hiccup: keep showing what we had instead of logging out.
       if (!res.ok) return peekSessionMe() ?? EMPTY;
       const json = (await res.json()) as {
         user?: AuthApiUser | null;
         canImport?: boolean;
       };
+      if (epoch !== sessionEpoch) return peekSessionMe() ?? EMPTY;
       const raw = json.user ?? null;
       const data: SessionMe = {
         user: raw
@@ -138,6 +144,7 @@ function revalidate(): Promise<SessionMe> {
           : null,
         canImport: canImportFromPayload(raw, json.canImport),
       };
+      if (epoch !== sessionEpoch) return peekSessionMe() ?? EMPTY;
       setSessionMe(data);
       return data;
     } catch {
@@ -151,7 +158,11 @@ function revalidate(): Promise<SessionMe> {
 }
 
 /** Current user + admin flag (deduped). Stale cache resolves immediately and refreshes in background. */
-export function fetchSessionMe(): Promise<SessionMe> {
+export function fetchSessionMe(options?: { force?: boolean }): Promise<SessionMe> {
+  if (options?.force) {
+    inflight = null;
+    return revalidate();
+  }
   const entry = currentEntry();
   if (entry) {
     if (Date.now() - entry.fetchedAt >= TTL_MS) void revalidate();
