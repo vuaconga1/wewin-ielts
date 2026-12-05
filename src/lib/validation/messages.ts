@@ -24,6 +24,8 @@ export const VALIDATION_DEFAULTS_VI: Record<string, string> = {
   INVALID_ROLE: "Vai trò không hợp lệ.",
   NO_CHANGES: "Không có thay đổi nào.",
   NO_USERS_SELECTED: "Chưa chọn tài khoản hoặc thời hạn.",
+  ANSWER_TOO_LONG: "Bài viết quá dài. Hãy rút ngắn rồi thử lại.",
+  TOO_MANY_ANSWERS: "Quá nhiều câu trả lời trong một lần lưu.",
 };
 
 export const VALIDATION_DEFAULTS_EN: Record<string, string> = {
@@ -47,6 +49,8 @@ export const VALIDATION_DEFAULTS_EN: Record<string, string> = {
   INVALID_ROLE: "Invalid role.",
   NO_CHANGES: "No changes to save.",
   NO_USERS_SELECTED: "Select accounts and an access period.",
+  ANSWER_TOO_LONG: "Your writing is too long. Please shorten it and try again.",
+  TOO_MANY_ANSWERS: "Too many answers in one save.",
 };
 
 export function formatEmailTypoMessage(

@@ -27,6 +27,8 @@ const CODE_MESSAGES_VI: Record<string, string> = {
   INVALID_ROLE: "Vai trò không hợp lệ.",
   NO_CHANGES: "Không có thay đổi nào.",
   NO_USERS_SELECTED: "Chưa chọn tài khoản hoặc thời hạn.",
+  ANSWER_TOO_LONG: "Bài viết quá dài. Hãy rút ngắn rồi thử lại.",
+  TOO_MANY_ANSWERS: "Quá nhiều câu trả lời trong một lần lưu.",
 };
 
 export function invalidInputResponse(error: z.ZodError) {

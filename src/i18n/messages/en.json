@@ -867,7 +867,9 @@
     "IDENTIFIER_TOO_LONG": "Email/username is too long.",
     "INVALID_ROLE": "Invalid role.",
     "NO_CHANGES": "No changes to save.",
-    "NO_USERS_SELECTED": "Select accounts and an access period."
+    "NO_USERS_SELECTED": "Select accounts and an access period.",
+    "ANSWER_TOO_LONG": "Your writing is too long. Please shorten it and try again.",
+    "TOO_MANY_ANSWERS": "Too many answers in one save."
   },
   "errorPage": {
     "title": "Could not load this content",

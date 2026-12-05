@@ -1,5 +1,9 @@
 import { z } from "zod";
 
+/** Writing essays / speaking text answers routinely exceed short-gap limits. */
+const PRACTICE_ANSWER_MAX_CHARS = 20_000;
+const PRACTICE_ANSWER_KEYS_MAX = 200;
+
 export const practiceStartBodySchema = z.object({
   slug: z.string().trim().min(1).max(200),
   mode: z.enum(["PRACTICE", "FULL"]).optional(),
@@ -12,7 +16,15 @@ export const practiceStartBodySchema = z.object({
 });
 
 export const practiceSaveBodySchema = z.object({
-  answers: z.record(z.string(), z.string().max(2000)).optional(),
+  answers: z
+    .record(
+      z.string().max(32),
+      z.string().max(PRACTICE_ANSWER_MAX_CHARS, { message: "ANSWER_TOO_LONG" }),
+    )
+    .refine((obj) => Object.keys(obj).length <= PRACTICE_ANSWER_KEYS_MAX, {
+      message: "TOO_MANY_ANSWERS",
+    })
+    .optional(),
   highlights: z.array(z.unknown()).max(500).optional(),
 });
 
