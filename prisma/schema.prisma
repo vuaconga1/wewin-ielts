@@ -18,6 +18,12 @@ enum Role {
   ADMIN
 }
 
+/// Login gate: INACTIVE students cannot sign in (Drive sync offboard).
+enum AccountStatus {
+  ACTIVE
+  INACTIVE
+}
+
 enum AccessPlan {
   FREE
   PAID
@@ -118,6 +124,8 @@ model User {
   accessPlan      AccessPlan @default(FREE)
   accessStartsAt  DateTime   @default(now())
   accessExpiresAt DateTime?
+  /// ACTIVE = can log in; INACTIVE = Drive-sync offboard, login blocked (row kept)
+  accountStatus   AccountStatus @default(ACTIVE)
   /// Staff only: Zoom user (inside a configured ZoomAccount) that hosts this teacher's new sessions
   zoomAccountId   String?
   zoomUserId      String?
@@ -141,6 +149,7 @@ model User {
 
   @@index([classCode])
   @@index([accessPlan, accessExpiresAt])
+  @@index([accountStatus])
 }
 
 model AuditLog {

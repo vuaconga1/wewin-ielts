@@ -203,3 +203,5 @@ __pycache__/
 /AdminPanel/.env.local
 /AdminPanel/.env.*.local
 /AdminPanel/tsconfig.tsbuildinfo
+
+secrets/

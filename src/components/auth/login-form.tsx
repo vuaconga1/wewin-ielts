@@ -198,6 +198,16 @@ export function LoginForm() {
           });
           return;
         }
+        if (data.code === "ACCOUNT_INACTIVE") {
+          setError({
+            message: ta(
+              "accountInactive",
+              "Tài khoản đã ngưng hoạt động. Liên hệ trung tâm nếu cần hỗ trợ.",
+            ),
+            detail: data.error,
+          });
+          return;
+        }
         if (data.code) {
           const msg = validationMessage(data.code, data.suggestion);
           const nextErrors: FieldErrors = {};

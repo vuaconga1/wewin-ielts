@@ -134,7 +134,10 @@ export async function POST(request: Request) {
     });
   } catch (e) {
     if (e instanceof AuthError) {
-      const status = e.code === "ACCOUNT_EXPIRED" ? 403 : 401;
+      const status =
+        e.code === "ACCOUNT_EXPIRED" || e.code === "ACCOUNT_INACTIVE"
+          ? 403
+          : 401;
       return NextResponse.json(
         { error: e.message, code: e.code },
         { status },

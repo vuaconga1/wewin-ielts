@@ -1,6 +1,6 @@
-import { timingSafeEqual } from "node:crypto";
 import { NextResponse } from "next/server";
 import { canAccessAdmin, getSessionUser } from "@/lib/auth";
+import { hasHubBearer } from "@/lib/hub/bearer";
 import { listHubPlacementAttempts } from "@/lib/hub/placement-attempts";
 import { hubPlacementQuerySchema } from "@/lib/hub/placement-attempts-query";
 
@@ -9,23 +9,6 @@ export const runtime = "nodejs";
 const NO_STORE = {
   "Cache-Control": "private, max-age=45",
 };
-
-/** AdminPanel BFF may call with Bearer WEWIN_HUB_API_KEY (same as Cambridge). */
-function hasHubBearer(request: Request): boolean {
-  const key = process.env.WEWIN_HUB_API_KEY?.trim();
-  if (!key || key.length < 16) return false;
-  const header = request.headers.get("authorization")?.trim() ?? "";
-  if (!header.toLowerCase().startsWith("bearer ")) return false;
-  const token = header.slice(7).trim();
-  const a = Buffer.from(token);
-  const b = Buffer.from(key);
-  if (a.length !== b.length) return false;
-  try {
-    return timingSafeEqual(a, b);
-  } catch {
-    return false;
-  }
-}
 
 export async function GET(request: Request) {
   const bearerOk = hasHubBearer(request);

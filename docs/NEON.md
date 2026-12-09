@@ -1,36 +1,6 @@
-# Neon Postgres (Wewin IELTS)
+# Neon Postgres — archived
 
-App dùng **Neon** (PostgreSQL) + `@prisma/adapter-neon`.
+> **Production hiện tại dùng Postgres trên VPS**, không còn Neon.  
+> Xem [DEPLOY_VPS.md](./DEPLOY_VPS.md).
 
-## 1. Tạo project Neon
-
-1. https://console.neon.tech → New Project → tên `wewin-ielts`
-2. Copy **Connection string** (pooled, có `sslmode=require`)
-
-Hoặc CLI (sau `npx neonctl auth`):
-
-```bash
-npx neonctl projects create --name wewin-ielts --output json
-npx neonctl connection-string --project-id <ID> --pooled
-```
-
-## 2. Local `.env`
-
-```env
-DATABASE_URL="postgresql://...@ep-....neon.tech/neondb?sslmode=require"
-SESSION_SECRET="..."
-ALLOW_OPEN_ADMIN="false"
-```
-
-```bash
-npx prisma db push
-npm run seed:admin
-```
-
-Login: `admin@wewin.local` / `change-me`
-
-## 3. Vercel
-
-Settings → Env → set `DATABASE_URL` (Production) → Redeploy.
-
-Xóa các `DATABASE_HOST` / `DATABASE_USER` / MySQL cũ nếu còn.
+Tài liệu Neon / Vercel cũ giữ lại chỉ để tham khảo lịch sử. Không cấu hình Neon cho deploy mới.

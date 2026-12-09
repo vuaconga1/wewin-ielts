@@ -373,12 +373,19 @@ export async function loginWithEmailPassword(
     passwordHash: string;
     accessPlan?: AccessPlan | null;
     accessExpiresAt?: Date | string | null;
+    accountStatus?: "ACTIVE" | "INACTIVE" | null;
   }): Promise<SessionUser> {
     const ok = await verifyPassword(password, user.passwordHash);
     if (!ok) {
       throw new AuthError(
         "INVALID_CREDENTIALS",
         "Email/username hoặc mật khẩu không đúng",
+      );
+    }
+    if (user.accountStatus === "INACTIVE") {
+      throw new AuthError(
+        "ACCOUNT_INACTIVE",
+        "Tài khoản đã ngưng hoạt động. Liên hệ trung tâm nếu cần hỗ trợ.",
       );
     }
     if (isLearnerRole(user.role)) {

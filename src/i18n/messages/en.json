@@ -819,6 +819,7 @@
     "loginFailed": "Sign-in failed. Check email/username and password.",
     "registerFailed": "Sign-up failed. Check email and password.",
     "accountExpired": "This account has expired. Contact an administrator to renew access.",
+    "accountInactive": "This account is inactive. Please contact the center for help.",
     "networkError": "Could not reach the server.",
     "meta": {
       "siteDescription": "IELTS practice — automatic test import",
@@ -2227,6 +2228,7 @@
       "ALREADY_SUBMITTED": "This attempt was already checked. Press Try again to start a new one.",
       "DB_UNAVAILABLE": "The database is not ready. Please try again shortly.",
       "ACCOUNT_EXPIRED": "Your account has expired. Please contact an administrator.",
+      "ACCOUNT_INACTIVE": "This account is inactive. Please contact the center for help.",
       "startFailed": "Could not start the attempt. Please try again.",
       "submitFailed": "Could not check your answer. Please try again.",
       "historyFailed": "Could not load your attempt history.",
@@ -2585,6 +2587,7 @@
       "FORBIDDEN": "This attempt belongs to another account.",
       "DB_UNAVAILABLE": "The database is not ready. Please try again shortly.",
       "ACCOUNT_EXPIRED": "Your account has expired. Please contact an administrator.",
+      "ACCOUNT_INACTIVE": "This account is inactive. Please contact the center for help.",
       "INVALID_PROVIDER": "Unsupported speech recognizer.",
       "RECORDING_TOO_LARGE": "The recording is too long. Please record a shorter one.",
       "UNSUPPORTED_RECORDING": "This recording format is not supported.",

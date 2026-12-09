@@ -819,6 +819,7 @@
     "loginFailed": "Đăng nhập thất bại. Kiểm tra email/username và mật khẩu.",
     "registerFailed": "Đăng ký thất bại. Kiểm tra email và mật khẩu.",
     "accountExpired": "Tài khoản đã hết hạn. Liên hệ quản trị viên để gia hạn.",
+    "accountInactive": "Tài khoản đã ngưng hoạt động. Liên hệ trung tâm nếu cần hỗ trợ.",
     "networkError": "Không kết nối được máy chủ.",
     "meta": {
       "siteDescription": "Luyện thi IELTS — import đề tự động",
@@ -2227,6 +2228,7 @@
       "ALREADY_SUBMITTED": "Lượt làm bài này đã được chấm. Bấm Làm lại để làm lượt mới.",
       "DB_UNAVAILABLE": "Cơ sở dữ liệu chưa sẵn sàng. Thử lại sau ít phút.",
       "ACCOUNT_EXPIRED": "Tài khoản đã hết hạn. Vui lòng liên hệ quản trị viên để gia hạn.",
+      "ACCOUNT_INACTIVE": "Tài khoản đã ngưng hoạt động. Liên hệ trung tâm nếu cần hỗ trợ.",
       "startFailed": "Không bắt đầu được lượt làm bài. Thử lại.",
       "submitFailed": "Không chấm được bài. Thử lại.",
       "historyFailed": "Không tải được lịch sử làm bài.",
@@ -2585,6 +2587,7 @@
       "FORBIDDEN": "Lượt làm bài này không thuộc tài khoản của bạn.",
       "DB_UNAVAILABLE": "Cơ sở dữ liệu chưa sẵn sàng. Thử lại sau ít phút.",
       "ACCOUNT_EXPIRED": "Tài khoản đã hết hạn. Vui lòng liên hệ quản trị viên để gia hạn.",
+      "ACCOUNT_INACTIVE": "Tài khoản đã ngưng hoạt động. Liên hệ trung tâm nếu cần hỗ trợ.",
       "INVALID_PROVIDER": "Công nghệ nhận diện giọng nói không hợp lệ.",
       "RECORDING_TOO_LARGE": "Bản ghi quá dài. Hãy ghi âm ngắn hơn.",
       "UNSUPPORTED_RECORDING": "Định dạng bản ghi không được hỗ trợ.",

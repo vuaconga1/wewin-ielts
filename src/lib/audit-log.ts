@@ -30,7 +30,8 @@ export type AuditAction =
   | "ZOOM_ACCOUNT_DELETE"
   | "ZOOM_HOST_LINK"
   | "ZOOM_HOST_UNLINK"
-  | "FASTBOTS_CHAT_INGEST";
+  | "FASTBOTS_CHAT_INGEST"
+  | "STUDENT_DRIVE_SYNC";
 
 export type AuditActor = {
   id: string;
