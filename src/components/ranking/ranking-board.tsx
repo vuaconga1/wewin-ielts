@@ -424,7 +424,7 @@ export function RankingBoard({ data, intlLocale, isLoggedIn }: Props) {
           data-tour="ranking-you"
           className="fixed bottom-0 left-0 right-0 z-20 border-t border-wewin-navy/20 bg-wewin-navy text-white lg:left-[var(--wewin-sidebar-width)]"
         >
-          <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
+          <div className="mx-auto flex max-w-[var(--wewin-content-max)] items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
             <span className="shrink-0 text-sm font-semibold">
               {t("yourRank", { rank: currentUser.rank })}
             </span>
@@ -442,7 +442,7 @@ export function RankingBoard({ data, intlLocale, isLoggedIn }: Props) {
           data-tour="ranking-you"
           className="fixed bottom-0 left-0 right-0 z-20 border-t border-wewin-navy/20 bg-wewin-navy text-white lg:left-[var(--wewin-sidebar-width)]"
         >
-          <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
+          <div className="mx-auto flex max-w-[var(--wewin-content-max)] items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
             <span className="shrink-0 text-sm font-semibold">{t("unranked")}</span>
             <p className="min-w-0 flex-1 text-sm text-white/80">{t("unrankedHint")}</p>
             <span className="shrink-0 text-sm font-bold tabular-nums">
@@ -455,7 +455,7 @@ export function RankingBoard({ data, intlLocale, isLoggedIn }: Props) {
           data-tour="ranking-you"
           className="fixed bottom-0 left-0 right-0 z-20 border-t border-wewin-navy/20 bg-wewin-navy text-white lg:left-[var(--wewin-sidebar-width)]"
         >
-          <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
+          <div className="mx-auto flex max-w-[var(--wewin-content-max)] items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
             <p className="min-w-0 text-sm">{t("loginHint")}</p>
             <Link
               href="/login?next=/ranking"

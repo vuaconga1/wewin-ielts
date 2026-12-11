@@ -5,6 +5,8 @@ import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useTranslations } from "@/i18n/provider";
 import { fetchSessionMe } from "@/lib/client/session-me";
+import { questionTypeLabel } from "@/lib/ui/question-type-label";
+import { sortQuestionTypes } from "@/lib/tests/question-types";
 
 export type CatalogTest = {
   slug: string;
@@ -13,6 +15,8 @@ export type CatalogTest = {
   examType?: string;
   timeLimitMinutes?: number | null;
   tags?: string[];
+  /** Distinct QuestionType values present in the test */
+  questionTypes?: string[];
   partsCount: number;
   questionCount: number;
   hasAudio?: boolean;
@@ -69,7 +73,8 @@ export function TestsCatalog({
   tests: CatalogTest[];
   initialSkill?: string;
 }) {
-  const { t } = useTranslations();
+  const { t, locale } = useTranslations();
+  const { t: tqt } = useTranslations("questionTypes");
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -79,6 +84,7 @@ export function TestsCatalog({
   );
   const [query, setQuery] = useState("");
   const [tag, setTag] = useState("");
+  const [questionType, setQuestionType] = useState("");
   const [canEdit, setCanEdit] = useState(false);
 
   useEffect(() => {
@@ -90,15 +96,24 @@ export function TestsCatalog({
   }, []);
 
   const tagSet = new Set<string>();
+  const typeSet = new Set<string>();
   for (const row of tests) {
     for (const x of row.tags ?? []) tagSet.add(x);
+    for (const x of row.questionTypes ?? []) typeSet.add(x);
   }
   const allTags = [...tagSet].sort();
+  const allQuestionTypes = sortQuestionTypes(typeSet);
 
   const q = query.trim().toLowerCase();
   const filtered = tests.filter((row) => {
     if (skill !== "ALL" && row.skill !== skill) return false;
     if (tag && !(row.tags ?? []).includes(tag)) return false;
+    if (
+      questionType &&
+      !(row.questionTypes ?? []).includes(questionType)
+    ) {
+      return false;
+    }
     if (!q) return true;
     const hay = `${row.title} ${row.slug} ${(row.tags ?? []).join(" ")}`.toLowerCase();
     return hay.includes(q);
@@ -122,7 +137,7 @@ export function TestsCatalog({
   }
 
   // Reset to page 1 when filters change (skip mount so ?page= stays shareable)
-  const filtersKey = `${skill}\0${query}\0${tag}`;
+  const filtersKey = `${skill}\0${query}\0${tag}\0${questionType}`;
   const prevFiltersKey = useRef(filtersKey);
   useEffect(() => {
     if (prevFiltersKey.current === filtersKey) return;
@@ -138,6 +153,7 @@ export function TestsCatalog({
   }, [requestedPage, totalPages]);
 
   const showPagination = filtered.length > 0 && totalPages > 1;
+  const labelLocale = locale === "en" ? "en" : "vi";
 
   return (
     <div className="space-y-6">
@@ -157,6 +173,7 @@ export function TestsCatalog({
             className="w-full min-w-0 rounded-lg border border-zinc-300 px-3 py-2 text-sm sm:w-auto"
             value={tag}
             onChange={(e) => setTag(e.target.value)}
+            aria-label={t("tests.allTags", "Tất cả tag")}
           >
             <option value="">{t("tests.allTags", "Tất cả tag")}</option>
             {allTags.map((tagName) => (
@@ -184,6 +201,40 @@ export function TestsCatalog({
             </button>
           ))}
         </div>
+        {allQuestionTypes.length > 0 ? (
+          <div className="mt-3 flex flex-wrap gap-2 border-t border-zinc-200 pt-3">
+            <span className="self-center text-xs font-semibold uppercase tracking-wide text-zinc-500">
+              {t("tests.questionTypeFilter", "Dạng bài")}
+            </span>
+            <button
+              type="button"
+              onClick={() => setQuestionType("")}
+              className={`rounded-lg border px-3 py-1.5 text-xs font-medium ${
+                !questionType
+                  ? "border-wewin-navy bg-wewin-navy text-white"
+                  : "border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50"
+              }`}
+            >
+              {t("tests.allQuestionTypesShort", "Tất cả dạng")}
+            </button>
+            {allQuestionTypes.map((typeName) => (
+              <button
+                key={typeName}
+                type="button"
+                onClick={() =>
+                  setQuestionType((prev) => (prev === typeName ? "" : typeName))
+                }
+                className={`rounded-lg border px-3 py-1.5 text-xs font-medium ${
+                  questionType === typeName
+                    ? "border-wewin-navy bg-wewin-navy text-white"
+                    : "border-zinc-200 bg-white text-zinc-700 hover:bg-zinc-50"
+                }`}
+              >
+                {questionTypeLabel(typeName, tqt, labelLocale)}
+              </button>
+            ))}
+          </div>
+        ) : null}
       </div>
 
       {filtered.length === 0 ? (
@@ -197,7 +248,7 @@ export function TestsCatalog({
           <p className="mx-auto mt-2 max-w-md text-sm text-zinc-600">
             {t(
               "tests.noMatchDesc",
-              "Thử đổi từ khóa, kỹ năng hoặc bỏ bộ lọc tag để xem thêm đề.",
+              "Thử đổi từ khóa, kỹ năng, dạng bài hoặc bỏ bộ lọc tag để xem thêm đề.",
             )}
           </p>
           <button
@@ -206,6 +257,7 @@ export function TestsCatalog({
               setQuery("");
               setSkill("ALL");
               setTag("");
+              setQuestionType("");
             }}
             className="mt-6 inline-flex rounded-lg bg-wewin-navy px-5 py-2.5 text-sm font-semibold text-white hover:bg-wewin-navy-hover"
           >
@@ -267,7 +319,15 @@ export function TestsCatalog({
                   </span>
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
-                  {(row.tags ?? []).slice(0, 4).map((tagName) => (
+                  {(row.questionTypes ?? []).slice(0, 3).map((typeName) => (
+                    <span
+                      key={typeName}
+                      className="rounded border border-wewin-border bg-wewin-bg px-2 py-0.5 text-xs font-medium text-wewin-navy"
+                    >
+                      {questionTypeLabel(typeName, tqt, labelLocale)}
+                    </span>
+                  ))}
+                  {(row.tags ?? []).slice(0, 3).map((tagName) => (
                     <span key={tagName} className="text-xs text-wewin-navy">
                       {tagName}
                     </span>

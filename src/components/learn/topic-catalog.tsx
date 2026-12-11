@@ -253,7 +253,7 @@ export function TopicCatalog({
           )}
           <span className="font-medium text-zinc-800">{trackLabel}</span>
         </nav>
-        <h1 className="mt-2 break-words text-xl font-bold tracking-tight text-zinc-900 sm:text-2xl">
+        <h1 className="mt-2 break-words text-xl font-bold tracking-tight text-zinc-900 sm:text-2xl xl:text-3xl">
           {trackLabel}
         </h1>
       </header>
@@ -280,7 +280,7 @@ export function TopicCatalog({
                     <TopicIcon className="h-5 w-5" />
                   </span>
                   <div className="min-w-0 flex-1">
-                    <h2 className="line-clamp-2 text-sm font-bold leading-snug text-white [text-shadow:0_1px_2px_rgb(0_0_0/0.2)] sm:text-base">
+                    <h2 className="line-clamp-2 text-sm font-bold leading-snug text-white [text-shadow:0_1px_2px_rgb(0_0_0/0.2)] sm:text-base xl:text-lg">
                       {title}
                     </h2>
                     {topic.stub ? (
@@ -291,7 +291,7 @@ export function TopicCatalog({
                   </div>
                 </div>
                 <div className={`flex flex-1 flex-col gap-2.5 p-3.5 sm:p-4 ${theme.bodyClass}`}>
-                  <p className="line-clamp-2 text-xs leading-relaxed text-slate-700 sm:text-sm">
+                  <p className="line-clamp-2 text-xs leading-relaxed text-slate-700 sm:text-sm xl:text-base">
                     {summary}
                   </p>
                   <div className="mt-auto flex items-center justify-between gap-2 pt-2">

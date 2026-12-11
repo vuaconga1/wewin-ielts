@@ -520,7 +520,7 @@ export function ReadingOrNotesSplit({
 
   if (!isReading) {
     return (
-      <div className="cdi-split mx-auto grid w-full max-w-[1504px] min-h-0 min-w-0 flex-1 gap-0 lg:grid-cols-[minmax(0,1fr)_26rem] lg:items-stretch">
+      <div className="cdi-split mx-auto grid w-full max-w-[min(1504px,var(--wewin-content-max))] min-h-0 min-w-0 flex-1 gap-0 lg:grid-cols-[minmax(0,1fr)_26rem] lg:items-stretch">
         <div
           data-pane="prompt"
           className="cdi-pane min-w-0 border border-zinc-400/70 bg-white lg:max-h-[calc(100vh-14rem)] lg:overflow-y-auto"
@@ -553,7 +553,7 @@ export function ReadingOrNotesSplit({
             <div className="sticky top-0 z-[1] border-b border-zinc-300 bg-[#eceff2] px-3 py-2 text-xs font-semibold uppercase tracking-wide text-zinc-700">
               {t("passage", "Passage")}
             </div>
-            <div className="break-words px-3 py-3 text-sm leading-relaxed text-zinc-800 sm:px-4">
+            <div className="wewin-exam-prose break-words px-3 py-3 text-zinc-800 sm:px-4 xl:px-5">
               <HighlightablePassage
                 text={leftBody}
                 partOrder={part.order}

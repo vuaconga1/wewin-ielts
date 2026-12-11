@@ -171,8 +171,8 @@ export async function createAdminUser(input: {
   if (!username || username.length < 2) {
     throw new AdminUsersError("INVALID_USERNAME", "Username cần ít nhất 2 ký tự");
   }
-  if (password.length < 8) {
-    throw new AdminUsersError("WEAK_PASSWORD", "Mật khẩu cần ít nhất 8 ký tự");
+  if (!password) {
+    throw new AdminUsersError("PASSWORD_REQUIRED", "Vui lòng nhập mật khẩu");
   }
   assertRole(input.role);
   const role = resolveRole(input.role, classCode);
@@ -261,9 +261,6 @@ export async function updateAdminUser(
     patch.role = input.role;
   }
   if (input.password != null && input.password !== "") {
-    if (input.password.length < 8) {
-      throw new AdminUsersError("WEAK_PASSWORD", "Mật khẩu cần ít nhất 8 ký tự");
-    }
     patch.passwordHash = await hashPassword(input.password);
   }
   if (input.fullName !== undefined) {

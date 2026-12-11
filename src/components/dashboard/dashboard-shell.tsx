@@ -71,7 +71,7 @@ type Props = {
   active?: DashboardNavKey;
   user: UserChip;
   canImport: boolean;
-  /** Uncapped content width (lesson player); default is max-w-[1400px] */
+  /** Uncapped content width (lesson player); default uses --wewin-content-max */
   wide?: boolean;
   /** Server-rendered site footer (SiteShell); omitted on focused practice UIs */
   footer?: React.ReactNode;
@@ -520,7 +520,7 @@ export function DashboardShell({
                 fitScreen
                   ? "p-2 sm:p-3 lg:p-3 flex flex-col min-h-0 lg:overflow-hidden"
                   : "px-4 py-6 sm:px-6 sm:py-8 lg:px-8"
-              } ${wide ? "max-w-none" : "max-w-[1400px]"} ${
+              } ${wide ? "max-w-none" : "max-w-[var(--wewin-content-max)]"} ${
                 showCampusBackground ? "" : "wewin-on-hero"
               }`}
             >

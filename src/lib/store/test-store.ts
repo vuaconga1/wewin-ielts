@@ -11,6 +11,12 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import { canUsePrisma, isDbConfigured } from "@/lib/db";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
+import {
+  collectQuestionTypesFromParts,
+  parseQuestionTypesJson,
+  sortQuestionTypes,
+} from "@/lib/tests/question-types";
+import type { QuestionTypeValue } from "@/lib/ui/question-type-label";
 
 const TESTS_DIR = path.join(DATA_DIR, "tests");
 const ATTEMPTS_DIR = path.join(DATA_DIR, "attempts");
@@ -18,6 +24,8 @@ const BUNDLED_TESTS_DIR = path.join(BUNDLED_DATA_DIR, "tests");
 
 export type StoredTest = ParsedTestDraft & {
   savedAt: string;
+  /** Distinct question types for catalog filters (denormalized / lean). */
+  questionTypes?: QuestionTypeValue[];
 };
 
 export type StoredAttempt = {
@@ -131,12 +139,14 @@ const testInclude = {
  * Speaking/practice detail uses `getTestBySlug`.
  */
 const testListSelect = {
+  id: true,
   title: true,
   slug: true,
   skill: true,
   examType: true,
   timeLimitMinutes: true,
   tags: true,
+  questionTypes: true,
   sourceFolder: true,
   updatedAt: true,
   sections: {
@@ -195,6 +205,7 @@ function stubQuestionsFromCount(count: number): StoredTest["parts"][number]["que
 
 function prismaTestToStored(
   test: PrismaTestFull | PrismaTestList,
+  questionTypesOverride?: QuestionTypeValue[],
 ): StoredTest {
   const audioFiles = test.media
     .filter((m) => m.type === "AUDIO")
@@ -203,6 +214,56 @@ function prismaTestToStored(
     "description" in test && typeof test.description === "string"
       ? test.description
       : undefined;
+
+  const parts = [...test.sections]
+    .sort((a, b) => a.order - b.order)
+    .map((section) => {
+      const fullSection =
+        "content" in section && "meta" in section && "questions" in section
+          ? (section as PrismaTestFull["sections"][number])
+          : null;
+      if (fullSection) {
+        return {
+          title: section.title,
+          order: section.order,
+          content: fullSection.content ?? undefined,
+          meta: metaRecord(fullSection.meta),
+          questions: [...fullSection.questions]
+            .sort((a, b) => a.order - b.order)
+            .map((q) => ({
+              number: q.number,
+              order: q.order,
+              type: q.type,
+              content: contentRecord(q.content as Prisma.JsonValue),
+              mediaUrl: q.mediaUrl ?? undefined,
+              correctAnswer: q.answerKey?.correctAnswer ?? undefined,
+              acceptableAnswers: acceptableList(q.answerKey?.acceptableAnswers),
+              explanation: q.answerKey?.explanation ?? undefined,
+            })),
+        };
+      }
+      const listSection = section as PrismaTestList["sections"][number];
+      const count =
+        listSection.questionCount > 0
+          ? listSection.questionCount
+          : listSection._count.questions;
+      return {
+        title: section.title,
+        order: section.order,
+        questions: stubQuestionsFromCount(count),
+      };
+    });
+
+  const fromColumn =
+    "questionTypes" in test
+      ? parseQuestionTypesJson(test.questionTypes)
+      : null;
+  const questionTypes =
+    questionTypesOverride ??
+    fromColumn ??
+    (fullDetailHasRealTypes(test)
+      ? collectQuestionTypesFromParts(parts)
+      : undefined);
 
   return {
     title: test.title,
@@ -213,47 +274,69 @@ function prismaTestToStored(
     tags: tagsToStrings(test.tags),
     sourceFolder: test.sourceFolder ?? undefined,
     description,
-    parts: [...test.sections]
-      .sort((a, b) => a.order - b.order)
-      .map((section) => {
-        const fullSection =
-          "content" in section && "meta" in section && "questions" in section
-            ? (section as PrismaTestFull["sections"][number])
-            : null;
-        if (fullSection) {
-          return {
-            title: section.title,
-            order: section.order,
-            content: fullSection.content ?? undefined,
-            meta: metaRecord(fullSection.meta),
-            questions: [...fullSection.questions]
-              .sort((a, b) => a.order - b.order)
-              .map((q) => ({
-                number: q.number,
-                order: q.order,
-                type: q.type,
-                content: contentRecord(q.content as Prisma.JsonValue),
-                mediaUrl: q.mediaUrl ?? undefined,
-                correctAnswer: q.answerKey?.correctAnswer ?? undefined,
-                acceptableAnswers: acceptableList(q.answerKey?.acceptableAnswers),
-                explanation: q.answerKey?.explanation ?? undefined,
-              })),
-          };
-        }
-        const listSection = section as PrismaTestList["sections"][number];
-        const count =
-          listSection.questionCount > 0
-            ? listSection.questionCount
-            : listSection._count.questions;
-        return {
-          title: section.title,
-          order: section.order,
-          questions: stubQuestionsFromCount(count),
-        };
-      }),
+    parts,
     audioFiles: audioFiles.length ? audioFiles : undefined,
     savedAt: test.updatedAt.toISOString(),
+    questionTypes: questionTypes?.length ? questionTypes : undefined,
   };
+}
+
+function fullDetailHasRealTypes(
+  test: PrismaTestFull | PrismaTestList,
+): boolean {
+  const section = test.sections[0];
+  return Boolean(
+    section && "questions" in section && Array.isArray(section.questions),
+  );
+}
+
+/**
+ * Lean type map for catalog rows missing denormalized `questionTypes`.
+ * Selects only enum + testId — never Question.content.
+ */
+async function loadQuestionTypesByTestId(
+  testIds: string[],
+): Promise<Map<string, QuestionTypeValue[]>> {
+  const out = new Map<string, QuestionTypeValue[]>();
+  if (!testIds.length) return out;
+
+  const rows = await prisma.question.findMany({
+    where: { section: { testId: { in: testIds } } },
+    select: {
+      type: true,
+      section: { select: { testId: true } },
+    },
+  });
+
+  const sets = new Map<string, Set<string>>();
+  for (const row of rows) {
+    const testId = row.section.testId;
+    let set = sets.get(testId);
+    if (!set) {
+      set = new Set();
+      sets.set(testId, set);
+    }
+    set.add(row.type);
+  }
+
+  for (const [testId, set] of sets) {
+    out.set(testId, sortQuestionTypes(set));
+  }
+  return out;
+}
+
+function backfillQuestionTypes(updates: Array<{ id: string; types: QuestionTypeValue[] }>) {
+  if (!updates.length) return;
+  void Promise.all(
+    updates.map(({ id, types }) =>
+      prisma.test.update({
+        where: { id },
+        data: { questionTypes: types },
+      }),
+    ),
+  ).catch((error) => {
+    console.warn("[tests-catalog] questionTypes backfill failed", error);
+  });
 }
 
 const CATALOG_DB_ATTEMPTS = 3;
@@ -271,7 +354,28 @@ async function listTestsFromPrisma(): Promise<StoredTest[]> {
         select: testListSelect,
         orderBy: { updatedAt: "desc" },
       });
-      return rows.map(prismaTestToStored);
+
+      const missingIds = rows
+        .filter((row) => {
+          const parsed = parseQuestionTypesJson(row.questionTypes);
+          return parsed === null;
+        })
+        .map((row) => row.id);
+
+      const leanTypes = await loadQuestionTypesByTestId(missingIds);
+      const backfill: Array<{ id: string; types: QuestionTypeValue[] }> = [];
+
+      const stored = rows.map((row) => {
+        const fromLean = leanTypes.get(row.id);
+        if (fromLean) {
+          backfill.push({ id: row.id, types: fromLean });
+          return prismaTestToStored(row, fromLean);
+        }
+        return prismaTestToStored(row);
+      });
+
+      backfillQuestionTypes(backfill);
+      return stored;
     } catch (error) {
       lastError = error;
       if (attempt < CATALOG_DB_ATTEMPTS) {
@@ -297,13 +401,24 @@ async function getTestFromPrisma(slug: string): Promise<StoredTest | null> {
   }
 }
 
+function withDerivedQuestionTypes(test: StoredTest): StoredTest {
+  if (test.questionTypes?.length) {
+    return { ...test, questionTypes: sortQuestionTypes(test.questionTypes) };
+  }
+  const derived = collectQuestionTypesFromParts(test.parts ?? []);
+  return {
+    ...test,
+    questionTypes: derived.length ? derived : undefined,
+  };
+}
+
 async function readTestsFromDir(dir: string): Promise<StoredTest[]> {
   try {
     const files = (await readdir(dir)).filter((f) => f.endsWith(".json"));
     return await Promise.all(
       files.map(async (f) => {
         const raw = await readFile(path.join(dir, f), "utf8");
-        return JSON.parse(raw) as StoredTest;
+        return withDerivedQuestionTypes(JSON.parse(raw) as StoredTest);
       }),
     );
   } catch {
@@ -352,7 +467,12 @@ async function getTestFromFs(slug: string): Promise<StoredTest | null> {
 export async function saveTestDraft(draft: ParsedTestDraft): Promise<StoredTest> {
   await ensureDirs();
   const normalized = normalizeTestMapLabelLayouts(draft);
-  const stored: StoredTest = { ...normalized, savedAt: new Date().toISOString() };
+  const questionTypes = collectQuestionTypesFromParts(normalized.parts);
+  const stored: StoredTest = {
+    ...normalized,
+    savedAt: new Date().toISOString(),
+    questionTypes: questionTypes.length ? questionTypes : undefined,
+  };
   const file = path.join(TESTS_DIR, `${draft.slug}.json`);
   await writeFile(file, JSON.stringify(stored, null, 2), "utf8");
   invalidateTestCatalogCache();

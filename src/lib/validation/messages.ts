@@ -5,6 +5,7 @@
 
 export const VALIDATION_DEFAULTS_VI: Record<string, string> = {
   INVALID_INPUT: "Thông tin chưa hợp lệ. Kiểm tra lại các trường.",
+  INVALID_CREDENTIALS: "Tài khoản hoặc mật khẩu chưa chính xác.",
   EMAIL_REQUIRED: "Vui lòng nhập email.",
   INVALID_EMAIL: "Email không đúng định dạng.",
   EMAIL_TOO_LONG: "Email quá dài.",
@@ -33,6 +34,7 @@ export const VALIDATION_DEFAULTS_VI: Record<string, string> = {
 
 export const VALIDATION_DEFAULTS_EN: Record<string, string> = {
   INVALID_INPUT: "Some fields are invalid. Please check them.",
+  INVALID_CREDENTIALS: "Incorrect account or password.",
   EMAIL_REQUIRED: "Please enter your email.",
   INVALID_EMAIL: "Enter a valid email address.",
   EMAIL_TOO_LONG: "Email is too long.",

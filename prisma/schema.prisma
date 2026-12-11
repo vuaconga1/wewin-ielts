@@ -374,6 +374,8 @@ model Test {
   examType         ExamType   @default(ACADEMIC)
   timeLimitMinutes Int?
   tags             Json?
+  /// Distinct QuestionType values for catalog filters (no Question row hydrate)
+  questionTypes    Json?
   status           TestStatus @default(DRAFT)
   practiceCount    Int        @default(0)
   sourceFolder     String?

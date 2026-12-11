@@ -23,6 +23,7 @@ function toCatalog(tests: Awaited<ReturnType<typeof listPublicTests>>): CatalogT
       examType: normalizeExamType(trow.examType),
       timeLimitMinutes: trow.timeLimitMinutes ?? null,
       tags: trow.tags,
+      questionTypes: trow.questionTypes,
       partsCount: trow.skill === "SPEAKING" ? 3 : trow.parts.length,
       questionCount,
       hasAudio: (trow.audioFiles?.length ?? 0) > 0,

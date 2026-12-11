@@ -357,7 +357,7 @@ export async function loginWithEmailPassword(
   if (!raw) {
     throw new AuthError(
       "INVALID_CREDENTIALS",
-      "Email/username hoặc mật khẩu không đúng",
+      "Tài khoản hoặc mật khẩu chưa chính xác.",
     );
   }
 
@@ -379,7 +379,7 @@ export async function loginWithEmailPassword(
     if (!ok) {
       throw new AuthError(
         "INVALID_CREDENTIALS",
-        "Email/username hoặc mật khẩu không đúng",
+        "Tài khoản hoặc mật khẩu chưa chính xác.",
       );
     }
     if (user.accountStatus === "INACTIVE") {
@@ -427,7 +427,7 @@ export async function loginWithEmailPassword(
     if (!user) {
       throw new AuthError(
         "INVALID_CREDENTIALS",
-        "Email/username hoặc mật khẩu không đúng",
+        "Tài khoản hoặc mật khẩu chưa chính xác.",
       );
     }
     return verifyAndSession(user);
@@ -450,7 +450,7 @@ export async function loginWithEmailPassword(
   if (!local) {
     throw new AuthError(
       "INVALID_CREDENTIALS",
-      "Email/username hoặc mật khẩu không đúng. Dev: chạy npm run seed:admin (hoặc cấu hình Neon DATABASE_URL).",
+      "Tài khoản hoặc mật khẩu chưa chính xác.",
     );
   }
   return verifyAndSession(local);

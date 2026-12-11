@@ -289,11 +289,11 @@ function renderBlocks(
         index += 1;
       }
       nodes.push(
-        <div key={`ps-${index}`} className="min-w-0 space-y-5 text-left">
+        <div key={`ps-${index}`} className="min-w-0 space-y-5 text-left 2xl:space-y-6">
           {group.map((paragraph, paragraphIndex) => (
             <p
               key={`p-${index}-${paragraphIndex}`}
-              className="min-w-0 break-words text-justify indent-8 leading-7"
+              className="min-w-0 break-words text-justify indent-8 leading-[1.8] 2xl:leading-[1.85]"
             >
               {paint(paragraph.pieces)}
             </p>
@@ -313,7 +313,7 @@ function renderBlocks(
       nodes.push(
         <h2
           key={`title-${index}`}
-          className="mb-4 break-words text-center text-sm font-bold leading-relaxed text-zinc-900 sm:text-base"
+          className="mb-4 break-words text-center text-base font-bold leading-relaxed text-zinc-900 sm:text-lg"
         >
           {paint(block.pieces)}
         </h2>,
@@ -322,7 +322,7 @@ function renderBlocks(
       nodes.push(
         <p
           key={`phead-${index}`}
-          className="break-words text-sm font-bold leading-7 text-zinc-900"
+          className="break-words text-base font-bold leading-7 text-zinc-900"
         >
           {paint(block.pieces)}
         </p>,

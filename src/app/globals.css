@@ -13,6 +13,8 @@
   --wewin-accent-blue-bg: #e6f0ff;
   --wewin-sidebar-width: 260px;
   --wewin-sidebar-collapsed-width: 68px;
+  /* Shell / footer content cap — bumped on large desktops below */
+  --wewin-content-max: 1400px;
 
   --background: var(--wewin-bg);
   --foreground: #18181b;
@@ -40,10 +42,56 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/*
+ * Large-desktop type scale: Tailwind rem utilities (text-*, padding, gaps)
+ * grow with html font-size so 24"+ / QHD / 4K stay readable at typical
+ * viewing distance without rewriting every component.
+ * Percentages preserve the user's browser default font preference.
+ */
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (min-width: 1536px) {
+  html {
+    font-size: 106.25%; /* ~17px when browser default is 16px */
+  }
+
+  :root {
+    --wewin-content-max: 1520px;
+    --wewin-sidebar-width: 280px;
+  }
+}
+
+@media (min-width: 1920px) {
+  html {
+    font-size: 112.5%; /* ~18px */
+  }
+
+  :root {
+    --wewin-content-max: 1680px;
+    --wewin-sidebar-width: 288px;
+  }
+}
+
+@media (min-width: 2560px) {
+  html {
+    font-size: 125%; /* ~20px */
+  }
+
+  :root {
+    --wewin-content-max: 1920px;
+    --wewin-sidebar-width: 300px;
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, sans-serif;
+  line-height: 1.5;
   overflow-x: hidden;
 }
 
@@ -382,6 +430,20 @@ body {
     word-break: break-word;
   }
 
+  @media (min-width: 1536px) {
+    .learn-theory {
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+  }
+
+  @media (min-width: 1920px) {
+    .learn-theory {
+      font-size: 1.0625rem;
+      line-height: 1.75;
+    }
+  }
+
   .learn-theory h2 {
     font-size: 1.125rem;
     font-weight: 700;
@@ -426,6 +488,36 @@ body {
   .learn-theory th {
     background: rgb(250 250 250);
     font-weight: 600;
+  }
+
+  /*
+   * Exam / passage body copy — slightly larger than UI chrome on wide
+   * monitors (reading distance). Nested rem still follows html scale.
+   */
+  .wewin-exam-prose {
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+
+  @media (min-width: 1280px) {
+    .wewin-exam-prose {
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+  }
+
+  @media (min-width: 1536px) {
+    .wewin-exam-prose {
+      font-size: 1.0625rem;
+      line-height: 1.8;
+    }
+  }
+
+  @media (min-width: 1920px) {
+    .wewin-exam-prose {
+      font-size: 1.125rem;
+      line-height: 1.85;
+    }
   }
 
   /* CDI practice exam chrome */

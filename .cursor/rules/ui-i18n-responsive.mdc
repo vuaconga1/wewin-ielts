@@ -13,6 +13,7 @@ alwaysApply: true
 - Layouts must work mobile → desktop: `min-w-0`, `break-words`, avoid horizontal overflow/overlap.
 - Prefer stacked flex/grid on small screens; sidebars collapse (see `DashboardShell`).
 - Touch targets usable on mobile; language switcher must not crush the header.
+- **Large desktops (1536px+):** type/spacing scale via `html` font-size in `globals.css` (rem-based Tailwind utilities grow together). Content width uses `--wewin-content-max` — prefer `max-w-[var(--wewin-content-max)]` over hardcoding `1400px`. Do not fight this with fixed `px` font sizes on body copy.
 
 ## i18n (always for UI chrome)
 - Locales: **`vi`** (default) and **`en`**. Cookie `wewin_locale` — **no URL prefix**.

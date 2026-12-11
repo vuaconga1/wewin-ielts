@@ -1,9 +1,9 @@
 import { z } from "zod";
 import {
+  adminPasswordSchema,
   optionalClassCodeSchema,
   optionalEmailSchema,
   optionalFullNameSchema,
-  passwordSchema,
   roleSchema,
   usernameSchema,
 } from "./primitives";
@@ -24,7 +24,7 @@ const accessPatchSchema = z.object({
 export const createAdminUserBodySchema = z.object({
   email: optionalEmailSchema,
   username: usernameSchema,
-  password: passwordSchema,
+  password: adminPasswordSchema,
   role: roleSchema.default("STUDENT"),
   fullName: optionalFullNameSchema,
   classCode: optionalClassCodeSchema,
@@ -35,7 +35,7 @@ export const updateAdminUserBodySchema = z
     username: usernameSchema.optional(),
     role: roleSchema.optional(),
     password: z
-      .union([passwordSchema, z.literal(""), z.undefined()])
+      .union([adminPasswordSchema, z.literal(""), z.undefined()])
       .optional()
       .transform((v) => (v ? v : undefined)),
     fullName: optionalFullNameSchema.optional(),

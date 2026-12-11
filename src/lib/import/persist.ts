@@ -4,6 +4,7 @@ import type { Prisma } from "@/generated/prisma/client";
 import type { ImportIssue, ParsedTestDraft } from "./schemas";
 import { canUsePrisma } from "@/lib/db";
 import { normalizeTestMapLabelLayouts } from "@/lib/questions/map-label-layout";
+import { collectQuestionTypesFromParts } from "@/lib/tests/question-types";
 import { invalidateTestCatalogCache } from "@/lib/store/test-store";
 
 function newRowId(): string {
@@ -80,6 +81,8 @@ export async function persistParsedTest(
           await tx.mediaAsset.deleteMany({ where: { testId: existing.id } });
         }
 
+        const questionTypes = collectQuestionTypesFromParts(draft.parts);
+
         const upserted = existing
           ? await tx.test.update({
               where: { id: existing.id },
@@ -89,6 +92,7 @@ export async function persistParsedTest(
                 examType: draft.examType,
                 timeLimitMinutes: draft.timeLimitMinutes,
                 tags: draft.tags ?? [],
+                questionTypes,
                 status: options.status ?? "DRAFT",
                 sourceFolder: draft.sourceFolder,
                 description: draft.description,
@@ -102,6 +106,7 @@ export async function persistParsedTest(
                 examType: draft.examType,
                 timeLimitMinutes: draft.timeLimitMinutes,
                 tags: draft.tags ?? [],
+                questionTypes,
                 status: options.status ?? "DRAFT",
                 sourceFolder: draft.sourceFolder,
                 description: draft.description,

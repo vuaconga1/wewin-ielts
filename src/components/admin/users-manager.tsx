@@ -15,7 +15,6 @@ import {
   formatEmailTypoMessage,
   VALIDATION_DEFAULTS_EN,
   VALIDATION_DEFAULTS_VI,
-  PASSWORD_MIN,
 } from "@/lib/validation";
 
 type Props = {
@@ -526,10 +525,12 @@ export function UsersManager({ currentUserId, canManage }: Props) {
                 }
                 className="w-full min-w-0 rounded-lg border border-wewin-border bg-white px-3 py-2 text-sm"
                 autoComplete="new-password"
-                minLength={mode === "create" ? PASSWORD_MIN : undefined}
                 placeholder={
                   mode === "create"
-                    ? t("passwordHint", "Ít nhất 8 ký tự, có chữ và số")
+                    ? t(
+                        "passwordHint",
+                        "Mật khẩu do admin đặt (có thể ngắn, học viên nên đổi sau)",
+                      )
                     : undefined
                 }
               />

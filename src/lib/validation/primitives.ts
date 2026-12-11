@@ -166,6 +166,15 @@ export const loginPasswordSchema = z
   .min(1, issue("PASSWORD_REQUIRED"))
   .max(PASSWORD_MAX, issue("PASSWORD_TOO_LONG"));
 
+/**
+ * Admin create/reset only — staff may set a short temporary password.
+ * Public register still uses `passwordSchema`.
+ */
+export const adminPasswordSchema = z
+  .string({ error: () => issue("PASSWORD_REQUIRED") })
+  .min(1, issue("PASSWORD_REQUIRED"))
+  .max(PASSWORD_MAX, issue("PASSWORD_TOO_LONG"));
+
 export const usernameSchema = z
   .string({ error: () => issue("USERNAME_REQUIRED") })
   .trim()

@@ -11,7 +11,7 @@ const VI_FALLBACKS: Record<string, string> = {
   fallback: "Đã xảy ra lỗi. Vui lòng thử lại.",
   network: "Không kết nối được máy chủ. Kiểm tra mạng rồi thử lại.",
   adminRequired: "Bạn cần đăng nhập admin để tiếp tục.",
-  invalidCredentials: "Email hoặc mật khẩu không đúng.",
+  invalidCredentials: "Tài khoản hoặc mật khẩu chưa chính xác.",
   database: "Cơ sở dữ liệu chưa sẵn sàng. Thử lại sau hoặc báo admin.",
   timeout: "Yêu cầu quá lâu. Thử lại sau ít phút.",
 };
@@ -69,12 +69,13 @@ export function friendlyError(
   if (
     lower.includes("invalid_credentials") ||
     lower.includes("email hoặc mật khẩu") ||
+    lower.includes("tài khoản hoặc mật khẩu") ||
     lower.includes("sai mật khẩu") ||
-    lower.includes("incorrect email")
+    lower.includes("incorrect email") ||
+    lower.includes("incorrect account")
   ) {
     return {
       message: msg(t, "invalidCredentials"),
-      detail,
     };
   }
 

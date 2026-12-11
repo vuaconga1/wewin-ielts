@@ -18,7 +18,7 @@ import {
 type Props = {
   children: React.ReactNode;
   active?: DashboardNavKey;
-  /** Uncapped content width (lesson player); default is max-w-[1400px] */
+  /** Uncapped content width (lesson player); default uses --wewin-content-max */
   wide?: boolean;
   noFooter?: boolean;
   fitScreen?: boolean;

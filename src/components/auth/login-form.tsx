@@ -208,6 +208,15 @@ export function LoginForm() {
           });
           return;
         }
+        if (data.code === "INVALID_CREDENTIALS") {
+          setError({
+            message: te(
+              "invalidCredentials",
+              "Tài khoản hoặc mật khẩu chưa chính xác.",
+            ),
+          });
+          return;
+        }
         if (data.code) {
           const msg = validationMessage(data.code, data.suggestion);
           const nextErrors: FieldErrors = {};
@@ -223,7 +232,10 @@ export function LoginForm() {
             nextErrors.email = msg;
           }
           setFieldErrors(nextErrors);
-          setError({ message: msg, detail: data.error });
+          setError({
+            message: msg,
+            detail: data.error && data.error !== msg ? data.error : undefined,
+          });
           return;
         }
         const mapped = friendlyError(
@@ -264,16 +276,15 @@ export function LoginForm() {
         window.location.assign(data.returnTo);
         return;
       }
-      const dest =
-        data.user?.role === "ADMIN" && next.startsWith("/admin")
+      // Default post-login home is /dashboard for every role (incl. ADMIN).
+      // Only honor an explicit ?next=/admin… when the role may access it.
+      const dest = next.startsWith("/admin")
+        ? data.user?.role === "ADMIN"
           ? next
-          : data.user?.role === "ADMIN"
-            ? "/admin/classes"
-            : next.startsWith("/admin")
-              ? data.user?.role === "TEACHER" && isTeacherAdminPath(next)
-                ? next
-                : "/tests"
-              : next;
+          : data.user?.role === "TEACHER" && isTeacherAdminPath(next)
+            ? next
+            : "/dashboard"
+        : next;
       startNavProgress();
       router.push(dest);
       router.refresh();

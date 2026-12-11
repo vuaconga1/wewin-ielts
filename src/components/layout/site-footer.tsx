@@ -88,7 +88,7 @@ export function SiteFooter() {
       id="site-footer"
       className="w-full border-t border-white/10 bg-wewin-navy text-white"
     >
-      <div className="mx-auto w-full max-w-[1400px] px-4 py-5 sm:px-6 sm:py-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[var(--wewin-content-max)] px-4 py-5 sm:px-6 sm:py-6 lg:px-8">
         <div className="grid gap-5 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.6fr)] lg:items-start lg:gap-8">
           <div className="min-w-0">
             <Link href="/" className="inline-flex items-center gap-2.5">

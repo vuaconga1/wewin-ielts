@@ -297,7 +297,7 @@ export function LandingHeader() {
 
           {user ? (
             <Link
-              href={user.role === "ADMIN" ? "/admin/classes" : "/dashboard"}
+              href="/dashboard"
               className="inline-flex items-center gap-1.5 rounded-full bg-[#001233] px-4 py-2 text-xs md:text-sm font-bold text-white shadow hover:bg-[#092257] transition-all"
             >
               <LayoutDashboard className="h-4 w-4" />
