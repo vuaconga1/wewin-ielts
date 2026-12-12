@@ -128,7 +128,7 @@
     },
     {
       "title": "Section 2",
-      "content": "Questions 11 and 12\nChoose TWO letters, A–E.\nWhat are the TWO main reasons why this site has been chosen for the housing development?\nA It has suitable geographical features.\nB There is easy access to local facilities.\nC It has good connections with the airport.\nD The land is of little agricultural value.\nE It will be convenient for workers.\n\nQuestions 13 and 14\nChoose TWO letters, A–E.\nWhich TWO aspects of the planned housing development have people given positive feedback about?\nA the facilities for cyclists\nB the impact on the environment\nC the encouragement of good relations between residents\nD the low cost of all the accommodation\nE the rural location\n\nQuestions 15–20\nLabel the map below.\nWrite the correct letter, A–I, next to Questions 15–20.\n\nHousing development map\n\n![Housing development](/uploads/images/test-32-map.png)\n\n15 School\n16 Sports centre\n17 Clinic\n18 Community centre\n19 Supermarket\n20 Playground",
+      "content": "Questions 11 and 12\nChoose TWO letters, A–E.\nWhat are the TWO main reasons why this site has been chosen for the housing development?\nA It has suitable geographical features.\nB There is easy access to local facilities.\nC It has good connections with the airport.\nD The land is of little agricultural value.\nE It will be convenient for workers.\n\nQuestions 13 and 14\nChoose TWO letters, A–E.\nWhich TWO aspects of the planned housing development have people given positive feedback about?\nA the facilities for cyclists\nB the impact on the environment\nC the encouragement of good relations between residents\nD the low cost of all the accommodation\nE the rural location\n\nQuestions 15–20\nLabel the map below.\nWrite the correct letter, A–I, next to Questions 15–20.\n\nHousing development map\n",
       "questions": [
         {
           "number": 11,
@@ -273,9 +273,9 @@
         {
           "number": 15,
           "order": 14,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "School",
+            "stem": "School _____",
             "options": [
               {
                 "label": "A",
@@ -313,16 +313,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-32-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "G"
+          "correctAnswer": "G",
+          "mediaUrl": "/uploads/images/test-32-map.png"
         },
         {
           "number": 16,
           "order": 15,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Sports centre",
+            "stem": "Sports centre _____",
             "options": [
               {
                 "label": "A",
@@ -360,16 +364,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-32-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "C"
+          "correctAnswer": "C",
+          "mediaUrl": "/uploads/images/test-32-map.png"
         },
         {
           "number": 17,
           "order": 16,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Clinic",
+            "stem": "Clinic _____",
             "options": [
               {
                 "label": "A",
@@ -407,16 +415,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-32-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "D"
+          "correctAnswer": "D",
+          "mediaUrl": "/uploads/images/test-32-map.png"
         },
         {
           "number": 18,
           "order": 17,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Community centre",
+            "stem": "Community centre _____",
             "options": [
               {
                 "label": "A",
@@ -454,16 +466,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-32-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "B"
+          "correctAnswer": "B",
+          "mediaUrl": "/uploads/images/test-32-map.png"
         },
         {
           "number": 19,
           "order": 18,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Supermarket",
+            "stem": "Supermarket _____",
             "options": [
               {
                 "label": "A",
@@ -501,16 +517,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-32-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "H"
+          "correctAnswer": "H",
+          "mediaUrl": "/uploads/images/test-32-map.png"
         },
         {
           "number": 20,
           "order": 19,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Playground",
+            "stem": "Playground _____",
             "options": [
               {
                 "label": "A",
@@ -548,14 +568,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-32-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "A"
+          "correctAnswer": "A",
+          "mediaUrl": "/uploads/images/test-32-map.png"
         }
       ],
       "order": 1,
       "meta": {
-        "audioUrl": "/uploads/audio/test-32-section-2.mp3"
+        "audioUrl": "/uploads/audio/test-32-section-2.mp3",
+        "imageUrl": "/uploads/images/test-32-map.png",
+        "mediaUrl": "/uploads/images/test-32-map.png"
       }
     },
     {

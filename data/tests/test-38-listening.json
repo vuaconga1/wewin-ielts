@@ -129,7 +129,7 @@
     {
       "order": 1,
       "title": "Part 2",
-      "content": "PART 2 Questions 11-20\nQuestions 11-14\nChoose the correct letter, A, B or C.\nLocal council report on traffic and highways\n11 Asurvey found people’s main concern about traffic in the area was\nA cuts to public transport.\nB poor maintenance of roads.\nC changes in the type of traffic.\n12 Which change will shortly be made to the cycle path next to the river?\nA It will be widened.\nB It will be extended.\nC It will be resurfaced.\n13 Plans for a pedestrian crossing have been postponed because\nA the Post Office has moved.\nB the proposed location is unsafe.\nC funding is not available at present.\n14 On Station Road, notices have been erected\nA telling cyclists not to leave their bikes outside the station ticket office.\nBasking motorists to switch off engines when waiting at the level crossing.\nC warning pedestrians to leave enough time when crossing the railway line.\n\nQuestions 15-20\nLabel the map below.\n\n![Recreation ground after proposed changes](/uploads/images/test-38-map.png)\n\nWrite the correct letter, A—I, next to Questions 15-20.\nRecreation ground after proposed changes\n; (ROVER .\nx [=] ¥ }\n[Bn\nt wee\n[B fr----°! & s\nop F\n{I}\n} =\nField UN\nCommunity G ¥\nc Hall\nKi\n= RL\n[Roe\n15 New car park JR\n16 New cricket pitch JR\n17 Children’s playground Sr,\n18 Skateboard ramp ER\n19 Pavilion EET\n20 Notice board ER",
+      "content": "PART 2 Questions 11-20\nQuestions 11-14\nChoose the correct letter, A, B or C.\nLocal council report on traffic and highways\n11 Asurvey found people’s main concern about traffic in the area was\nA cuts to public transport.\nB poor maintenance of roads.\nC changes in the type of traffic.\n12 Which change will shortly be made to the cycle path next to the river?\nA It will be widened.\nB It will be extended.\nC It will be resurfaced.\n13 Plans for a pedestrian crossing have been postponed because\nA the Post Office has moved.\nB the proposed location is unsafe.\nC funding is not available at present.\n14 On Station Road, notices have been erected\nA telling cyclists not to leave their bikes outside the station ticket office.\nBasking motorists to switch off engines when waiting at the level crossing.\nC warning pedestrians to leave enough time when crossing the railway line.\n\nQuestions 15–20\nLabel the map below.\nWrite the correct letter, A–I, next to Questions 15–20.\n\nRecreation ground after proposed changes\n",
       "questions": [
         {
           "number": 11,
@@ -226,9 +226,9 @@
         {
           "number": 15,
           "order": 14,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "New car park",
+            "stem": "New car park _____",
             "options": [
               {
                 "label": "A",
@@ -266,16 +266,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-38-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "C"
+          "correctAnswer": "C",
+          "mediaUrl": "/uploads/images/test-38-map.png"
         },
         {
           "number": 16,
           "order": 15,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "New cricket pitch",
+            "stem": "New cricket pitch _____",
             "options": [
               {
                 "label": "A",
@@ -313,16 +317,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-38-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "F"
+          "correctAnswer": "F",
+          "mediaUrl": "/uploads/images/test-38-map.png"
         },
         {
           "number": 17,
           "order": 16,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Children’s playground",
+            "stem": "Children’s playground _____",
             "options": [
               {
                 "label": "A",
@@ -360,16 +368,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-38-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "A"
+          "correctAnswer": "A",
+          "mediaUrl": "/uploads/images/test-38-map.png"
         },
         {
           "number": 18,
           "order": 17,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Skateboard ramp",
+            "stem": "Skateboard ramp _____",
             "options": [
               {
                 "label": "A",
@@ -407,16 +419,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-38-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "I"
+          "correctAnswer": "I",
+          "mediaUrl": "/uploads/images/test-38-map.png"
         },
         {
           "number": 19,
           "order": 18,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Pavilion",
+            "stem": "Pavilion _____",
             "options": [
               {
                 "label": "A",
@@ -454,16 +470,20 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-38-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "E"
+          "correctAnswer": "E",
+          "mediaUrl": "/uploads/images/test-38-map.png"
         },
         {
           "number": 20,
           "order": 19,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "Notice board",
+            "stem": "Notice board _____",
             "options": [
               {
                 "label": "A",
@@ -501,13 +521,19 @@
                 "label": "I",
                 "text": "Location I"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-38-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "H"
+          "correctAnswer": "H",
+          "mediaUrl": "/uploads/images/test-38-map.png"
         }
       ],
       "meta": {
-        "audioUrl": "/uploads/audio/test-38-section-2.mp3"
+        "audioUrl": "/uploads/audio/test-38-section-2.mp3",
+        "imageUrl": "/uploads/images/test-38-map.png",
+        "mediaUrl": "/uploads/images/test-38-map.png"
       }
     },
     {

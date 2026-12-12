@@ -133,9 +133,11 @@
     {
       "title": "Section 2",
       "order": 1,
-      "content": "Questions 11–16\nChoose the correct letter, A, B, or C.\n\nBidcaster Community Archaeology Project\n11 Who was responsible for starting the community project?\nA the castle owners\nB a national charity\nC the local council\n\n12 How was the gold coin found?\nA Heavy rain had removed some of the soil.\nB The ground was dug up by wild rabbits.\nC A person with a metal detector searched the area.\n\n13 What led the archaeologists to believe there was an ancient village on this site?\nA the lucky discovery of old records\nB the bases of several structures visible in the grass\nC the unusual stones found near the castle\n\n14 What are the team still hoping to find?\nA everyday pottery\nB animal bones\nC pieces of jewellery\n\n15 What was found on the other side of the river from the castle?\nA the remains of a large palace\nB the outline of fields\nC a number of small huts\n\n16 What do the team plan to do after work ends this summer?\nA prepare a display for a museum\nB take part in a television programme\nC start to organise school visits\n\nQuestions 17–20\nLabel the map below.\nWrite the correct letter, A–G, next to Questions 17–20.\n\n![Bidcaster Archaeological Dig](/uploads/images/test-25-map.png)\n\n17 bridge foundations\n18 rubbish pit\n19 meeting hall\n20 fish pond",
+      "content": "Questions 11–16\nChoose the correct letter, A, B, or C.\n\nBidcaster Community Archaeology Project\n11 Who was responsible for starting the community project?\nA the castle owners\nB a national charity\nC the local council\n\n12 How was the gold coin found?\nA Heavy rain had removed some of the soil.\nB The ground was dug up by wild rabbits.\nC A person with a metal detector searched the area.\n\n13 What led the archaeologists to believe there was an ancient village on this site?\nA the lucky discovery of old records\nB the bases of several structures visible in the grass\nC the unusual stones found near the castle\n\n14 What are the team still hoping to find?\nA everyday pottery\nB animal bones\nC pieces of jewellery\n\n15 What was found on the other side of the river from the castle?\nA the remains of a large palace\nB the outline of fields\nC a number of small huts\n\n16 What do the team plan to do after work ends this summer?\nA prepare a display for a museum\nB take part in a television programme\nC start to organise school visits\n\nQuestions 17–20\nLabel the map below.\nWrite the correct letter, A–G, next to Questions 17–20.\n\nBidcaster Archaeological Dig\n",
       "meta": {
-        "audioUrl": "/uploads/audio/test-25-section-2.m4a"
+        "audioUrl": "/uploads/audio/test-25-section-2.m4a",
+        "imageUrl": "/uploads/images/test-25-map.png",
+        "mediaUrl": "/uploads/images/test-25-map.png"
       },
       "questions": [
         {
@@ -279,9 +281,9 @@
         {
           "number": 17,
           "order": 6,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "bridge foundations",
+            "stem": "bridge foundations _____",
             "options": [
               {
                 "label": "A",
@@ -311,16 +313,20 @@
                 "label": "G",
                 "text": "Location G"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-25-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "B"
+          "correctAnswer": "B",
+          "mediaUrl": "/uploads/images/test-25-map.png"
         },
         {
           "number": 18,
           "order": 7,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "rubbish pit",
+            "stem": "rubbish pit _____",
             "options": [
               {
                 "label": "A",
@@ -350,16 +356,20 @@
                 "label": "G",
                 "text": "Location G"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-25-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "A"
+          "correctAnswer": "A",
+          "mediaUrl": "/uploads/images/test-25-map.png"
         },
         {
           "number": 19,
           "order": 8,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "meeting hall",
+            "stem": "meeting hall _____",
             "options": [
               {
                 "label": "A",
@@ -389,16 +399,20 @@
                 "label": "G",
                 "text": "Location G"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-25-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "G"
+          "correctAnswer": "G",
+          "mediaUrl": "/uploads/images/test-25-map.png"
         },
         {
           "number": 20,
           "order": 9,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "fish pond",
+            "stem": "fish pond _____",
             "options": [
               {
                 "label": "A",
@@ -428,9 +442,13 @@
                 "label": "G",
                 "text": "Location G"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-25-map.png",
+            "blank": true,
+            "variant": "MAP_LABELING"
           },
-          "correctAnswer": "E"
+          "correctAnswer": "E",
+          "mediaUrl": "/uploads/images/test-25-map.png"
         }
       ]
     },

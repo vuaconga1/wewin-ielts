@@ -124,7 +124,7 @@
     },
     {
       "title": "Section 2",
-      "content": "Questions 11–14\nChoose the correct letter, A, B or C.\n\n11 Stevenson's was founded in\nA 1923.\nB 1924.\nC 1926.\n\n12 Originally, Stevenson's manufactured goods for\nA the healthcare industry.\nB the automotive industry.\nC the machine tools industry.\n\n13 What does the speaker say about the company premises?\nA The company has recently moved.\nB The company has no plans to move.\nC The company is going to move shortly.\n\n14 The programme for the work experience group includes\nA time to do research.\nB meetings with a teacher.\nC talks by staff.\n\nQuestions 15–20\nLabel the map below.\nWrite the correct letter, A–J, next to Questions 15–20.\n\nPlan of Stevenson's site\n\n![Plan of Stevenson's site](/uploads/images/test-35-map.png)\n\n15 coffee room\n16 warehouse\n17 staff canteen\n18 meeting room\n19 human resources\n20 boardroom",
+      "content": "Questions 11–14\nChoose the correct letter, A, B or C.\n\n11 Stevenson's was founded in\nA 1923.\nB 1924.\nC 1926.\n\n12 Originally, Stevenson's manufactured goods for\nA the healthcare industry.\nB the automotive industry.\nC the machine tools industry.\n\n13 What does the speaker say about the company premises?\nA The company has recently moved.\nB The company has no plans to move.\nC The company is going to move shortly.\n\n14 The programme for the work experience group includes\nA time to do research.\nB meetings with a teacher.\nC talks by staff.\n\nQuestions 15–20\nLabel the map below.\nWrite the correct letter, A–J, next to Questions 15–20.\n\nPlan of Stevenson's site\n",
       "questions": [
         {
           "number": 11,
@@ -221,9 +221,9 @@
         {
           "number": 15,
           "order": 14,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "coffee room",
+            "stem": "coffee room _____",
             "options": [
               {
                 "label": "A",
@@ -265,16 +265,20 @@
                 "label": "J",
                 "text": "Location J"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-35-map.png",
+            "blank": true,
+            "variant": "PLAN_LABELING"
           },
-          "correctAnswer": "H"
+          "correctAnswer": "H",
+          "mediaUrl": "/uploads/images/test-35-map.png"
         },
         {
           "number": 16,
           "order": 15,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "warehouse",
+            "stem": "warehouse _____",
             "options": [
               {
                 "label": "A",
@@ -316,16 +320,20 @@
                 "label": "J",
                 "text": "Location J"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-35-map.png",
+            "blank": true,
+            "variant": "PLAN_LABELING"
           },
-          "correctAnswer": "C"
+          "correctAnswer": "C",
+          "mediaUrl": "/uploads/images/test-35-map.png"
         },
         {
           "number": 17,
           "order": 16,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "staff canteen",
+            "stem": "staff canteen _____",
             "options": [
               {
                 "label": "A",
@@ -367,16 +375,20 @@
                 "label": "J",
                 "text": "Location J"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-35-map.png",
+            "blank": true,
+            "variant": "PLAN_LABELING"
           },
-          "correctAnswer": "G"
+          "correctAnswer": "G",
+          "mediaUrl": "/uploads/images/test-35-map.png"
         },
         {
           "number": 18,
           "order": 17,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "meeting room",
+            "stem": "meeting room _____",
             "options": [
               {
                 "label": "A",
@@ -418,16 +430,20 @@
                 "label": "J",
                 "text": "Location J"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-35-map.png",
+            "blank": true,
+            "variant": "PLAN_LABELING"
           },
-          "correctAnswer": "B"
+          "correctAnswer": "B",
+          "mediaUrl": "/uploads/images/test-35-map.png"
         },
         {
           "number": 19,
           "order": 18,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "human resources",
+            "stem": "human resources _____",
             "options": [
               {
                 "label": "A",
@@ -469,16 +485,20 @@
                 "label": "J",
                 "text": "Location J"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-35-map.png",
+            "blank": true,
+            "variant": "PLAN_LABELING"
           },
-          "correctAnswer": "I"
+          "correctAnswer": "I",
+          "mediaUrl": "/uploads/images/test-35-map.png"
         },
         {
           "number": 20,
           "order": 19,
-          "type": "MATCHING",
+          "type": "MAP_LABELING",
           "content": {
-            "stem": "boardroom",
+            "stem": "boardroom _____",
             "options": [
               {
                 "label": "A",
@@ -520,14 +540,20 @@
                 "label": "J",
                 "text": "Location J"
               }
-            ]
+            ],
+            "imageUrl": "/uploads/images/test-35-map.png",
+            "blank": true,
+            "variant": "PLAN_LABELING"
           },
-          "correctAnswer": "A"
+          "correctAnswer": "A",
+          "mediaUrl": "/uploads/images/test-35-map.png"
         }
       ],
       "order": 1,
       "meta": {
-        "audioUrl": "/uploads/audio/test-35-section-2.mp3"
+        "audioUrl": "/uploads/audio/test-35-section-2.mp3",
+        "imageUrl": "/uploads/images/test-35-map.png",
+        "mediaUrl": "/uploads/images/test-35-map.png"
       }
     },
     {

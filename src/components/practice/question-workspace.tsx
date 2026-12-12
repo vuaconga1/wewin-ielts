@@ -709,6 +709,13 @@ function listeningFigures(part: Part): ListeningFigure[] {
   if (Array.isArray(many)) {
     for (const item of many) add(item);
   }
+  // Legacy imports sometimes only embed the figure as markdown in part.content.
+  // Prefer structured imageUrl above; only fall back when nothing else was found.
+  if (order.length === 0 && part.content) {
+    for (const match of part.content.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)) {
+      add(match[1]);
+    }
+  }
   return order.map((src) => {
     const nums = [...new Set(numbers.get(src) ?? [])].sort((a, b) => a - b);
     return {
