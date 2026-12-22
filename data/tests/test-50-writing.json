@@ -36,7 +36,7 @@
     {
       "title": "Task 2",
       "order": 1,
-      "content": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nNowadays many people choose to be self-employed, rather than to work for a company or organisation.\n\nWhy might this be the case?\n\nWhat could be the disadvantages of being self-employed?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "content": "You should spend about 40 minutes on this task.\n\nNowadays many people choose to be self-employed, rather than to work for a company or organisation.\n\nWhy might this be the case?\n\nWhat could be the disadvantages of being self-employed?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
       "meta": {},
       "questions": [
         {
@@ -44,7 +44,7 @@
           "order": 0,
           "type": "ESSAY",
           "content": {
-            "stem": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nNowadays many people choose to be self-employed, rather than to work for a company or organisation.\n\nWhy might this be the case?\n\nWhat could be the disadvantages of being self-employed?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+            "stem": "You should spend about 40 minutes on this task.\n\nNowadays many people choose to be self-employed, rather than to work for a company or organisation.\n\nWhy might this be the case?\n\nWhat could be the disadvantages of being self-employed?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
             "minWords": 250
           }
         }

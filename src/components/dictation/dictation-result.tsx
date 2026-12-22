@@ -103,7 +103,11 @@ export function DictationResult({ result, submittedText, title, onReplay, onRetr
   ];
 
   return (
-    <section className="card-outline space-y-5 p-4 sm:p-5">
+    <section
+      className="card-outline select-none space-y-5 p-4 sm:p-5"
+      onCopy={(event) => event.preventDefault()}
+      onDragStart={(event) => event.preventDefault()}
+    >
       <h2 className="break-words text-lg font-bold text-zinc-900">
         {title ?? t("resultTitle", "Kết quả")}
       </h2>

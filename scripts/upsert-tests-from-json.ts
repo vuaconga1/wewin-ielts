@@ -105,9 +105,13 @@ async function main() {
       }
       const draft = parsed.data;
       const result = await persistParsedTest(draft, [], {
-        force: true,
         status: targetStatus,
       });
+      if (!result.testId) {
+        console.error(draft.slug, result.issues);
+        fail += 1;
+        continue;
+      }
       console.log(
         `  ✓ ${draft.slug} → testId=${result.testId} job=${result.importJobId}`,
       );

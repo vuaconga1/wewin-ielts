@@ -6,6 +6,8 @@
 import { mediaUrl } from "@/lib/media/url";
 
 export type PublicQuestionContent = {
+  topic?: string;
+  speakingPart?: 1 | 2 | 3;
   /** Stable IELTS layout variant; renderer must not infer it again. */
   variant?: import("@/lib/questions/layout-variants").QuestionLayoutVariant;
   tableLayout?: import("@/lib/import/schemas").StructuredTableLayout;
@@ -50,6 +52,8 @@ type RawQuestion = {
  */
 export function toPublicQuestion(q: RawQuestion): PublicQuestion {
   const content = (q.content ?? {}) as {
+    topic?: unknown;
+    speakingPart?: unknown;
     stem?: string;
     variant?: import("@/lib/questions/layout-variants").QuestionLayoutVariant;
   tableLayout?: import("@/lib/import/schemas").StructuredTableLayout;
@@ -85,6 +89,9 @@ export function toPublicQuestion(q: RawQuestion): PublicQuestion {
     type: q.type,
     mediaUrl: imageUrl,
     content: {
+      topic: isSpeaking && typeof content.topic === "string" ? content.topic.trim() : undefined,
+      speakingPart: isSpeaking && (content.speakingPart === 1 || content.speakingPart === 2 || content.speakingPart === 3)
+        ? content.speakingPart : undefined,
       stem: content.stem,
       variant: content.variant,
       tableLayout: content.tableLayout,

@@ -161,29 +161,35 @@
           "order": 0,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things does the speaker say about visiting the football stadium with children? (Option 1)",
+            "stem": "Which TWO things does the speaker say about visiting the football stadium with children?",
             "options": [
               {
-                "label": "A",
-                "text": "Children can get their photo taken with a football player."
+                "text": "Children can get their photo taken with a football player.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "There is a competition for children today."
+                "text": "There is a competition for children today.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "Parents must stay with their children at all times."
+                "text": "Parents must stay with their children at all times.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "Children will need sunhats and drinks."
+                "text": "Children will need sunhats and drinks.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "The café has a special offer on meals for children."
+                "text": "The café has a special offer on meals for children.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              11,
+              12
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -196,29 +202,8 @@
           "order": 1,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things does the speaker say about visiting the football stadium with children? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Children can get their photo taken with a football player."
-              },
-              {
-                "label": "B",
-                "text": "There is a competition for children today."
-              },
-              {
-                "label": "C",
-                "text": "Parents must stay with their children at all times."
-              },
-              {
-                "label": "D",
-                "text": "Children will need sunhats and drinks."
-              },
-              {
-                "label": "E",
-                "text": "The café has a special offer on meals for children."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 11
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -231,29 +216,35 @@
           "order": 2,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO features of the stadium tour are new this year? (Option 1)",
+            "stem": "Which TWO features of the stadium tour are new this year?",
             "options": [
               {
-                "label": "A",
-                "text": "VIP tour"
+                "text": "VIP tour",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "360 cinema experience"
+                "text": "360 cinema experience",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "audio guide"
+                "text": "audio guide",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "dressing room tour"
+                "text": "dressing room tour",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "tours in other languages"
+                "text": "tours in other languages",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              13,
+              14
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -266,29 +257,8 @@
           "order": 3,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO features of the stadium tour are new this year? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "VIP tour"
-              },
-              {
-                "label": "B",
-                "text": "360 cinema experience"
-              },
-              {
-                "label": "C",
-                "text": "audio guide"
-              },
-              {
-                "label": "D",
-                "text": "dressing room tour"
-              },
-              {
-                "label": "E",
-                "text": "tours in other languages"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 13
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -569,29 +539,35 @@
           "order": 0,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO benefits for children of learning to write did both students find surprising? (Option 1)",
+            "stem": "Which TWO benefits for children of learning to write did both students find surprising?",
             "options": [
               {
-                "label": "A",
-                "text": "improved fine motor skills"
+                "text": "improved fine motor skills",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "improved memory"
+                "text": "improved memory",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "improved concentration"
+                "text": "improved concentration",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "improved imagination"
+                "text": "improved imagination",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "improved spatial awareness"
+                "text": "improved spatial awareness",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              21,
+              22
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -604,29 +580,8 @@
           "order": 1,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO benefits for children of learning to write did both students find surprising? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "improved fine motor skills"
-              },
-              {
-                "label": "B",
-                "text": "improved memory"
-              },
-              {
-                "label": "C",
-                "text": "improved concentration"
-              },
-              {
-                "label": "D",
-                "text": "improved imagination"
-              },
-              {
-                "label": "E",
-                "text": "improved spatial awareness"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 21
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -639,29 +594,35 @@
           "order": 2,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct? (Option 1)",
+            "stem": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct?",
             "options": [
               {
-                "label": "A",
-                "text": "not spacing letters correctly"
+                "text": "not spacing letters correctly",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "not writing in a straight line"
+                "text": "not writing in a straight line",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "applying too much pressure when writing"
+                "text": "applying too much pressure when writing",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "confusing letter shapes"
+                "text": "confusing letter shapes",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "writing very slowly"
+                "text": "writing very slowly",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              23,
+              24
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -674,29 +635,8 @@
           "order": 3,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "not spacing letters correctly"
-              },
-              {
-                "label": "B",
-                "text": "not writing in a straight line"
-              },
-              {
-                "label": "C",
-                "text": "applying too much pressure when writing"
-              },
-              {
-                "label": "D",
-                "text": "confusing letter shapes"
-              },
-              {
-                "label": "E",
-                "text": "writing very slowly"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 23
           },
           "correctAnswer": "C",
           "acceptableAnswers": [

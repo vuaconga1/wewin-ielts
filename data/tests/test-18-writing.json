@@ -34,7 +34,7 @@
     {
       "title": "Task 2",
       "order": 1,
-      "content": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people argue that primary schools focus too much on formal learning.\n\nTo what extent do you agree with this opinion?\n\nHow important do you think it is for children to play as well as learn in the primary school classroom?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "content": "You should spend about 40 minutes on this task.\n\nSome people argue that primary schools focus too much on formal learning.\n\nTo what extent do you agree with this opinion?\n\nHow important do you think it is for children to play as well as learn in the primary school classroom?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
       "meta": {},
       "questions": [
         {
@@ -42,7 +42,7 @@
           "order": 0,
           "type": "ESSAY",
           "content": {
-            "stem": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people argue that primary schools focus too much on formal learning.\n\nTo what extent do you agree with this opinion?\n\nHow important do you think it is for children to play as well as learn in the primary school classroom?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+            "stem": "You should spend about 40 minutes on this task.\n\nSome people argue that primary schools focus too much on formal learning.\n\nTo what extent do you agree with this opinion?\n\nHow important do you think it is for children to play as well as learn in the primary school classroom?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
             "minWords": 250
           }
         }

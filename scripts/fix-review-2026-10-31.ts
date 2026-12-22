@@ -14,14 +14,9 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { prisma } from "../src/lib/prisma";
+import { cleanWritingPrompt as stripWriteAbout } from "../src/lib/practice/writing-prompt";
 
 const DRY_RUN = process.argv.includes("--dry-run");
-
-const WRITE_ABOUT = /^[ \t]*Write about the following topic:?[ \t]*(?:\r?\n)?/gim;
-
-function stripWriteAbout(text: string): string {
-  return text.replace(WRITE_ABOUT, "");
-}
 
 /** Deep-maps every string inside a JSON value. */
 function mapStrings<T>(value: T, fn: (s: string) => string): T {

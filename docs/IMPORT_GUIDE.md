@@ -1,5 +1,15 @@
 # Hướng dẫn format đề để import (admin)
 
+## Kiểm tra trước khi lưu và xuất bản
+
+Đọc [nhật ký lỗi và nguồn còn thiếu](IMPORT_REVIEW_2026-12-22.md). Chạy `npx tsx scripts/test-import-quality.ts` và `npm run audit:import -- data/tests/<slug>.json` trên bản chuẩn bị import. Nếu chưa có JSON, xuất draft ra file tạm và truyền đường dẫn đó. Lệnh nhận nhiều file.
+
+1. So từng trang với đề và khóa gốc. Đề đầy đủ Reading/Listening cần đủ 1–40. Kiểm tra đặc biệt câu đầu/cuối phần, số trong hướng dẫn, chữ bị cắt, watermark, bảng và chỗ trống. Với sơ đồ phải nhìn thấy hình và số trên hình ngay trong nhóm.
+2. Mỗi khóa phải chọn được trên UI. Nhóm chọn hai dùng selectCount 2, covers chứa cả hai số và pairedFrom ở câu phụ. Hai khóa khác nhau. Thử đảo thứ tự và chọn lặp. Không xóa văn bản flow chart khi sửa lỗi OCR.
+3. Đối chiếu Writing với hình, đơn vị, mốc năm và chú giải. Kiểm tra chủ đề Speaking qua dữ liệu public. Thử ở 390 và 1366 px, phóng to ảnh, kiểm tra nội dung bị che hoặc tràn.
+4. Sau khi lưu nháp chạy `npm run audit:import -- --db --media`. Kiểm tra HTTP chỉ đọc một phần file trên CDN. Phải nghe đúng đoạn, đúng section, kiểm tra ảnh đầy đủ. So sánh từng slug với nhật ký, không bỏ qua lỗi mới vì DB đã có lỗi cũ.
+5. API và hàm lưu chuẩn kiểm tra cấu trúc cả khi dùng force. Script ghi trực tiếp phải gọi checkImportQuality. Lưu lỗi mới theo mẫu CSV kèm nguồn và kiểm thử hồi quy. Chỉ xuất bản khi đã xác minh đề mục tiêu.
+
 Mục tiêu: upload file theo format này → hệ thống **tự chia Part** → tạo câu hỏi + đáp án trong DB.
 
 **Mẫu tham chiếu Test 9** (fixes + checklist cho test mới): [`docs/TEST-9-TEMPLATE.md`](./TEST-9-TEMPLATE.md). Admin import tải 4 file mẫu từ `public/templates/test-9-samples.zip`.

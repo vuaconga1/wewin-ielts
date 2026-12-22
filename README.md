@@ -16,7 +16,7 @@ Sidebar dashboard: **Trang chủ** → **Học 4 kỹ năng** → **Luyện đ�
 - [Plan tổng thể](docs/PLAN.md)
 - [Hướng dẫn format import](docs/IMPORT_GUIDE.md)
 - [Quản lý bài học (Học 4 kỹ năng)](docs/LEARN_GUIDE.md)
-- [Deploy Vercel](docs/DEPLOY_VERCEL.md)
+- [Deploy VPS](docs/DEPLOY_VPS.md)
 
 ## Quick start
 

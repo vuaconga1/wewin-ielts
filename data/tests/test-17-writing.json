@@ -34,7 +34,7 @@
     {
       "title": "Task 2",
       "order": 1,
-      "content": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nAll university undergraduate courses should include a period of time spent studying abroad or doing a work placement.\n\nDo you think the advantages of this would outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "content": "You should spend about 40 minutes on this task.\n\nAll university undergraduate courses should include a period of time spent studying abroad or doing a work placement.\n\nDo you think the advantages of this would outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
       "meta": {},
       "questions": [
         {
@@ -42,7 +42,7 @@
           "order": 0,
           "type": "ESSAY",
           "content": {
-            "stem": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nAll university undergraduate courses should include a period of time spent studying abroad or doing a work placement.\n\nDo you think the advantages of this would outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+            "stem": "You should spend about 40 minutes on this task.\n\nAll university undergraduate courses should include a period of time spent studying abroad or doing a work placement.\n\nDo you think the advantages of this would outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
             "minWords": 250
           }
         }

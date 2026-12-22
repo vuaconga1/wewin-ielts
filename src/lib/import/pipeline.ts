@@ -23,7 +23,6 @@ import { sanitizePartGapStems } from "@/lib/questions/gap-stems";
 import { normalizeMapLabelPart } from "@/lib/questions/map-label-layout";
 import {
   ParsedTestDraftSchema,
-  QuestionContentSchema,
   type ImportIssue,
   type ImportParseResult,
   type PartDraft,
@@ -33,7 +32,8 @@ import { splitIntoParts } from "./split-parts";
 import { stripFilledListeningAnswers } from "./strip-filled-answers";
 import { unwrapSingleColumnMarkdownNotes } from "@/lib/practice/notes-table";
 import { readFile } from "node:fs/promises";
-import { applyQuestionLayoutVariants, validateQuestionLayouts } from "@/lib/questions/layout-variants";
+import { inspectImport } from "./quality";
+import { applyQuestionLayoutVariants } from "@/lib/questions/layout-variants";
 import path from "node:path";
 import {
   normalizeGeneralWritingTask,
@@ -528,23 +528,7 @@ function buildParseResult(input: BuildInput): ImportParseResult {
   }
 
   const normalized = applyQuestionLayoutVariants(validated.data);
-  for (const part of normalized.parts) {
-    for (const question of part.questions) {
-      const contentResult = QuestionContentSchema.safeParse(question.content);
-      if (!contentResult.success) {
-        for (const contentIssue of contentResult.error.issues) {
-          issues.push({
-            level: "error",
-            code: "QUESTION_CONTENT_INVALID",
-            message: `Q${question.number} (${part.title}) ${contentIssue.path.join(".")}: ${contentIssue.message}`,
-            partOrder: part.order,
-            questionNumber: question.number,
-          });
-        }
-      }
-    }
-  }
-  issues.push(...validateQuestionLayouts(normalized));
+  issues.push(...inspectImport(normalized));
   return { draft: normalized, issues };
 }
 

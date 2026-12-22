@@ -33,6 +33,7 @@ export default async function LiveClassroomPage({ params }: Props) {
     <ClassroomClientLoader
       canControl={access.canControl}
       realtimeEnabled={isClassroomRealtimeConfigured()}
+      daymaiMeetingUrl={process.env.DAYMAI_MEETING_URL || null}
       session={{
         ...access.session,
         scheduledStart: access.session.scheduledStart.toISOString(),

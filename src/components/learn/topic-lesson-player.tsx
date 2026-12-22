@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { LessonVideo } from "@/components/learn/lesson-video";
 import { LessonSlides } from "@/components/learn/lesson-slides";
+import { CoreTenses } from "@/components/learn/core-tenses";
 import { LessonExercises } from "@/components/learn/lesson-exercises";
 import { TheoryPanel } from "@/components/learn/theory-panel";
 import { TopicSidebar } from "@/components/learn/topic-sidebar";
@@ -71,6 +72,7 @@ export function TopicLessonPlayer({
   );
   const [passed, setPassed] = useState(Boolean(entry?.exercisePassed));
   const isSlides = Boolean(topic.slidesUrl);
+  const showTenses = topic.slug === "g1-english-tenses";
 
   // Slide decks have no exercises — opening the deck counts as completion.
   useEffect(() => {
@@ -208,8 +210,9 @@ export function TopicLessonPlayer({
           </div>
         </div>
 
+        {showTenses ? <CoreTenses /> : null}
         {topic.slidesUrl ? (
-          <div className="flex-1 min-h-0 w-full flex items-center justify-center pt-1">
+          <div className={`w-full flex items-center justify-center pt-1 ${showTenses ? "shrink-0 aspect-video" : "flex-1 min-h-0"}`}>
             <LessonSlides src={topic.slidesUrl} title={displayTitle} />
           </div>
         ) : (
@@ -224,7 +227,7 @@ export function TopicLessonPlayer({
 
         {theoryHtml.trim() || slidesHtml ? (
           <TheoryPanel
-            theoryHtml={theoryHtml}
+            theoryHtml={showTenses ? topic.theoryHtml.en : theoryHtml}
             slidesHtml={slidesHtml}
             stub={topic.stub}
           />

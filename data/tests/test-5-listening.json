@@ -363,7 +363,7 @@
     {
       "title": "Section 3",
       "order": 2,
-      "content": "Questions 21-30\n\nQuestions 21-26\n\nChoose the correct letter A, B or C.\n\nTourism research\n\n21 Mike suggests they use the word area to mean\n\nA geographical location.\n\nB tourist site.\n\nC research field.\n\n22 According to Eva, most people believe that culture\n\nA refers to long-established events and places.\n\nB includes modern forms of art and entertainment.\n\nC is becoming less linked to particular regions.\n\n23 Why should they carry out about 200 surveys?\n\nA to provide information about a range of events\n\nB to be able to meet the deadline\n\nC to get valid results\n\n24 Which groups of people do they decide to interview?\n\nA domestic tourists and local residents\n\nB local residents and international tourists\n\nC international and domestic tourists\n\n25 Mike expresses concern at having to ask about\n\nA the amount of money a person has spent\n\nB a person's age\n\nC a person's occupation\n\n26 Which form will their results be presented in?\n\nA a table\n\nB a pie chart\n\nC a graph\n\nQuestions 27-30\n\nWhich tourist attraction will be highlighted in each of the following countries?\n\nChoose FOUR answers from the box and write the correct letter, A-G, next to questions 27-30.\n\nTourist AttractionsA ancient buildings\nB contemporary art gallery\nC food festival\nD museums displaying traditional objects\nE national parks\nF theatre performances\nG traditional dances\n\nCountries\n\n27 Mexico ........\n\n28 Greece ........\n\n29 Britain ........\n\n30 India ........",
+      "content": "Questions 21-26\n\nChoose the correct letter, A, B or C.\n\nTourism research\n\n21 Mike suggests they use the word 'area' to mean\nA geographical location.\nB tourist site.\nC research field.\n\n22 According to Eva, most people believe that culture\nA refers to long-established events and places.\nB includes modern forms of art and entertainment.\nC is becoming less linked to particular regions.\n\n23 Why should they carry out about 200 surveys?\nA to provide information about a range of events\nB to be able to meet the deadline\nC to get valid results\n\n24 Which groups of people do they decide to interview?\nA domestic tourists and local residents\nB local residents and international tourists\nC international and domestic tourists\n\n25 Mike expresses concern at having to ask about\nA the amount of money a person has spent.\nB a person's age.\nC a person's occupation.\n\n26 Which form will their results be presented in?\nA table\nB pie chart\nC graph\n\nQuestions 27-30\n\nWhich tourist attraction will be highlighted in each of the following countries?\n\nChoose FOUR answers from the box and write the correct letter, A-G, next to questions 27-30.\n\n[[box]]\nTourist Attractions\nA ancient buildings\nB contemporary art gallery\nC food festival\nD museums displaying traditional objects\nE national parks\nF theatre performances\nG traditional dances\n[[/box]]\n\nCountries\n27 Mexico\n28 Greece\n29 Britain\n30 India",
       "meta": {
         "audioUrl": "/uploads/audio/test-5-section-3.mp3"
       },
@@ -373,21 +373,22 @@
           "order": 0,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Mike suggests they use the word area to mean",
+            "stem": "Mike suggests they use the word 'area' to mean",
             "options": [
               {
-                "label": "A",
-                "text": "geographical location."
+                "text": "geographical location.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "tourist site."
+                "text": "tourist site.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "research field."
+                "text": "research field.",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "A"
         },
@@ -399,18 +400,19 @@
             "stem": "According to Eva, most people believe that culture",
             "options": [
               {
-                "label": "A",
-                "text": "refers to long-established events and places."
+                "text": "refers to long-established events and places.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "includes modern forms of art and entertainment."
+                "text": "includes modern forms of art and entertainment.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "is becoming less linked to particular regions."
+                "text": "is becoming less linked to particular regions.",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "A"
         },
@@ -422,18 +424,19 @@
             "stem": "Why should they carry out about 200 surveys?",
             "options": [
               {
-                "label": "A",
-                "text": "to provide information about a range of events"
+                "text": "to provide information about a range of events",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "to be able to meet the deadline"
+                "text": "to be able to meet the deadline",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "to get valid results"
+                "text": "to get valid results",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "C"
         },
@@ -445,18 +448,19 @@
             "stem": "Which groups of people do they decide to interview?",
             "options": [
               {
-                "label": "A",
-                "text": "domestic tourists and local residents"
+                "text": "domestic tourists and local residents",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "local residents and international tourists"
+                "text": "local residents and international tourists",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "international and domestic tourists"
+                "text": "international and domestic tourists",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "C"
         },
@@ -468,18 +472,19 @@
             "stem": "Mike expresses concern at having to ask about",
             "options": [
               {
-                "label": "A",
-                "text": "the amount of money a person has spent"
+                "text": "the amount of money a person has spent.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "a person's age"
+                "text": "a person's age.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "a person's occupation"
+                "text": "a person's occupation.",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "B"
         },
@@ -491,18 +496,19 @@
             "stem": "Which form will their results be presented in?",
             "options": [
               {
-                "label": "A",
-                "text": "a table"
+                "text": "table",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "a pie chart"
+                "text": "pie chart",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "a graph"
+                "text": "graph",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "B"
         },
@@ -514,30 +520,35 @@
             "stem": "Mexico",
             "options": [
               {
-                "label": "B",
-                "text": "contemporary art gallery"
+                "text": "ancient buildings",
+                "label": "A"
               },
               {
-                "label": "C",
-                "text": "food festival"
+                "text": "contemporary art gallery",
+                "label": "B"
               },
               {
-                "label": "D",
-                "text": "museums displaying traditional objects"
+                "text": "food festival",
+                "label": "C"
               },
               {
-                "label": "E",
-                "text": "national parks"
+                "text": "museums displaying traditional objects",
+                "label": "D"
               },
               {
-                "label": "F",
-                "text": "theatre performances"
+                "text": "national parks",
+                "label": "E"
               },
               {
-                "label": "G",
-                "text": "traditional dances"
+                "text": "theatre performances",
+                "label": "F"
+              },
+              {
+                "text": "traditional dances",
+                "label": "G"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "D"
         },
@@ -549,30 +560,35 @@
             "stem": "Greece",
             "options": [
               {
-                "label": "B",
-                "text": "contemporary art gallery"
+                "text": "ancient buildings",
+                "label": "A"
               },
               {
-                "label": "C",
-                "text": "food festival"
+                "text": "contemporary art gallery",
+                "label": "B"
               },
               {
-                "label": "D",
-                "text": "museums displaying traditional objects"
+                "text": "food festival",
+                "label": "C"
               },
               {
-                "label": "E",
-                "text": "national parks"
+                "text": "museums displaying traditional objects",
+                "label": "D"
               },
               {
-                "label": "F",
-                "text": "theatre performances"
+                "text": "national parks",
+                "label": "E"
               },
               {
-                "label": "G",
-                "text": "traditional dances"
+                "text": "theatre performances",
+                "label": "F"
+              },
+              {
+                "text": "traditional dances",
+                "label": "G"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "A"
         },
@@ -584,30 +600,35 @@
             "stem": "Britain",
             "options": [
               {
-                "label": "B",
-                "text": "contemporary art gallery"
+                "text": "ancient buildings",
+                "label": "A"
               },
               {
-                "label": "C",
-                "text": "food festival"
+                "text": "contemporary art gallery",
+                "label": "B"
               },
               {
-                "label": "D",
-                "text": "museums displaying traditional objects"
+                "text": "food festival",
+                "label": "C"
               },
               {
-                "label": "E",
-                "text": "national parks"
+                "text": "museums displaying traditional objects",
+                "label": "D"
               },
               {
-                "label": "F",
-                "text": "theatre performances"
+                "text": "national parks",
+                "label": "E"
               },
               {
-                "label": "G",
-                "text": "traditional dances"
+                "text": "theatre performances",
+                "label": "F"
+              },
+              {
+                "text": "traditional dances",
+                "label": "G"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "F"
         },
@@ -619,30 +640,35 @@
             "stem": "India",
             "options": [
               {
-                "label": "B",
-                "text": "contemporary art gallery"
+                "text": "ancient buildings",
+                "label": "A"
               },
               {
-                "label": "C",
-                "text": "food festival"
+                "text": "contemporary art gallery",
+                "label": "B"
               },
               {
-                "label": "D",
-                "text": "museums displaying traditional objects"
+                "text": "food festival",
+                "label": "C"
               },
               {
-                "label": "E",
-                "text": "national parks"
+                "text": "museums displaying traditional objects",
+                "label": "D"
               },
               {
-                "label": "F",
-                "text": "theatre performances"
+                "text": "national parks",
+                "label": "E"
               },
               {
-                "label": "G",
-                "text": "traditional dances"
+                "text": "theatre performances",
+                "label": "F"
+              },
+              {
+                "text": "traditional dances",
+                "label": "G"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "G"
         }

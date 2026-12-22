@@ -16,6 +16,7 @@
     "import:test": "tsx scripts/import-test.ts",
     "shadowing:cues": "tsx scripts/shadowing-cues.ts",
     "shadowing:import-video": "tsx scripts/shadowing-import-video.ts",
+    "audit:import": "tsx scripts/audit-import.tsx",
     "import:regression": "tsx scripts/import-regression.ts",
     "test:gap-stems": "tsx scripts/test-gap-stems.ts",
     "test:map-label-layout": "tsx scripts/test-map-label-layout.ts",

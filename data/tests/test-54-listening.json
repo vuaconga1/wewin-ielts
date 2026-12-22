@@ -255,9 +255,9 @@
               18
             ]
           },
-          "correctAnswer": "B",
+          "correctAnswer": "A",
           "acceptableAnswers": [
-            "B",
+            "A",
             "D"
           ]
         },
@@ -271,7 +271,7 @@
           },
           "correctAnswer": "D",
           "acceptableAnswers": [
-            "B",
+            "A",
             "D"
           ]
         },

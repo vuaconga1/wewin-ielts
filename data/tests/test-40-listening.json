@@ -10,15 +10,16 @@
     {
       "order": 0,
       "title": "Part 1",
-      "content": "LIS T E NI NG\nPA R T 1   Questions 1–10\nQuestions 1–7\nComplete the notes below.\n\nListening test audio\n\nWrite ONE WORD ONLY for each answer.\n\nOpportunities for voluntary work in Southoe village\nLibrary\n•\n\nHelp with 1\n\n•\n\nHelp needed to keep 2\n\n•\n\nLibrary is in the 3\n\nbooks (times to be arranged)\nof books up to date\nRoom in the village hall\n\nLunch club\n•\n\nHelp by providing 4\n\n•\n\nHelp with hobbies such as 5\n\nHelp for individuals needed next week\n•\n\nTaking Mrs Carroll to 6\n\n•\n\nWork in the 7\n\nat Mr Selsbury’s house\n\nQuestions 8–10\nComplete the table below.\nWrite ONE WORD ONLY for each answer.\n\nDate\n19 Oct\n\nEvent\n\n18 Nov dance\n31 Dec New Year’s Eve party\n\nVillage social events\nLocation\nHelp needed\nVillage hall\nproviding refreshments\nVillage hall\n\nchecking 9\n\nMountfort Hotel designing the 10",
+      "content": "Questions 1–7\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]Opportunities for voluntary work in Southoe village[[/ntitle]]\nLibrary\n[[b0]]Help with 1 ............... books (times to be arranged)\n[[b0]]Help needed to keep 2 ............... of books up to date\n[[b0]]Library is in the 3 ............... Room in the village hall\nLunch club\n[[b0]]Help by providing 4 ...............\n[[b0]]Help with hobbies such as 5 ...............\nHelp for individuals needed next week\n[[b0]]Taking Mrs Carroll to 6 ...............\n[[b0]]Work in the 7 ............... at Mr Selsbury's house\n[[/box]]\n\nQuestions 8–10\n\nComplete the table below.\n\nWrite ONE WORD ONLY for each answer.\n\nVillage social events\n\n| Date | Event | Location | Help needed |\n| --- | --- | --- | --- |\n| 19 Oct | 8 ............... | Village hall | providing refreshments |\n| 18 Nov | dance | Village hall | checking 9 ............... |\n| 31 Dec | New Year's Eve party | Mountfort Hotel | designing the 10 ............... |",
       "questions": [
         {
           "number": 1,
           "order": 0,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Help with 1 ________ books (times to be arranged)",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "collecting"
         },
@@ -27,8 +28,9 @@
           "order": 1,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Help needed to keep 2 ________ of books up to date",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "records"
         },
@@ -37,8 +39,9 @@
           "order": 2,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Library is in the 3 ________ Room in the village hall",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "West"
         },
@@ -47,8 +50,9 @@
           "order": 3,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Help by providing 4 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "transport"
         },
@@ -57,8 +61,9 @@
           "order": 4,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Help with hobbies such as 5 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "art"
         },
@@ -67,8 +72,9 @@
           "order": 5,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Taking Mrs Carroll to 6 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "hospital"
         },
@@ -77,38 +83,42 @@
           "order": 6,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Work in the 7 ________ at Mr Selsbury’s house",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "garden"
         },
         {
           "number": 8,
           "order": 7,
-          "type": "GAP_FILL",
+          "type": "TABLE_COMPLETION",
           "content": {
-            "stem": "19 Oct Event: 8 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "TABLE_COMPLETION"
           },
           "correctAnswer": "quiz"
         },
         {
           "number": 9,
           "order": 8,
-          "type": "GAP_FILL",
+          "type": "TABLE_COMPLETION",
           "content": {
-            "stem": "18 Nov: checking 9 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "TABLE_COMPLETION"
           },
           "correctAnswer": "tickets"
         },
         {
           "number": 10,
           "order": 9,
-          "type": "GAP_FILL",
+          "type": "TABLE_COMPLETION",
           "content": {
-            "stem": "31 Dec: designing the 10 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "TABLE_COMPLETION"
           },
           "correctAnswer": "poster"
         }
@@ -487,29 +497,35 @@
           "order": 20,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things do the students agree they need to include in their reviews of Romeo and Juliet? (Option 1)",
+            "stem": "Which TWO things do the students agree they need to include in their reviews of Romeo and Juliet?",
             "options": [
               {
-                "label": "A",
-                "text": "analysis of the text"
+                "text": "analysis of the text",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "a summary of the plot"
+                "text": "a summary of the plot",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "a description of the theatre"
+                "text": "a description of the theatre",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "a personal reaction"
+                "text": "a personal reaction",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "a reference to particular scenes"
+                "text": "a reference to particular scenes",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              21,
+              22
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "D",
           "acceptableAnswers": [
@@ -522,29 +538,8 @@
           "order": 21,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things do the students agree they need to include in their reviews of Romeo and Juliet? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "analysis of the text"
-              },
-              {
-                "label": "B",
-                "text": "a summary of the plot"
-              },
-              {
-                "label": "C",
-                "text": "a description of the theatre"
-              },
-              {
-                "label": "D",
-                "text": "a personal reaction"
-              },
-              {
-                "label": "E",
-                "text": "a reference to particular scenes"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 21
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -824,15 +819,16 @@
     {
       "order": 3,
       "title": "Part 4",
-      "content": "P A R T 4  \n\nQuestions 31–40\n\nComplete the notes below.\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\nListening test audio\n\nThe impact of digital technology on the Icelandic language\nThe Icelandic language\n•\n\nhas approximately 31\n\n•\n\nhas a 32\n\n•\n\nhas not changed a lot over the last thousand years\n\n•\n\nhas\n\t\u0007\nits own words for computer-based concepts, such as web browser\nand 33\n\nspeakers\nthat is still growing\n\nYoung speakers\n•\n\nare big users of digital technology, such as 34\n\n•\n\nare becoming 35\n\n•\n\nare\n\t\u0007 having discussions using only English while they are in the\nat school\n\n•\n\nare\n\t\u0007 better able to identify the content of a 37\nIcelandic\n\nvery quickly\n\nin English than\n\nTechnology and internet companies\n•\n\nwrite\n\t\u0007\nvery little in Icelandic because of the small number of speakers and\nbecause of how complicated its 38\nis\n\nThe Icelandic government\n•\n\nhas\n\t\u0007\nset up a fund to support the production of more digital content in the language\n\n•\n\nbelieves that Icelandic has a secure future\n\n•\n\nis worried that young Icelanders may lose their 39\n\n•\n\nis\n\t\u0007 worried about the consequences of children not being 40\nin either Icelandic or English\n\n\n\n\nas Icelanders",
+      "content": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]The impact of digital technology on the Icelandic language[[/ntitle]]\nThe Icelandic language\n[[b0]]has approximately 31 ............... speakers\n[[b0]]has a 32 ............... that is still growing\n[[b0]]has not changed a lot over the last thousand years\n[[b0]]has its own words for computer-based concepts, such as web browser and 33 ...............\nYoung speakers\n[[b0]]are big users of digital technology, such as 34 ...............\n[[b0]]are becoming 35 ............... very quickly\n[[b0]]are having discussions using only English while they are in the 36 ............... at school\n[[b0]]are better able to identify the content of a 37 ............... in English than Icelandic\nTechnology and internet companies\n[[b0]]write very little in Icelandic because of the small number of speakers and because of how complicated its 38 ............... is\nThe Icelandic government\n[[b0]]has set up a fund to support the production of more digital content in the language\n[[b0]]believes that Icelandic has a secure future\n[[b0]]is worried that young Icelanders may lose their 39 ............... as Icelanders\n[[b0]]is worried about the consequences of children not being 40 ............... in either Icelandic or English\n[[/box]]",
       "questions": [
         {
           "number": 31,
           "order": 30,
           "type": "GAP_FILL",
           "content": {
-            "stem": "has approximately 31 ________ speakers",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "321,000",
           "acceptableAnswers": [
@@ -845,8 +841,9 @@
           "order": 31,
           "type": "GAP_FILL",
           "content": {
-            "stem": "has a 32 ________ that is still growing",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "vocabulary"
         },
@@ -855,8 +852,9 @@
           "order": 32,
           "type": "GAP_FILL",
           "content": {
-            "stem": "such as web browser and 33 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "podcast"
         },
@@ -865,8 +863,9 @@
           "order": 33,
           "type": "GAP_FILL",
           "content": {
-            "stem": "are big users of digital technology, such as 34 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "smartphones"
         },
@@ -875,8 +874,9 @@
           "order": 34,
           "type": "GAP_FILL",
           "content": {
-            "stem": "are becoming 35 ________ very quickly",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "bilingual"
         },
@@ -885,8 +885,9 @@
           "order": 35,
           "type": "GAP_FILL",
           "content": {
-            "stem": "while they are in the 36 ________ at school",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "playground"
         },
@@ -895,8 +896,9 @@
           "order": 36,
           "type": "GAP_FILL",
           "content": {
-            "stem": "identify the content of a 37 ________ in English than Icelandic",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "picture"
         },
@@ -905,8 +907,9 @@
           "order": 37,
           "type": "GAP_FILL",
           "content": {
-            "stem": "because of how complicated its 38 ________ is",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "grammar"
         },
@@ -915,8 +918,9 @@
           "order": 38,
           "type": "GAP_FILL",
           "content": {
-            "stem": "is worried that young Icelanders may lose their 39 ________ as Icelanders",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "identity"
         },
@@ -925,8 +929,9 @@
           "order": 39,
           "type": "GAP_FILL",
           "content": {
-            "stem": "worried about the consequences of children not being 40 ________ in either Icelandic or English",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "fluent"
         }

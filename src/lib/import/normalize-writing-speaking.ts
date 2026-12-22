@@ -1,4 +1,5 @@
 import type { QuestionDraft } from "./schemas";
+import { cleanWritingPrompt } from "../practice/writing-prompt";
 
 export type SpeakingPartKind = 1 | 2 | 3;
 
@@ -20,6 +21,7 @@ function cleanLines(body: string): string[] {
 
 /** Restore the three visible Cambridge GT Task 1 bullets lost by raw-text DOCX extraction. */
 export function normalizeGeneralWritingTask(body: string): string {
+  body = cleanWritingPrompt(body);
   const lines = body.replace(/\r\n/g, "\n").split("\n");
   const lead = lines.findIndex((line) =>
     /\bIn your (?:letter|email)\b/i.test(line.trim()),

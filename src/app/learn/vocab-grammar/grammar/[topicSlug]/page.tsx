@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getLearnOwnerKey } from "@/lib/learn/owner";
 import { getProgress } from "@/lib/learn/store";
 import { getGrammarCourseTopics, getTopicBySlug } from "@/lib/learn/vocab-grammar-store";
@@ -48,6 +48,9 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function GrammarTopicPage({ params }: Props) {
   const { topicSlug } = await params;
+  if (topicSlug === "g1-four-core-tenses") {
+    redirect("/learn/vocab-grammar/grammar/g1-english-tenses");
+  }
 
   const topic = await getTopicBySlug("grammar", topicSlug);
   if (!topic) {

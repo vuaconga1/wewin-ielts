@@ -311,7 +311,7 @@
     {
       "title": "Section 3",
       "order": 2,
-      "content": "Questions 21-30\n\nChoose the correct letter, A. B or C.\n\nPreparing for the end-of-year art exhibition\n\nMax and Abby agree that in the art exhibition they are looking forward to\nshowing people their work.\ngetting feedback from their tutor.\ntalking to other students = CLASSMATES about their displays.\n\nIn last year's exhibition, both students were impressed by\nA. a set of metal sculptures.\nB. a series of wooden models.\nC. a collection of textile designs.\n\nWhat has Max decided to call his display? ()\nA. Mother Nature\nB. Views of Farmland\nC. Seasons\n\nWhat does Abby think will be difficult about preparing for their displays?\nA. having enough time to set it up\nB. choosing which pieces to show\nC. filling up all the available space\n\nWhat does Abby say about the summary they have to write?\nA. She isn't sure whether people will read it.\nB. It will be difficult to keep it short enough,\nC. It will be hard to clarify the reasons for her work.\n\nWhat aspect of the display will the students organise themselves?\nA. arranging the lighting\nB. inviting local journalists\nC. providing comment form\n\nWhich feature do the speakers identify as particularly interesting for each of the following exhibitions they saw?\n\nChoose FOUR answers from the box and write the correct letter, A-F, next to questions 27-30\n\nInteresting features\n\nA. the realistic colours\nB. the sense of space\nC. the unusual interpretation of the theme\nD. the painting technique\nE. the variety of materials use\n\n F the use of light and shade\n\nExhibitions\n\nOn the Water\nCity Life B wasn’t crowded\nFaces\nMoods",
+      "content": "Questions 21–26\n\nChoose the correct letter, A, B or C.\n\nPreparing for the end-of-year art exhibition\n\n21 Max and Abby agree that in the art exhibition they are looking forward to\n\nA  showing people their work.\n\nB  getting feedback from their tutor.\n\nC  talking to other students about their displays.\n\n22 In last year's exhibition, both students were impressed by\n\nA  a set of metal sculptures.\n\nB  a series of wooden models.\n\nC  a collection of textile designs.\n\n23 What has Max decided to call his display?\n\nA  Mother Nature\n\nB  Views of Farmland\n\nC  Seasons\n\n24 What does Abby think will be difficult about preparing for their displays?\n\nA  having enough time to set it up\n\nB  choosing which pieces to show\n\nC  filling up all the available space\n\n25 What does Abby say about the summary they have to write?\n\nA  She isn't sure whether people will read it.\n\nB  It will be difficult to keep it short enough.\n\nC  It will be hard to clarify the reasons for her work.\n\n26 What aspect of the display will the students organise themselves?\n\nA  arranging the lighting\n\nB  inviting local journalists\n\nC  providing comment forms\n\nQuestions 27–30\n\nWhich feature do the speakers identify as particularly interesting for each of the following exhibitions they saw?\n\nChoose FOUR answers from the box and write the correct letter, A–F, next to Questions 27–30.\n\nInteresting features\n\nA  the realistic colours\n\nB  the sense of space\n\nC  the unusual interpretation of the theme\n\nD  the painting technique\n\nE  the variety of materials used\n\nF  the use of light and shade\n\nExhibitions\n\n27 On the Water\n\n28 City Life\n\n29 Faces\n\n30 Moods",
       "meta": {
         "audioUrl": "https://pub-9de21ff141584031af658ddfb8e11aec.r2.dev/uploads/audio/test-1-section-3.mp3"
       },
@@ -319,138 +319,144 @@
         {
           "number": 21,
           "order": 0,
-          "type": "MATCHING",
+          "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Preparing for the end-of-year art exhibition",
+            "stem": "Max and Abby agree that in the art exhibition they are looking forward to",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "showing people their work.",
+                "label": "A"
               },
               {
-                "text": "the painting technique",
-                "label": "d"
+                "text": "getting feedback from their tutor.",
+                "label": "B"
               },
               {
-                "text": "the use of light and shade",
-                "label": "F"
+                "text": "talking to other students about their displays.",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "A"
         },
         {
           "number": 22,
           "order": 1,
-          "type": "MATCHING",
+          "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "showing people their work.",
+            "stem": "In last year's exhibition, both students were impressed by",
             "options": [
               {
+                "text": "a set of metal sculptures.",
+                "label": "A"
+              },
+              {
+                "text": "a series of wooden models.",
+                "label": "B"
+              },
+              {
                 "text": "a collection of textile designs.",
-                "label": "c"
-              },
-              {
-                "text": "the painting technique",
-                "label": "d"
-              },
-              {
-                "text": "the use of light and shade",
-                "label": "F"
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "B"
         },
         {
           "number": 23,
           "order": 2,
-          "type": "MATCHING",
+          "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "getting feedback from their tutor.",
+            "stem": "What has Max decided to call his display?",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "Mother Nature",
+                "label": "A"
               },
               {
-                "text": "the painting technique",
-                "label": "d"
+                "text": "Views of Farmland",
+                "label": "B"
               },
               {
-                "text": "the use of light and shade",
-                "label": "F"
+                "text": "Seasons",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "A"
         },
         {
           "number": 24,
           "order": 3,
-          "type": "MATCHING",
+          "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "talking to other students = CLASSMATES about their displays.",
+            "stem": "What does Abby think will be difficult about preparing for their displays?",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "having enough time to set it up",
+                "label": "A"
               },
               {
-                "text": "the painting technique",
-                "label": "d"
+                "text": "choosing which pieces to show",
+                "label": "B"
               },
               {
-                "text": "the use of light and shade",
-                "label": "F"
+                "text": "filling up all the available space",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "A"
         },
         {
           "number": 25,
           "order": 4,
-          "type": "MATCHING",
+          "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "In last year's exhibition, both students were impressed by",
+            "stem": "What does Abby say about the summary they have to write?",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "She isn't sure whether people will read it.",
+                "label": "A"
               },
               {
-                "text": "the painting technique",
-                "label": "d"
+                "text": "It will be difficult to keep it short enough.",
+                "label": "B"
               },
               {
-                "text": "the use of light and shade",
-                "label": "F"
+                "text": "It will be hard to clarify the reasons for her work.",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "B"
         },
         {
           "number": 26,
           "order": 5,
-          "type": "MATCHING",
+          "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "What has Max decided to call his display? ()",
+            "stem": "What aspect of the display will the students organise themselves?",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "arranging the lighting",
+                "label": "A"
               },
               {
-                "text": "the painting technique",
-                "label": "d"
+                "text": "inviting local journalists",
+                "label": "B"
               },
               {
-                "text": "the use of light and shade",
-                "label": "F"
+                "text": "providing comment forms",
+                "label": "C"
               }
-            ]
+            ],
+            "variant": "SINGLE_CHOICE"
           },
           "correctAnswer": "C"
         },
@@ -459,21 +465,34 @@
           "order": 6,
           "type": "MATCHING",
           "content": {
-            "stem": "A. Mother Nature",
+            "stem": "On the Water",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "the realistic colours",
+                "label": "A"
+              },
+              {
+                "text": "the sense of space",
+                "label": "B"
+              },
+              {
+                "text": "the unusual interpretation of the theme",
+                "label": "C"
               },
               {
                 "text": "the painting technique",
-                "label": "d"
+                "label": "D"
+              },
+              {
+                "text": "the variety of materials used",
+                "label": "E"
               },
               {
                 "text": "the use of light and shade",
                 "label": "F"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "D"
         },
@@ -482,21 +501,34 @@
           "order": 7,
           "type": "MATCHING",
           "content": {
-            "stem": "B. Views of Farmland",
+            "stem": "City Life",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "the realistic colours",
+                "label": "A"
+              },
+              {
+                "text": "the sense of space",
+                "label": "B"
+              },
+              {
+                "text": "the unusual interpretation of the theme",
+                "label": "C"
               },
               {
                 "text": "the painting technique",
-                "label": "d"
+                "label": "D"
+              },
+              {
+                "text": "the variety of materials used",
+                "label": "E"
               },
               {
                 "text": "the use of light and shade",
                 "label": "F"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "B"
         },
@@ -505,21 +537,34 @@
           "order": 8,
           "type": "MATCHING",
           "content": {
-            "stem": "C. Seasons",
+            "stem": "Faces",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "the realistic colours",
+                "label": "A"
+              },
+              {
+                "text": "the sense of space",
+                "label": "B"
+              },
+              {
+                "text": "the unusual interpretation of the theme",
+                "label": "C"
               },
               {
                 "text": "the painting technique",
-                "label": "d"
+                "label": "D"
+              },
+              {
+                "text": "the variety of materials used",
+                "label": "E"
               },
               {
                 "text": "the use of light and shade",
                 "label": "F"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "A"
         },
@@ -528,21 +573,34 @@
           "order": 9,
           "type": "MATCHING",
           "content": {
-            "stem": "What does Abby say about the summary they have to write?",
+            "stem": "Moods",
             "options": [
               {
-                "text": "a collection of textile designs.",
-                "label": "c"
+                "text": "the realistic colours",
+                "label": "A"
+              },
+              {
+                "text": "the sense of space",
+                "label": "B"
+              },
+              {
+                "text": "the unusual interpretation of the theme",
+                "label": "C"
               },
               {
                 "text": "the painting technique",
-                "label": "d"
+                "label": "D"
+              },
+              {
+                "text": "the variety of materials used",
+                "label": "E"
               },
               {
                 "text": "the use of light and shade",
                 "label": "F"
               }
-            ]
+            ],
+            "variant": "MATCHING_INFORMATION"
           },
           "correctAnswer": "C"
         }

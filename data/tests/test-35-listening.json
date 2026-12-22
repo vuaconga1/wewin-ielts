@@ -565,29 +565,35 @@
           "order": 20,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO parts of the introductory stage to their art projects do Jess and Tom agree were useful? (Option 1)",
+            "stem": "Which TWO parts of the introductory stage to their art projects do Jess and Tom agree were useful?",
             "options": [
               {
-                "label": "A",
-                "text": "the Bird Park visit"
+                "text": "the Bird Park visit",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "the workshop sessions"
+                "text": "the workshop sessions",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "the Natural History Museum visit"
+                "text": "the Natural History Museum visit",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "the projects done in previous years"
+                "text": "the projects done in previous years",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "the handouts with research sources"
+                "text": "the handouts with research sources",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              21,
+              22
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -600,29 +606,8 @@
           "order": 21,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO parts of the introductory stage to their art projects do Jess and Tom agree were useful? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "the Bird Park visit"
-              },
-              {
-                "label": "B",
-                "text": "the workshop sessions"
-              },
-              {
-                "label": "C",
-                "text": "the Natural History Museum visit"
-              },
-              {
-                "label": "D",
-                "text": "the projects done in previous years"
-              },
-              {
-                "label": "E",
-                "text": "the handouts with research sources"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 21
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -635,29 +620,35 @@
           "order": 22,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "In which TWO ways do both Jess and Tom decide to change their proposals? (Option 1)",
+            "stem": "In which TWO ways do both Jess and Tom decide to change their proposals?",
             "options": [
               {
-                "label": "A",
-                "text": "by giving a rationale for their action plans"
+                "text": "by giving a rationale for their action plans",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "by being less specific about the outcome"
+                "text": "by being less specific about the outcome",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "by adding a video diary presentation"
+                "text": "by adding a video diary presentation",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "by providing a timeline and a mind map"
+                "text": "by providing a timeline and a mind map",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "by making their notes more evaluative"
+                "text": "by making their notes more evaluative",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              23,
+              24
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -670,29 +661,8 @@
           "order": 23,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "In which TWO ways do both Jess and Tom decide to change their proposals? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "by giving a rationale for their action plans"
-              },
-              {
-                "label": "B",
-                "text": "by being less specific about the outcome"
-              },
-              {
-                "label": "C",
-                "text": "by adding a video diary presentation"
-              },
-              {
-                "label": "D",
-                "text": "by providing a timeline and a mind map"
-              },
-              {
-                "label": "E",
-                "text": "by making their notes more evaluative"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 23
           },
           "correctAnswer": "E",
           "acceptableAnswers": [

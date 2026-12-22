@@ -138,29 +138,35 @@
           "order": 10,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO age groups are taking increasing numbers of holidays with BC Travel? (Question 1 of 2)",
+            "stem": "Which TWO age groups are taking increasing numbers of holidays with BC Travel?",
             "options": [
               {
-                "label": "A",
-                "text": "16–30 years"
+                "text": "16–30 years",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "31–42 years"
+                "text": "31–42 years",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "43–54 years"
+                "text": "43–54 years",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "55–64 years"
+                "text": "55–64 years",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "over 65 years"
+                "text": "over 65 years",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              11,
+              12
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "D",
           "acceptableAnswers": [
@@ -173,29 +179,8 @@
           "order": 11,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO age groups are taking increasing numbers of holidays with BC Travel? (Question 2 of 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "16–30 years"
-              },
-              {
-                "label": "B",
-                "text": "31–42 years"
-              },
-              {
-                "label": "C",
-                "text": "43–54 years"
-              },
-              {
-                "label": "D",
-                "text": "55–64 years"
-              },
-              {
-                "label": "E",
-                "text": "over 65 years"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 11
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -208,29 +193,35 @@
           "order": 12,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO are the main reasons given for the popularity of activity holidays? (Question 1 of 2)",
+            "stem": "Which TWO are the main reasons given for the popularity of activity holidays?",
             "options": [
               {
-                "label": "A",
-                "text": "Clients make new friends."
+                "text": "Clients make new friends.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "Clients learn a useful skill."
+                "text": "Clients learn a useful skill.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "Clients learn about a different culture."
+                "text": "Clients learn about a different culture.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "Clients are excited by the risk involved."
+                "text": "Clients are excited by the risk involved.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "Clients find them good value for money."
+                "text": "Clients find them good value for money.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              13,
+              14
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -243,29 +234,8 @@
           "order": 13,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO are the main reasons given for the popularity of activity holidays? (Question 2 of 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Clients make new friends."
-              },
-              {
-                "label": "B",
-                "text": "Clients learn a useful skill."
-              },
-              {
-                "label": "C",
-                "text": "Clients learn about a different culture."
-              },
-              {
-                "label": "D",
-                "text": "Clients are excited by the risk involved."
-              },
-              {
-                "label": "E",
-                "text": "Clients find them good value for money."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 13
           },
           "correctAnswer": "C",
           "acceptableAnswers": [

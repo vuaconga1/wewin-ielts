@@ -13,7 +13,7 @@
     {
       "title": "Task 1",
       "order": 0,
-      "content": "You should spend about 20 minutes on this task\n\nThe maps below show the plans of a library in 2001 and 2009\nSummarise the information by selecting and reporting the main features and made comparisons with relevant\n\nWrite at least 150 words",
+      "content": "You should spend about 20 minutes on this task\n\nThe maps below show the plans of a library in 2001 and 2009\nSummarise the information by selecting and reporting the main features and make comparisons where relevant.\n\nWrite at least 150 words",
       "meta": {
         "preamble": "Test 1 - Maps",
         "imageUrl": "/uploads/writing/test-1-task1-diagram.png"
@@ -24,9 +24,9 @@
           "order": 0,
           "type": "ESSAY",
           "content": {
-            "stem": "You should spend about 20 minutes on this task\n\nThe maps below show the plans of a library in 2001 and 2009\nSummarise the information by selecting and reporting the main features and made comparisons with relevant\n\nWrite at least 150 words",
-            "minWords": 150,
-            "imageUrl": "/uploads/writing/test-1-task1-diagram.png"
+            "stem": "You should spend about 20 minutes on this task\n\nThe maps below show the plans of a library in 2001 and 2009\nSummarise the information by selecting and reporting the main features and make comparisons where relevant.\n\nWrite at least 150 words",
+            "imageUrl": "/uploads/writing/test-1-task1-diagram.png",
+            "minWords": 150
           },
           "mediaUrl": "/uploads/writing/test-1-task1-diagram.png"
         }

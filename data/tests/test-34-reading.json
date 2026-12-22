@@ -208,29 +208,35 @@
           "order": 9,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO advantages of using newer buildings for green roofs are mentioned in Paragraph C of the passage? (Option 1)",
+            "stem": "Which TWO advantages of using newer buildings for green roofs are mentioned in Paragraph C of the passage?",
             "options": [
               {
-                "label": "A",
-                "text": "a longer growing season for edible produce"
+                "text": "a longer growing season for edible produce",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "more economical use of water"
+                "text": "more economical use of water",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "greater water-storage capacity"
+                "text": "greater water-storage capacity",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "ability to cultivate more plant types"
+                "text": "ability to cultivate more plant types",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "a large surface area for growing plants"
+                "text": "a large surface area for growing plants",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              10,
+              11
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -243,29 +249,8 @@
           "order": 10,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO advantages of using newer buildings for green roofs are mentioned in Paragraph C of the passage? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "a longer growing season for edible produce"
-              },
-              {
-                "label": "B",
-                "text": "more economical use of water"
-              },
-              {
-                "label": "C",
-                "text": "greater water-storage capacity"
-              },
-              {
-                "label": "D",
-                "text": "ability to cultivate more plant types"
-              },
-              {
-                "label": "E",
-                "text": "a large surface area for growing plants"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 10
           },
           "correctAnswer": "D",
           "acceptableAnswers": [
@@ -278,29 +263,35 @@
           "order": 11,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO aims of new variations on the concept of green roofs are mentioned in Paragraph E of the passage? (Option 1)",
+            "stem": "Which TWO aims of new variations on the concept of green roofs are mentioned in Paragraph E of the passage?",
             "options": [
               {
-                "label": "A",
-                "text": "to provide habitats for a wide range of species"
+                "text": "to provide habitats for a wide range of species",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "to grow plants successfully even in the wettest climates"
+                "text": "to grow plants successfully even in the wettest climates",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "to regulate the temperature of the immediate environment"
+                "text": "to regulate the temperature of the immediate environment",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "to generate power from a sustainable source"
+                "text": "to generate power from a sustainable source",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "to collect water to supply other buildings"
+                "text": "to collect water to supply other buildings",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              12,
+              13
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -313,29 +304,8 @@
           "order": 12,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO aims of new variations on the concept of green roofs are mentioned in Paragraph E of the passage? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "to provide habitats for a wide range of species"
-              },
-              {
-                "label": "B",
-                "text": "to grow plants successfully even in the wettest climates"
-              },
-              {
-                "label": "C",
-                "text": "to regulate the temperature of the immediate environment"
-              },
-              {
-                "label": "D",
-                "text": "to generate power from a sustainable source"
-              },
-              {
-                "label": "E",
-                "text": "to collect water to supply other buildings"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 12
           },
           "correctAnswer": "D",
           "acceptableAnswers": [

@@ -135,29 +135,35 @@
           "order": 10,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "What are the TWO main reasons why this site has been chosen for the housing development? (Option 1)",
+            "stem": "What are the TWO main reasons why this site has been chosen for the housing development?",
             "options": [
               {
-                "label": "A",
-                "text": "It has suitable geographical features."
+                "text": "It has suitable geographical features.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "There is easy access to local facilities."
+                "text": "There is easy access to local facilities.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "It has good connections with the airport."
+                "text": "It has good connections with the airport.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "The land is of little agricultural value."
+                "text": "The land is of little agricultural value.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "It will be convenient for workers."
+                "text": "It will be convenient for workers.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              11,
+              12
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -170,29 +176,8 @@
           "order": 11,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "What are the TWO main reasons why this site has been chosen for the housing development? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "It has suitable geographical features."
-              },
-              {
-                "label": "B",
-                "text": "There is easy access to local facilities."
-              },
-              {
-                "label": "C",
-                "text": "It has good connections with the airport."
-              },
-              {
-                "label": "D",
-                "text": "The land is of little agricultural value."
-              },
-              {
-                "label": "E",
-                "text": "It will be convenient for workers."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 11
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -205,29 +190,35 @@
           "order": 12,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO aspects of the planned housing development have people given positive feedback about? (Option 1)",
+            "stem": "Which TWO aspects of the planned housing development have people given positive feedback about?",
             "options": [
               {
-                "label": "A",
-                "text": "the facilities for cyclists"
+                "text": "the facilities for cyclists",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "the impact on the environment"
+                "text": "the impact on the environment",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "the encouragement of good relations between residents"
+                "text": "the encouragement of good relations between residents",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "the low cost of all the accommodation"
+                "text": "the low cost of all the accommodation",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "the rural location"
+                "text": "the rural location",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              13,
+              14
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -240,29 +231,8 @@
           "order": 13,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO aspects of the planned housing development have people given positive feedback about? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "the facilities for cyclists"
-              },
-              {
-                "label": "B",
-                "text": "the impact on the environment"
-              },
-              {
-                "label": "C",
-                "text": "the encouragement of good relations between residents"
-              },
-              {
-                "label": "D",
-                "text": "the low cost of all the accommodation"
-              },
-              {
-                "label": "E",
-                "text": "the rural location"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 13
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -685,29 +655,35 @@
           "order": 24,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO issues following the Laki eruption surprised the students? (Option 1)",
+            "stem": "Which TWO issues following the Laki eruption surprised the students?",
             "options": [
               {
-                "label": "A",
-                "text": "how widespread the effects were"
+                "text": "how widespread the effects were",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "how long-lasting the effects were"
+                "text": "how long-lasting the effects were",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "the number of deaths it caused"
+                "text": "the number of deaths it caused",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "the speed at which the volcanic ash cloud spread"
+                "text": "the speed at which the volcanic ash cloud spread",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "how people ignored the warning signs"
+                "text": "how people ignored the warning signs",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              25,
+              26
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -720,29 +696,8 @@
           "order": 25,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO issues following the Laki eruption surprised the students? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "how widespread the effects were"
-              },
-              {
-                "label": "B",
-                "text": "how long-lasting the effects were"
-              },
-              {
-                "label": "C",
-                "text": "the number of deaths it caused"
-              },
-              {
-                "label": "D",
-                "text": "the speed at which the volcanic ash cloud spread"
-              },
-              {
-                "label": "E",
-                "text": "how people ignored the warning signs"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 25
           },
           "correctAnswer": "B",
           "acceptableAnswers": [

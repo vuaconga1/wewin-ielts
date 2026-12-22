@@ -1,3 +1,5 @@
+import { mergeQualityIssues } from "@/lib/import/quality";
+import { normalizeTestMapLabelLayouts } from "@/lib/questions/map-label-layout";
 import { NextResponse } from "next/server";
 import { parseTestFromUpload } from "@/lib/import/pipeline";
 import { persistParsedTest } from "@/lib/import/persist";
@@ -148,6 +150,8 @@ async function handleBatch(input: {
 
   for (const item of batch.items) {
     if (!item.draft) continue;
+    if (mergeQualityIssues(normalizeTestMapLabelLayouts(item.draft), item.issues)) continue;
+    if (!input.force && item.issues.some(i => i.level === "error")) continue;
     drafts.push(item.draft);
     if (
       input.action === "preview" ||
@@ -240,6 +244,11 @@ async function finalizeSingle(
   action: string,
   force: boolean,
 ) {
+  const blocked = mergeQualityIssues(normalizeTestMapLabelLayouts(draft), issues);
+  if (blocked || (!force && issues.some(i => i.level === "error"))) {
+    return NextResponse.json({ draft, issues, savedLocal: false, error: "Kiểm tra lại đề trước khi lưu." },
+      { status: action === "preview" ? 200 : 422 });
+  }
   if (action === "preview" || action === "publish" || action === "persist") {
     await saveTestDraft(draft);
   }
@@ -254,20 +263,6 @@ async function finalizeSingle(
   }
 
   if (action === "persist") {
-    const hasErrors = issues.some((i) => i.level === "error");
-    if (hasErrors && !force) {
-      return NextResponse.json(
-        {
-          error: "Có lỗi — sửa keys hoặc bật 'Lưu dù có lỗi'.",
-          draft,
-          issues,
-          practiceUrl: `/tests/${draft.slug}`,
-          savedLocal: true,
-        },
-        { status: 422 },
-      );
-    }
-
     try {
       const result = await persistParsedTest(draft, issues, {
         force,

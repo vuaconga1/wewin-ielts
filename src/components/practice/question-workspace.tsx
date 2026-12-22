@@ -11,15 +11,7 @@ import {
   decorateReadingPassage,
   splitReadingPassageAndTasks,
   repairImportedText,
-  withHeadingBank,
-  withPrintedWordList,
-  withParagraphLetterBank,
-  withRecoveredChoices,
-  withYearLetterBank,
-  withRecoveredLeadingLetter,
-  withStatementBank,
-  withSummaryWordList,
-  withYesNoBank,
+  recoverReadingQuestions,
   type ReadingQuestionGroup,
 } from "@/lib/practice/reading-content";
 import type { PassageHighlight } from "@/lib/practice/passage-highlights";
@@ -137,31 +129,7 @@ export function ReadingOrNotesSplit({
     ? (reading?.tasks ?? "")
     : (part.content ?? "");
   let questions = isReading
-    ? withHeadingBank(
-        withRecoveredChoices(
-          withYesNoBank(
-            withRecoveredLeadingLetter(
-              withParagraphLetterBank(
-                withYearLetterBank(
-                  withStatementBank(
-                    withSummaryWordList(
-                      withPrintedWordList(part.questions, taskSource),
-                      taskSource,
-                    ),
-                    taskSource,
-                  ),
-                  taskSource,
-                ),
-                taskSource,
-              ),
-              taskSource,
-            ),
-            taskSource,
-          ),
-          taskSource,
-        ),
-        taskSource,
-      ).map((question) => ({
+    ? recoverReadingQuestions(part.questions, taskSource).map((question) => ({
         ...question,
         content: {
           ...question.content,

@@ -1,3 +1,4 @@
+import { checkImportQuality } from "@/lib/import/quality";
 import { mkdir, readdir, readFile, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import type { ParsedTestDraft } from "@/lib/import/schemas";
@@ -467,6 +468,8 @@ async function getTestFromFs(slug: string): Promise<StoredTest | null> {
 export async function saveTestDraft(draft: ParsedTestDraft): Promise<StoredTest> {
   await ensureDirs();
   const normalized = normalizeTestMapLabelLayouts(draft);
+  const failures = checkImportQuality(normalized);
+  if (failures.length) throw new Error(failures.map(i => i.message).join("\n"));
   const questionTypes = collectQuestionTypesFromParts(normalized.parts);
   const stored: StoredTest = {
     ...normalized,

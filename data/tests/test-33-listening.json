@@ -131,29 +131,35 @@
           "order": 10,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO warnings does Dan give about picking mushrooms? (Option 1)",
+            "stem": "Which TWO warnings does Dan give about picking mushrooms?",
             "options": [
               {
-                "label": "A",
-                "text": "Don't pick more than one variety of mushroom at a time."
+                "text": "Don't pick more than one variety of mushroom at a time.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "Don't pick mushrooms near busy roads."
+                "text": "Don't pick mushrooms near busy roads.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "Don't eat mushrooms given to you."
+                "text": "Don't eat mushrooms given to you.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "Don't eat mushrooms while picking them."
+                "text": "Don't eat mushrooms while picking them.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "Don't pick old mushrooms."
+                "text": "Don't pick old mushrooms.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              11,
+              12
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -166,29 +172,8 @@
           "order": 11,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO warnings does Dan give about picking mushrooms? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Don't pick more than one variety of mushroom at a time."
-              },
-              {
-                "label": "B",
-                "text": "Don't pick mushrooms near busy roads."
-              },
-              {
-                "label": "C",
-                "text": "Don't eat mushrooms given to you."
-              },
-              {
-                "label": "D",
-                "text": "Don't eat mushrooms while picking them."
-              },
-              {
-                "label": "E",
-                "text": "Don't pick old mushrooms."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 11
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -201,29 +186,35 @@
           "order": 12,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO ideas about wild mushrooms does Dan say are correct? (Option 1)",
+            "stem": "Which TWO ideas about wild mushrooms does Dan say are correct?",
             "options": [
               {
-                "label": "A",
-                "text": "Mushrooms should always be peeled before eating."
+                "text": "Mushrooms should always be peeled before eating.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "Mushrooms eaten by animals may be unsafe."
+                "text": "Mushrooms eaten by animals may be unsafe.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "Cooking destroys toxins in mushrooms."
+                "text": "Cooking destroys toxins in mushrooms.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "Brightly coloured mushrooms can be edible."
+                "text": "Brightly coloured mushrooms can be edible.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "All poisonous mushrooms have a bad smell."
+                "text": "All poisonous mushrooms have a bad smell.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              13,
+              14
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -236,29 +227,8 @@
           "order": 13,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO ideas about wild mushrooms does Dan say are correct? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Mushrooms should always be peeled before eating."
-              },
-              {
-                "label": "B",
-                "text": "Mushrooms eaten by animals may be unsafe."
-              },
-              {
-                "label": "C",
-                "text": "Cooking destroys toxins in mushrooms."
-              },
-              {
-                "label": "D",
-                "text": "Brightly coloured mushrooms can be edible."
-              },
-              {
-                "label": "E",
-                "text": "All poisonous mushrooms have a bad smell."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 13
           },
           "correctAnswer": "D",
           "acceptableAnswers": [
@@ -419,29 +389,35 @@
           "order": 20,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO opinions about the Luddites do the students express? (Option 1)",
+            "stem": "Which TWO opinions about the Luddites do the students express?",
             "options": [
               {
-                "label": "A",
-                "text": "Their actions were ineffective."
+                "text": "Their actions were ineffective.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "They are still influential today."
+                "text": "They are still influential today.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "They have received unfair criticism."
+                "text": "They have received unfair criticism.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "They were proved right."
+                "text": "They were proved right.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "Their attitude is understandable."
+                "text": "Their attitude is understandable.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              21,
+              22
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -454,29 +430,8 @@
           "order": 21,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO opinions about the Luddites do the students express? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Their actions were ineffective."
-              },
-              {
-                "label": "B",
-                "text": "They are still influential today."
-              },
-              {
-                "label": "C",
-                "text": "They have received unfair criticism."
-              },
-              {
-                "label": "D",
-                "text": "They were proved right."
-              },
-              {
-                "label": "E",
-                "text": "Their attitude is understandable."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 21
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -489,29 +444,35 @@
           "order": 22,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO predictions about the future of work are the students doubtful about? (Option 1)",
+            "stem": "Which TWO predictions about the future of work are the students doubtful about?",
             "options": [
               {
-                "label": "A",
-                "text": "Work will be more rewarding."
+                "text": "Work will be more rewarding.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "Unemployment will fall."
+                "text": "Unemployment will fall.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "People will want to delay retiring."
+                "text": "People will want to delay retiring.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "Working hours will be shorter."
+                "text": "Working hours will be shorter.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "People will change jobs more frequently."
+                "text": "People will change jobs more frequently.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              23,
+              24
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -524,29 +485,8 @@
           "order": 23,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO predictions about the future of work are the students doubtful about? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Work will be more rewarding."
-              },
-              {
-                "label": "B",
-                "text": "Unemployment will fall."
-              },
-              {
-                "label": "C",
-                "text": "People will want to delay retiring."
-              },
-              {
-                "label": "D",
-                "text": "Working hours will be shorter."
-              },
-              {
-                "label": "E",
-                "text": "People will change jobs more frequently."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 23
           },
           "correctAnswer": "D",
           "acceptableAnswers": [

@@ -11,7 +11,7 @@
  *   npm run media:upload-r2
  *   npm run media:upload-r2 -- --force
  *
- * Required env (see .env.example / docs/DEPLOY_VERCEL.md):
+ * Required env (see .env.example / docs/DEPLOY_VPS.md):
  *   R2_ACCOUNT_ID
  *   R2_ACCESS_KEY_ID
  *   R2_SECRET_ACCESS_KEY
@@ -64,10 +64,10 @@ Cloudflare console steps:
   3. R2 → Manage R2 API Tokens → Create API token
      (Object Read & Write on that bucket)
   4. Copy Account ID + Access Key ID + Secret Access Key into .env
-  5. Paste the same vars into Vercel → Project → Settings → Environment Variables
+  5. On the VPS, put the same vars in /var/www/wewin-ielts/.env then restart PM2
   6. Re-run: npm run media:upload-r2
 
-See docs/DEPLOY_VERCEL.md (section Cloudflare R2).
+See .env.example and docs/DEPLOY_VPS.md.
 `);
   process.exit(1);
 }

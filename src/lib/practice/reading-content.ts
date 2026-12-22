@@ -961,25 +961,16 @@ function zipYesNoGloss(text: string): string {
  * and the same word spelled `ddomestic` later in the passage and questions.
  */
 export function repairImportedText(text: string): string {
-  const unglued = text
+  return text
     .replace(/\r\n/g, "\n")
-    .split("\n")
-    .map((line) =>
-      line.replace(/^([A-H])([a-z]{4,})/, (full, letter: string, word: string) => {
-        if (word[0]!.toLowerCase() !== letter.toLowerCase()) return full;
-        return word;
-      }),
-    )
-    .join("\n");
-  return unglued
-    .replace(/\bddomestic\b/g, "domestic")
+    .replace(/\b[Dd]domestic\b/g, "domestic")
     .replace(/^(list of headings)(?=[ivx])/gim, "$1\n")
     // OCR often spaces book chrome: "P A R T 4", "LIS T E NI NG", "PA R T"
-    .replace(/\bL\s*I\s*S\s*T\s*E\s*N\s*I\s*N\s*G\b/gi, "LISTENING")
-    .replace(/\bR\s*E\s*A\s*D\s*I\s*N\s*G\b/gi, "READING")
-    .replace(/\bP\s*A\s*R\s*T\b/gi, "PART")
-    .replace(/\bS\s*E\s*C\s*T\s*I\s*O\s*N\b/gi, "SECTION")
-    .replace(/\bP\s*A\s*S\s*S\s*A\s*G\s*E\b/gi, "PASSAGE");
+    .replace(/\bL[ \t]*I[ \t]*S[ \t]*T[ \t]*E[ \t]*N[ \t]*I[ \t]*N[ \t]*G\b/gi, (word) => /[ \t]/.test(word) ? "LISTENING" : word)
+    .replace(/\bR[ \t]*E[ \t]*A[ \t]*D[ \t]*I[ \t]*N[ \t]*G\b/gi, (word) => /[ \t]/.test(word) ? "READING" : word)
+    .replace(/\bP[ \t]*A[ \t]*R[ \t]*T\b/gi, (word) => /[ \t]/.test(word) ? "PART" : word)
+    .replace(/\bS[ \t]*E[ \t]*C[ \t]*T[ \t]*I[ \t]*O[ \t]*N\b/gi, (word) => /[ \t]/.test(word) ? "SECTION" : word)
+    .replace(/\bP[ \t]*A[ \t]*S[ \t]*S[ \t]*A[ \t]*G[ \t]*E\b/gi, (word) => /[ \t]/.test(word) ? "PASSAGE" : word);
 }
 
 function inlineBlankNumbers(text: string): number[] {
@@ -2171,6 +2162,9 @@ export function parseReadingQuestionGroups(
       if (current) {
         while (current.body.length) {
           const last = current.body[current.body.length - 1]!;
+          // A diagram may contain all the blanks, leaving only instructions here.
+          const boxes = last.trim().match(/^Write your answers in boxes (\d+)\s*[-–]\s*(\d+)/i);
+          if (boxes && Number(boxes[1]) === current.start && Number(boxes[2]) === current.end) break;
           if (
             /^(Complete the|Choose ONE WORD|Choose NO MORE THAN|Write your answers in boxes)/i.test(
               last.trim(),
@@ -2221,4 +2215,33 @@ export function filterReadingTaskNotes(
     )
     .join("\n\n")
     .trim();
+}
+
+/** Use the same printed choice banks when checking imports and rendering practice. */
+export function recoverReadingQuestions<T extends HeadingQuestion>(questions: T[], taskSource: string): T[] {
+  return withHeadingBank(
+    withRecoveredChoices(
+      withYesNoBank(
+        withRecoveredLeadingLetter(
+          withParagraphLetterBank(
+            withYearLetterBank(
+              withStatementBank(
+                withSummaryWordList(
+                  withPrintedWordList(questions, taskSource),
+                  taskSource,
+                ),
+                taskSource,
+              ),
+              taskSource,
+            ),
+            taskSource,
+          ),
+          taskSource,
+        ),
+        taskSource,
+      ),
+      taskSource,
+    ),
+    taskSource,
+  );
 }

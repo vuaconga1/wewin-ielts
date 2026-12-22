@@ -207,29 +207,35 @@
           "order": 13,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO issues does the speaker ask the audience to consider before they apply to be volunteers? (Option 1)",
+            "stem": "Which TWO issues does the speaker ask the audience to consider before they apply to be volunteers?",
             "options": [
               {
-                "label": "A",
-                "text": "their financial situation"
+                "text": "their financial situation",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "their level of commitment"
+                "text": "their level of commitment",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "their work experience"
+                "text": "their work experience",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "their ambition"
+                "text": "their ambition",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "their availability"
+                "text": "their availability",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              14,
+              15
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -242,29 +248,8 @@
           "order": 14,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO issues does the speaker ask the audience to consider before they apply to be volunteers? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "their financial situation"
-              },
-              {
-                "label": "B",
-                "text": "their level of commitment"
-              },
-              {
-                "label": "C",
-                "text": "their work experience"
-              },
-              {
-                "label": "D",
-                "text": "their ambition"
-              },
-              {
-                "label": "E",
-                "text": "their availability"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 14
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -620,29 +605,35 @@
           "order": 26,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO mistakes did the speaker admit she made in her first job? (Option 1)",
+            "stem": "Which TWO mistakes did the speaker admit she made in her first job?",
             "options": [
               {
-                "label": "A",
-                "text": "being dishonest to her employer"
+                "text": "being dishonest to her employer",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "paying too much attention to how she looked"
+                "text": "paying too much attention to how she looked",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "expecting to become well known"
+                "text": "expecting to become well known",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "trying to earn a lot of money"
+                "text": "trying to earn a lot of money",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "openly disliking her client"
+                "text": "openly disliking her client",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              27,
+              28
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -655,29 +646,8 @@
           "order": 27,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO mistakes did the speaker admit she made in her first job? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "being dishonest to her employer"
-              },
-              {
-                "label": "B",
-                "text": "paying too much attention to how she looked"
-              },
-              {
-                "label": "C",
-                "text": "expecting to become well known"
-              },
-              {
-                "label": "D",
-                "text": "trying to earn a lot of money"
-              },
-              {
-                "label": "E",
-                "text": "openly disliking her client"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 27
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -690,29 +660,35 @@
           "order": 28,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO pieces of retail information do Hugo and Chantal agree would be useful? (Option 1)",
+            "stem": "Which TWO pieces of retail information do Hugo and Chantal agree would be useful?",
             "options": [
               {
-                "label": "A",
-                "text": "the reasons people return fashion items"
+                "text": "the reasons people return fashion items",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "how much time people have to shop for clothes"
+                "text": "how much time people have to shop for clothes",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "fashion designs people want but can't find"
+                "text": "fashion designs people want but can't find",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "the best time of year for fashion buying"
+                "text": "the best time of year for fashion buying",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "the most popular fashion sizes"
+                "text": "the most popular fashion sizes",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              29,
+              30
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -725,29 +701,8 @@
           "order": 29,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO pieces of retail information do Hugo and Chantal agree would be useful? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "the reasons people return fashion items"
-              },
-              {
-                "label": "B",
-                "text": "how much time people have to shop for clothes"
-              },
-              {
-                "label": "C",
-                "text": "fashion designs people want but can't find"
-              },
-              {
-                "label": "D",
-                "text": "the best time of year for fashion buying"
-              },
-              {
-                "label": "E",
-                "text": "the most popular fashion sizes"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 29
           },
           "correctAnswer": "C",
           "acceptableAnswers": [

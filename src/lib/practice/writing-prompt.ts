@@ -17,8 +17,12 @@ export type WritingPromptBlocks = {
 const IMAGE_CUE =
   /\b(diagram|chart|graph|map|table|figure|picture|image)\s+below\b/i;
 
+export function cleanWritingPrompt(stem: string): string {
+  return stem.replace(/^[ \t]*Write about the following topic[ \t]*:?[ \t]*(?:\r?\n(?:[ \t]*\r?\n)?|$)/gim, "");
+}
+
 export function splitWritingPrompt(stem: string): WritingPromptBlocks {
-  const lines = stem
+  const lines = cleanWritingPrompt(stem)
     .replace(/\r\n/g, "\n")
     .split("\n")
     .map((l) => l.trim())

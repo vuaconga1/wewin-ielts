@@ -300,7 +300,8 @@ export function validateQuestionLayouts(draft: ParsedTestDraft): ImportIssue[] {
   const allNumbers = new Set<number>();
 
   const audioCount = draft.audioFiles?.length ?? 0;
-  if (draft.skill === "LISTENING" && audioCount !== 1 && audioCount !== draft.parts.length) {
+  if (draft.skill === "LISTENING" && audioCount !== 1 && audioCount !== draft.parts.length &&
+      !draft.parts.every(p => typeof p.meta?.audioUrl === "string" && p.meta.audioUrl.trim())) {
     issues.push({
       level: "error",
       code: "AUDIO_SECTION_COUNT_MISMATCH",

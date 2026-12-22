@@ -124,7 +124,7 @@
     {
       "title": "Section 2",
       "order": 1,
-      "content": "Questions 11-20\n\nQuestions 11-15\n\nChoose the correct letter, A, B or C.\n\n11 What is the new activity in the zoo in November?\n\nA evening tours\nB bonfire nights for adults\nC various parties\n\n12 What is the most popular species in the zoo?\n\nA kangaroo\nB koala\nC sheepdog\n\n13 What is the key to feeding kangaroos?\n\nA feeding more than one at a time\nB gently touching the baby kangaroos\nC standing up straight when feeding\n\n14 Why is the wild dog area closed?\n\nA The wild dogs are unwell.\nB The enclosure is under repair.\nC The dogs have not arrived.\n\n15 Where can visitors get discount tickets this year?\n\nA at the café\nB on the official website\nC at the gift shop\n\nQuestions 16 – 20\n\nLabel the map below\n\nWrite the correct letter, A-G, next to \n\nQuestion 16-20\n\n",
+      "content": "Questions 11-15\n\nChoose the correct letter, A, B or C.\n\n11 What is the new activity in the zoo in November?\n\nA evening tours\nB bonfire nights for adults\nC various parties\n\n12 What is the most popular species in the zoo?\n\nA kangaroo\nB koala\nC sheepdog\n\n13 What is the key to feeding kangaroos?\n\nA feeding more than one at a time\nB gently touching the baby kangaroos\nC standing up straight when feeding\n\n14 Why is the wild dog area closed?\n\nA The wild dogs are unwell.\nB The enclosure is under repair.\nC The dogs have not arrived.\n\n15 Where can visitors get discount tickets this year?\n\nA at the café\nB on the official website\nC at the gift shop\n\nQuestions 16-20\nLabel the map below.\nWrite the correct letter, A-G, next to questions 16-20.",
       "meta": {
         "audioUrl": "/uploads/audio/test-14-section-2.mp3",
         "imageUrl": "/uploads/images/test-14-listening-map.png",
@@ -139,21 +139,19 @@
             "stem": "What is the new activity in the zoo in November?",
             "options": [
               {
-                "label": "A",
-                "text": "evening tours"
+                "text": "evening tours",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "bonfire nights for adults"
+                "text": "bonfire nights for adults",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "various parties"
+                "text": "various parties",
+                "label": "C"
               }
-            ],
-            "imageUrl": "/uploads/images/test-14-listening-map.png"
+            ]
           },
-          "mediaUrl": "/uploads/images/test-14-listening-map.png",
           "correctAnswer": "A"
         },
         {
@@ -164,21 +162,19 @@
             "stem": "What is the most popular species in the zoo?",
             "options": [
               {
-                "label": "A",
-                "text": "kangaroo"
+                "text": "kangaroo",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "koala"
+                "text": "koala",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "sheepdog"
+                "text": "sheepdog",
+                "label": "C"
               }
-            ],
-            "imageUrl": "/uploads/images/test-14-listening-map.png"
+            ]
           },
-          "mediaUrl": "/uploads/images/test-14-listening-map.png",
           "correctAnswer": "B"
         },
         {
@@ -189,21 +185,19 @@
             "stem": "What is the key to feeding kangaroos?",
             "options": [
               {
-                "label": "A",
-                "text": "feeding more than one at a time"
+                "text": "feeding more than one at a time",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "gently touching the baby kangaroos"
+                "text": "gently touching the baby kangaroos",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "standing up straight when feeding"
+                "text": "standing up straight when feeding",
+                "label": "C"
               }
-            ],
-            "imageUrl": "/uploads/images/test-14-listening-map.png"
+            ]
           },
-          "mediaUrl": "/uploads/images/test-14-listening-map.png",
           "correctAnswer": "C"
         },
         {
@@ -214,21 +208,19 @@
             "stem": "Why is the wild dog area closed?",
             "options": [
               {
-                "label": "A",
-                "text": "The wild dogs are unwell."
+                "text": "The wild dogs are unwell.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "The enclosure is under repair."
+                "text": "The enclosure is under repair.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "The dogs have not arrived."
+                "text": "The dogs have not arrived.",
+                "label": "C"
               }
-            ],
-            "imageUrl": "/uploads/images/test-14-listening-map.png"
+            ]
           },
-          "mediaUrl": "/uploads/images/test-14-listening-map.png",
           "correctAnswer": "B"
         },
         {
@@ -239,21 +231,19 @@
             "stem": "Where can visitors get discount tickets this year?",
             "options": [
               {
-                "label": "A",
-                "text": "at the café"
+                "text": "at the café",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "on the official website"
+                "text": "on the official website",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "at the gift shop"
+                "text": "at the gift shop",
+                "label": "C"
               }
-            ],
-            "imageUrl": "/uploads/images/test-14-listening-map.png"
+            ]
           },
-          "mediaUrl": "/uploads/images/test-14-listening-map.png",
           "correctAnswer": "A"
         },
         {

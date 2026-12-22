@@ -11,7 +11,7 @@
     {
       "order": 0,
       "title": "Part 1",
-      "content": "LISTENING\n\nPART 1   Questions 1–10\nComplete the notes below.\nLISTENING test audio\n\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\nAdvice on surfing holidays\nJack’s advice\n•\n\nRecommends surfing for 1\n\n•\n\nNeed to be quite 2\n\nholidays in the summer\n\nIrish surfing locations\n•\n\nCounty Clare\n– Lahinch has some good quality 3\n\nand surf schools\n\n– There are famous cliffs nearby\n•\n\nCounty Mayo\n– Good surf school at 4\n\nbeach\n\n– Surf camp lasts for one 5\n– Can also explore the local 6\n\nby kayak\n\nWeather\n•\n\nBest month to go: 7\n\n•\n\nAverage temperature in summer: approx. 8\n\ndegrees\n\nCosts\n•\n\nEquipment\n– Wetsuit and surfboard: 9\n\neuros per day\n\n– Also advisable to hire 10\n\nfor warmth",
+      "content": "Questions 1–10\n\nComplete the notes below.\n\nWrite ONE WORD AND/OR A NUMBER for each answer.\n\n[[box]]\n[[ntitle]]Advice on surfing holidays[[/ntitle]]\nJack's advice\n[[b0]]Recommends surfing for 1 ............... holidays in the summer\n[[b0]]Need to be quite 2 ...............\nIrish surfing locations\n[[b0]]County Clare\n[[b1]]Lahinch has some good quality 3 ............... and surf schools\n[[b1]]There are famous cliffs nearby\n[[b0]]County Mayo\n[[b1]]Good surf school at 4 ............... beach\n[[b1]]Surf camp lasts for one 5 ...............\n[[b1]]Can also explore the local 6 ............... by kayak\nWeather\n[[b0]]Best month to go: 7 ...............\n[[b0]]Average temperature in summer: approx. 8 ............... degrees\nCosts\n[[b0]]Equipment\n[[b1]]Wetsuit and surfboard: 9 ............... euros per day\n[[b1]]Also advisable to hire 10 ............... for warmth\n[[/box]]",
       "audioUrl": "/uploads/audio/test-41-section-1.mp3",
       "questions": [
         {
@@ -19,8 +19,9 @@
           "order": 0,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Recommends surfing for 1 ________ holidays in the summer",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "family"
         },
@@ -29,8 +30,9 @@
           "order": 1,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Need to be quite 2 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "fit"
         },
@@ -39,8 +41,9 @@
           "order": 2,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Lahinch has some good quality 3 ________ and surf schools",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "hotels"
         },
@@ -49,8 +52,9 @@
           "order": 3,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Good surf school at 4 ________ beach",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "Carrowniskey"
         },
@@ -59,8 +63,9 @@
           "order": 4,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Surf camp lasts for one 5 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "week"
         },
@@ -69,8 +74,9 @@
           "order": 5,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Can also explore the local 6 ________ by kayak",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "bay"
         },
@@ -79,8 +85,9 @@
           "order": 6,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Best month to go: 7 ________",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "September"
         },
@@ -89,8 +96,9 @@
           "order": 7,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Average temperature in summer: approx. 8 ________ degrees",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "19",
           "acceptableAnswers": [
@@ -103,8 +111,9 @@
           "order": 8,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Wetsuit and surfboard: 9 ________ euros per day",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "30",
           "acceptableAnswers": [
@@ -117,8 +126,9 @@
           "order": 9,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Also advisable to hire 10 ________ for warmth",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "boots"
         }
@@ -138,29 +148,35 @@
           "order": 10,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO facts are given about the school’s extended hours childcare service? (Option 1)",
+            "stem": "Which TWO facts are given about the school’s extended hours childcare service?",
             "options": [
               {
-                "label": "A",
-                "text": "It started recently."
+                "text": "It started recently.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "More children attend after school than before school."
+                "text": "More children attend after school than before school.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "An average of 50 children attend in the mornings."
+                "text": "An average of 50 children attend in the mornings.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "A child cannot attend both the before and after school sessions."
+                "text": "A child cannot attend both the before and after school sessions.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "The maximum number of children who can attend is 70."
+                "text": "The maximum number of children who can attend is 70.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              11,
+              12
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -173,29 +189,8 @@
           "order": 11,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO facts are given about the school’s extended hours childcare service? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "It started recently."
-              },
-              {
-                "label": "B",
-                "text": "More children attend after school than before school."
-              },
-              {
-                "label": "C",
-                "text": "An average of 50 children attend in the mornings."
-              },
-              {
-                "label": "D",
-                "text": "A child cannot attend both the before and after school sessions."
-              },
-              {
-                "label": "E",
-                "text": "The maximum number of children who can attend is 70."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 11
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -836,7 +831,7 @@
     {
       "order": 3,
       "title": "Part 4",
-      "content": "PART 4   Questions 31–40\nComplete the notes below.\nLISTENING test audio\n\nWrite ONE WORD ONLY for each answer.\n\nBird Migration Theory\nMost birds are believed to migrate seasonally.\nHibernation theory\nIt was believed that birds hibernated underwater or buried themselves\n•\t\u0007\nin 31\n.\n•\n\nThis theory was later disproved by experiments on caged birds.\n\nTransmutation theory\n•\t\u0007\nAristotle believed birds changed from one species into another in summer\nand winter.\n–\t\u0007\nIn autumn he observed that redstarts experience the loss of\nand thought they then turned into robins.\n–\t\u0007\nAristotle’s assumptions were logical because the two species of birds had a\nsimilar 33\n.\n17th century\n•\n\n\u0007 harles Morton popularised the idea that birds fly to the 34\nC\nin winter.\n\nScientific developments\n•\t\u0007\nIn 1822, a stork was killed in Germany which had an African spear in\nits 35\n.\n– previously there had been no 36\n\nthat storks migrate to Africa\n\nLittle was known about the 37\n•\t\u0007\nuntil the practice of ringing was established.\n\nand journeys of migrating birds\n\n–\t\u0007\nIt was thought large birds carried small birds on some journeys because they\n.\nwere considered incapable of travelling across huge 38\n– Ringing depended on what is called the 39 ‘\n•\t\u0007\nIn 1931, the first 40\nwas printed.\n\n\n\n\n’ of dead birds.\n\nto show the migration of European birds",
+      "content": "Questions 31–40\n\nComplete the notes below.\n\nWrite ONE WORD ONLY for each answer.\n\n[[box]]\n[[ntitle]]Bird Migration Theory[[/ntitle]]\nMost birds are believed to migrate seasonally.\nHibernation theory\n[[b0]]It was believed that birds hibernated underwater or buried themselves in 31 ............... .\n[[b0]]This theory was later disproved by experiments on caged birds.\nTransmutation theory\n[[b0]]Aristotle believed birds changed from one species into another in summer and winter.\n[[b1]]In autumn he observed that redstarts experience the loss of 32 ............... and thought they then turned into robins.\n[[b1]]Aristotle's assumptions were logical because the two species of birds had a similar 33 ............... .\n17th century\n[[b0]]Charles Morton popularised the idea that birds fly to the 34 ............... in winter.\nScientific developments\n[[b0]]In 1822, a stork was killed in Germany which had an African spear in its 35 ............... .\n[[b1]]previously there had been no 36 ............... that storks migrate to Africa\n[[b0]]Little was known about the 37 ............... and journeys of migrating birds until the practice of ringing was established.\n[[b1]]It was thought large birds carried small birds on some journeys because they were considered incapable of travelling across huge 38 ............... .\n[[b1]]Ringing depended on what is called the ' 39 ............... ' of dead birds.\n[[b0]]In 1931, the first 40 ............... to show the migration of European birds was printed.\n[[/box]]",
       "audioUrl": "/uploads/audio/test-41-section-4.mp3",
       "questions": [
         {
@@ -844,8 +839,9 @@
           "order": 30,
           "type": "GAP_FILL",
           "content": {
-            "stem": "It was believed that birds hibernated underwater or buried themselves in 31 ________ .",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "mud"
         },
@@ -854,8 +850,9 @@
           "order": 31,
           "type": "GAP_FILL",
           "content": {
-            "stem": "In autumn he observed that redstarts experience the loss of 32 ________ and thought they then turned into robins.",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "feathers"
         },
@@ -864,8 +861,9 @@
           "order": 32,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Aristotle’s assumptions were logical because the two species of birds had a similar 33 ________ .",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "shape"
         },
@@ -874,8 +872,9 @@
           "order": 33,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Charles Morton popularised the idea that birds fly to the 34 ________ in winter.",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "moon"
         },
@@ -884,8 +883,9 @@
           "order": 34,
           "type": "GAP_FILL",
           "content": {
-            "stem": "In 1822, a stork was killed in Germany which had an African spear in its 35 ________ .",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "neck"
         },
@@ -894,8 +894,9 @@
           "order": 35,
           "type": "GAP_FILL",
           "content": {
-            "stem": "previously there had been no 36 ________ that storks migrate to Africa",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "evidence"
         },
@@ -904,8 +905,9 @@
           "order": 36,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Little was known about the 37 ________ and journeys of migrating birds until the practice of ringing was established.",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "destinations"
         },
@@ -914,8 +916,9 @@
           "order": 37,
           "type": "GAP_FILL",
           "content": {
-            "stem": "were considered incapable of travelling across huge 38 ________ .",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "oceans"
         },
@@ -924,8 +927,9 @@
           "order": 38,
           "type": "GAP_FILL",
           "content": {
-            "stem": "Ringing depended on what is called the 39 ‘________’ of dead birds.",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "recovery"
         },
@@ -934,8 +938,9 @@
           "order": 39,
           "type": "GAP_FILL",
           "content": {
-            "stem": "In 1931, the first 40 ________ to show the migration of European birds was printed.",
-            "blank": true
+            "stem": "",
+            "blank": true,
+            "variant": "NOTE_COMPLETION"
           },
           "correctAnswer": "atlas"
         }

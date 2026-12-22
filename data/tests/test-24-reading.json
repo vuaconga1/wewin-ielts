@@ -430,29 +430,35 @@
           "order": 9,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO comparisons between employees who often procrastinate and those who do not are mentioned in the text? (Question 23)",
+            "stem": "Which TWO comparisons between employees who often procrastinate and those who do not are mentioned in the text?",
             "options": [
               {
-                "label": "A",
-                "text": "Their salaries are lower."
+                "text": "Their salaries are lower.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "The quality of their work is inferior."
+                "text": "The quality of their work is inferior.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "They don't keep their jobs for as long."
+                "text": "They don't keep their jobs for as long.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "They don't enjoy their working lives as much."
+                "text": "They don't enjoy their working lives as much.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "They have poorer relationships with colleagues."
+                "text": "They have poorer relationships with colleagues.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              23,
+              24
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -465,29 +471,8 @@
           "order": 10,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO comparisons between employees who often procrastinate and those who do not are mentioned in the text? (Question 24)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Their salaries are lower."
-              },
-              {
-                "label": "B",
-                "text": "The quality of their work is inferior."
-              },
-              {
-                "label": "C",
-                "text": "They don't keep their jobs for as long."
-              },
-              {
-                "label": "D",
-                "text": "They don't enjoy their working lives as much."
-              },
-              {
-                "label": "E",
-                "text": "They have poorer relationships with colleagues."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 23
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -500,29 +485,35 @@
           "order": 11,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO recommendations for getting out of a cycle of procrastination does the writer give? (Question 25)",
+            "stem": "Which TWO recommendations for getting out of a cycle of procrastination does the writer give?",
             "options": [
               {
-                "label": "A",
-                "text": "not judging ourselves harshly"
+                "text": "not judging ourselves harshly",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "setting ourselves manageable aims"
+                "text": "setting ourselves manageable aims",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "rewarding ourselves for tasks achieved"
+                "text": "rewarding ourselves for tasks achieved",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "prioritising tasks according to their importance"
+                "text": "prioritising tasks according to their importance",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "avoiding things that stop us concentrating on our tasks"
+                "text": "avoiding things that stop us concentrating on our tasks",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              25,
+              26
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -535,29 +526,8 @@
           "order": 12,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO recommendations for getting out of a cycle of procrastination does the writer give? (Question 26)",
-            "options": [
-              {
-                "label": "A",
-                "text": "not judging ourselves harshly"
-              },
-              {
-                "label": "B",
-                "text": "setting ourselves manageable aims"
-              },
-              {
-                "label": "C",
-                "text": "rewarding ourselves for tasks achieved"
-              },
-              {
-                "label": "D",
-                "text": "prioritising tasks according to their importance"
-              },
-              {
-                "label": "E",
-                "text": "avoiding things that stop us concentrating on our tasks"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 25
           },
           "correctAnswer": "E",
           "acceptableAnswers": [

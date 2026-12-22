@@ -335,29 +335,35 @@
           "order": 18,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO optional after-school lessons are new? (Option 1)",
+            "stem": "Which TWO optional after-school lessons are new?",
             "options": [
               {
-                "label": "A",
-                "text": "swimming"
+                "text": "swimming",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "piano"
+                "text": "piano",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "acting"
+                "text": "acting",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "cycling"
+                "text": "cycling",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "theatre sound and lighting"
+                "text": "theatre sound and lighting",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              19,
+              20
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -370,29 +376,8 @@
           "order": 19,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO optional after-school lessons are new? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "swimming"
-              },
-              {
-                "label": "B",
-                "text": "piano"
-              },
-              {
-                "label": "C",
-                "text": "acting"
-              },
-              {
-                "label": "D",
-                "text": "cycling"
-              },
-              {
-                "label": "E",
-                "text": "theatre sound and lighting"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 19
           },
           "correctAnswer": "C",
           "acceptableAnswers": [

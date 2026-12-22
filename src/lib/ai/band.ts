@@ -44,6 +44,7 @@ export function overallBand(
   const weight = (t: (typeof scored)[number], index: number) => {
     if (/task\s*2/i.test(t.label ?? "")) return 2;
     if (/task\s*1/i.test(t.label ?? "")) return 1;
+    if (t.number === 1 || t.number === 2) return t.number;
     return scored.length === 2 && index === 1 ? 2 : 1;
   };
   const weights = scored.map(weight);

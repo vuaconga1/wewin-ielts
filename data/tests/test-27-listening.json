@@ -239,29 +239,35 @@
           "order": 14,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "According to the manager, which TWO things can make the job of kitchen assistant stressful? (Option 1)",
+            "stem": "According to the manager, which TWO things can make the job of kitchen assistant stressful?",
             "options": [
               {
-                "label": "A",
-                "text": "They have to follow orders immediately."
+                "text": "They have to follow orders immediately.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "The kitchen gets very hot."
+                "text": "The kitchen gets very hot.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "They may not be able to take a break."
+                "text": "They may not be able to take a break.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "They have to do overtime."
+                "text": "They have to do overtime.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "The work is physically demanding."
+                "text": "The work is physically demanding.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              15,
+              16
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -274,29 +280,8 @@
           "order": 15,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "According to the manager, which TWO things can make the job of kitchen assistant stressful? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "They have to follow orders immediately."
-              },
-              {
-                "label": "B",
-                "text": "The kitchen gets very hot."
-              },
-              {
-                "label": "C",
-                "text": "They may not be able to take a break."
-              },
-              {
-                "label": "D",
-                "text": "They have to do overtime."
-              },
-              {
-                "label": "E",
-                "text": "The work is physically demanding."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 15
           },
           "correctAnswer": "E",
           "acceptableAnswers": [

@@ -489,29 +489,35 @@
           "order": 20,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO educational skills were shown in the video of children doing origami? (Option 1)",
+            "stem": "Which TWO educational skills were shown in the video of children doing origami?",
             "options": [
               {
-                "label": "A",
-                "text": "solving problems"
+                "text": "solving problems",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "following instructions"
+                "text": "following instructions",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "working cooperatively"
+                "text": "working cooperatively",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "learning through play"
+                "text": "learning through play",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "developing hand-eye coordination"
+                "text": "developing hand-eye coordination",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              21,
+              22
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "B",
           "acceptableAnswers": [
@@ -524,29 +530,8 @@
           "order": 21,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO educational skills were shown in the video of children doing origami? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "solving problems"
-              },
-              {
-                "label": "B",
-                "text": "following instructions"
-              },
-              {
-                "label": "C",
-                "text": "working cooperatively"
-              },
-              {
-                "label": "D",
-                "text": "learning through play"
-              },
-              {
-                "label": "E",
-                "text": "developing hand-eye coordination"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 21
           },
           "correctAnswer": "D",
           "acceptableAnswers": [

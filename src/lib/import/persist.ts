@@ -1,3 +1,4 @@
+import { mergeQualityIssues } from "./quality";
 import { randomBytes } from "node:crypto";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@/generated/prisma/client";
@@ -12,7 +13,7 @@ function newRowId(): string {
 }
 
 export type PersistOptions = {
-  /** Persist even if there are error-level issues (not recommended) */
+  /** Allow parser errors only. Final structural checks always apply. */
   force?: boolean;
   adminId?: string;
   status?: "DRAFT" | "PUBLISHED";
@@ -45,8 +46,10 @@ export async function persistParsedTest(
 
   draft = normalizeTestMapLabelLayouts(draft);
 
+  issues = [...issues];
+  const blocked = mergeQualityIssues(draft, issues);
   const fatal = issues.filter((i) => i.level === "error");
-  if (fatal.length && !options.force) {
+  if (blocked || (fatal.length && !options.force)) {
     const job = await prisma.importJob.create({
       data: {
         adminId: options.adminId,

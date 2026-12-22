@@ -13,7 +13,7 @@
     {
       "title": "Task 1",
       "order": 0,
-      "content": "You should spend about 20 minutes on this task\n\nThe graph shows the percentage of visiting the cinema once a month or more between 1984 to 2003 (4 age groups)\nProvide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.\n\nWrite at least 150 words",
+      "content": "You should spend about 20 minutes on this task\n\nThe graph shows the percentage of people in four age groups who visited the cinema at least once a month between 1984 and 2003.\nProvide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.\n\nWrite at least 150 words",
       "meta": {
         "imageUrl": "/uploads/writing/test-10-task1-chart-v2.png"
       },
@@ -23,9 +23,9 @@
           "order": 0,
           "type": "ESSAY",
           "content": {
-            "stem": "You should spend about 20 minutes on this task\n\nThe graph shows the percentage of visiting the cinema once a month or more between 1984 to 2003 (4 age groups)\nProvide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.\n\nWrite at least 150 words",
-            "minWords": 150,
-            "imageUrl": "/uploads/writing/test-10-task1-chart-v2.png"
+            "stem": "You should spend about 20 minutes on this task\n\nThe graph shows the percentage of people in four age groups who visited the cinema at least once a month between 1984 and 2003.\nProvide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.\n\nWrite at least 150 words",
+            "imageUrl": "/uploads/writing/test-10-task1-chart-v2.png",
+            "minWords": 150
           },
           "mediaUrl": "/uploads/writing/test-10-task1-chart-v2.png"
         }

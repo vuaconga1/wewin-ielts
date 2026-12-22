@@ -291,29 +291,35 @@
           "order": 6,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things does Heather explain about kilns? (Option 1)",
+            "stem": "Which TWO things does Heather explain about kilns?",
             "options": [
               {
-                "label": "A",
-                "text": "what their function is"
+                "text": "what their function is",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "when they were invented"
+                "text": "when they were invented",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "ways of keeping them safe"
+                "text": "ways of keeping them safe",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "where to put one in your home"
+                "text": "where to put one in your home",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "what some people use instead of one"
+                "text": "what some people use instead of one",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              17,
+              18
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -326,29 +332,8 @@
           "order": 7,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things does Heather explain about kilns? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "what their function is"
-              },
-              {
-                "label": "B",
-                "text": "when they were invented"
-              },
-              {
-                "label": "C",
-                "text": "ways of keeping them safe"
-              },
-              {
-                "label": "D",
-                "text": "where to put one in your home"
-              },
-              {
-                "label": "E",
-                "text": "what some people use instead of one"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 17
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -361,29 +346,35 @@
           "order": 8,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO points does Heather make about a potter's tools? (Option 1)",
+            "stem": "Which TWO points does Heather make about a potter's tools?",
             "options": [
               {
-                "label": "A",
-                "text": "Some are hard to hold."
+                "text": "Some are hard to hold.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "Some are worth buying."
+                "text": "Some are worth buying.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "Some are essential items."
+                "text": "Some are essential items.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "Some have memorable names."
+                "text": "Some have memorable names.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "Some are available for use by participants."
+                "text": "Some are available for use by participants.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              19,
+              20
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -396,29 +387,8 @@
           "order": 9,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO points does Heather make about a potter's tools? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "Some are hard to hold."
-              },
-              {
-                "label": "B",
-                "text": "Some are worth buying."
-              },
-              {
-                "label": "C",
-                "text": "Some are essential items."
-              },
-              {
-                "label": "D",
-                "text": "Some have memorable names."
-              },
-              {
-                "label": "E",
-                "text": "Some are available for use by participants."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 19
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -441,29 +411,35 @@
           "order": 0,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things do the students both believe are responsible for the increase in loneliness? (Option 1)",
+            "stem": "Which TWO things do the students both believe are responsible for the increase in loneliness?",
             "options": [
               {
-                "label": "A",
-                "text": "social media"
+                "text": "social media",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "smaller nuclear families"
+                "text": "smaller nuclear families",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "urban design"
+                "text": "urban design",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "longer lifespans"
+                "text": "longer lifespans",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "a mobile workforce"
+                "text": "a mobile workforce",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              21,
+              22
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -476,29 +452,8 @@
           "order": 1,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO things do the students both believe are responsible for the increase in loneliness? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "social media"
-              },
-              {
-                "label": "B",
-                "text": "smaller nuclear families"
-              },
-              {
-                "label": "C",
-                "text": "urban design"
-              },
-              {
-                "label": "D",
-                "text": "longer lifespans"
-              },
-              {
-                "label": "E",
-                "text": "a mobile workforce"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 21
           },
           "correctAnswer": "E",
           "acceptableAnswers": [
@@ -511,29 +466,35 @@
           "order": 2,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO health risks associated with loneliness do the students agree are based on solid evidence? (Option 1)",
+            "stem": "Which TWO health risks associated with loneliness do the students agree are based on solid evidence?",
             "options": [
               {
-                "label": "A",
-                "text": "a weakened immune system"
+                "text": "a weakened immune system",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "dementia"
+                "text": "dementia",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "cancer"
+                "text": "cancer",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "obesity"
+                "text": "obesity",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "cardiovascular disease"
+                "text": "cardiovascular disease",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              23,
+              24
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -546,29 +507,8 @@
           "order": 3,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO health risks associated with loneliness do the students agree are based on solid evidence? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "a weakened immune system"
-              },
-              {
-                "label": "B",
-                "text": "dementia"
-              },
-              {
-                "label": "C",
-                "text": "cancer"
-              },
-              {
-                "label": "D",
-                "text": "obesity"
-              },
-              {
-                "label": "E",
-                "text": "cardiovascular disease"
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 23
           },
           "correctAnswer": "C",
           "acceptableAnswers": [
@@ -581,29 +521,35 @@
           "order": 4,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO opinions do both the students express about the evolutionary theory of loneliness? (Option 1)",
+            "stem": "Which TWO opinions do both the students express about the evolutionary theory of loneliness?",
             "options": [
               {
-                "label": "A",
-                "text": "It has little practical relevance."
+                "text": "It has little practical relevance.",
+                "label": "A"
               },
               {
-                "label": "B",
-                "text": "It needs further investigation."
+                "text": "It needs further investigation.",
+                "label": "B"
               },
               {
-                "label": "C",
-                "text": "It is misleading."
+                "text": "It is misleading.",
+                "label": "C"
               },
               {
-                "label": "D",
-                "text": "It should be more widely accepted."
+                "text": "It should be more widely accepted.",
+                "label": "D"
               },
               {
-                "label": "E",
-                "text": "It is difficult to understand."
+                "text": "It is difficult to understand.",
+                "label": "E"
               }
-            ]
+            ],
+            "selectCount": 2,
+            "covers": [
+              25,
+              26
+            ],
+            "variant": "MULTI_SELECT"
           },
           "correctAnswer": "A",
           "acceptableAnswers": [
@@ -616,29 +562,8 @@
           "order": 5,
           "type": "MULTIPLE_CHOICE",
           "content": {
-            "stem": "Which TWO opinions do both the students express about the evolutionary theory of loneliness? (Option 2)",
-            "options": [
-              {
-                "label": "A",
-                "text": "It has little practical relevance."
-              },
-              {
-                "label": "B",
-                "text": "It needs further investigation."
-              },
-              {
-                "label": "C",
-                "text": "It is misleading."
-              },
-              {
-                "label": "D",
-                "text": "It should be more widely accepted."
-              },
-              {
-                "label": "E",
-                "text": "It is difficult to understand."
-              }
-            ]
+            "stem": "",
+            "pairedFrom": 25
           },
           "correctAnswer": "B",
           "acceptableAnswers": [

@@ -21,6 +21,7 @@ import {
 } from "@/lib/classroom/types";
 
 export type LiveClassroomProps = {
+  daymaiMeetingUrl: string | null;
   session: {
     id: string;
     title: string;
@@ -99,6 +100,7 @@ export function LiveClassroom({
   session,
   canControl,
   realtimeEnabled,
+  daymaiMeetingUrl,
 }: LiveClassroomProps) {
   const { t } = useTranslations("classroom");
   const [state, setState] = useState(session.presentationState);
@@ -328,7 +330,22 @@ export function LiveClassroom({
                 emptyLabel={t("noSlides", "Lớp học chưa có bộ slide.")}
               />
             ) : null}
-            <ZoomMeetingPanel sessionId={session.id} />
+            {daymaiMeetingUrl ? (
+              <section className="min-w-0 overflow-hidden rounded-2xl border border-wewin-border bg-white shadow-sm">
+                <div className="flex items-center justify-between gap-3 px-4 py-3">
+                  <h2 className="text-sm font-bold text-wewin-navy">Phòng học Daymai</h2>
+                  <div className="flex flex-wrap items-center gap-4">
+                    {canControl ? (
+                      <a href="https://daymai.vn/meet/dashboard" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-wewin-blue underline">Quản lý lớp Daymai ↗</a>
+                    ) : null}
+                    <a href={daymaiMeetingUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-wewin-blue underline">Mở ở tab mới ↗</a>
+                  </div>
+                </div>
+                <iframe src={daymaiMeetingUrl} title="Phòng học Daymai" allow="camera *; microphone *; display-capture *; fullscreen *" className="h-[min(75vh,850px)] min-h-[520px] w-full border-0" />
+              </section>
+            ) : (
+              <ZoomMeetingPanel sessionId={session.id} />
+            )}
           </div>
         </ClassroomSplitView>
       </main>
