@@ -215,6 +215,10 @@ model Classroom {
   timezone      String          @default("Asia/Ho_Chi_Minh")
   status        ClassroomStatus @default(ACTIVE)
   zoomAccountId String?
+  /// Last time the class file was seen in a managed Drive folder. Null = not managed by the Drive sync.
+  driveSyncedAt   DateTime?
+  /// Set only when the Drive sync archived the class (manual archives leave it null).
+  driveArchivedAt DateTime?
   createdAt     DateTime        @default(now())
   updatedAt     DateTime        @updatedAt
 

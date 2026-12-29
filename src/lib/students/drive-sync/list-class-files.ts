@@ -27,7 +27,8 @@ async function collectFromFolder(
   drive: drive_v3.Drive,
   folderId: string,
   out: Map<string, DriveClassFile>,
-): Promise<void> {
+): Promise<number> {
+  let found = 0;
   const children = await listDriveChildren(drive, folderId);
   for (const child of children) {
     if (child.isFolder) {
@@ -38,6 +39,7 @@ async function collectFromFolder(
         const classCode = classCodeFromFileName(n.name);
         if (!classCode) continue;
         out.set(n.id, { id: n.id, fileName: n.name, classCode });
+        found += 1;
       }
       continue;
     }
@@ -49,26 +51,41 @@ async function collectFromFolder(
       fileName: child.name,
       classCode,
     });
+    found += 1;
   }
+  return found;
 }
 
 export async function listClassFilesFromFolders(
   folderIds: string[],
-): Promise<DriveClassFile[]> {
+): Promise<{
+  files: DriveClassFile[];
+  emptyFolderIds: string[];
+  /** False for the built-in fallback list, which cannot show that a class left Drive. */
+  complete: boolean;
+}> {
   if (!getDriveCredentialsStatus().configured) {
     // Public sheets export works without SA; folder listing does not.
-    return knownClassFilesAsDriveClassFiles();
+    return {
+      files: knownClassFilesAsDriveClassFiles(),
+      emptyFolderIds: [],
+      complete: false,
+    };
   }
   const drive = await getDriveClient();
   const map = new Map<string, DriveClassFile>();
+  const emptyFolderIds: string[] = [];
   for (const folderId of folderIds) {
     const id = folderId.trim();
     if (!id) continue;
-    await collectFromFolder(drive, id, map);
+    // Drive answers "no files" (not an error) when access to a folder is lost.
+    const found = await collectFromFolder(drive, id, map);
+    if (!found) emptyFolderIds.push(id);
   }
-  return [...map.values()].sort((a, b) =>
+  const files = [...map.values()].sort((a, b) =>
     a.classCode.localeCompare(b.classCode),
   );
+  return { files, emptyFolderIds, complete: true };
 }
 
 async function downloadClassWorkbookPublic(file: DriveClassFile): Promise<Buffer> {

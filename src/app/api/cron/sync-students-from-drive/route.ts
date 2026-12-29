@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { recordAuditEvent } from "@/lib/audit-log";
 import { parseJsonBody } from "@/lib/validation/http";
 import {
   resolveSyncFolderIds,
@@ -55,28 +54,6 @@ async function handle(request: Request) {
       dryRun,
       backupDir: dryRun ? undefined : "/tmp/wewin-data/db-backups",
     });
-
-    await recordAuditEvent({
-      actor: {
-        id: "cron",
-        username: "cron:student-drive-sync",
-        fullName: null,
-        role: "ADMIN",
-      },
-      action: "STUDENT_DRIVE_SYNC",
-      request,
-      metadata: {
-        dryRun: report.dryRun,
-        scannedFiles: report.scannedFiles,
-        uniqueRoster: report.uniqueRoster,
-        created: report.created,
-        updated: report.updated,
-        reactivated: report.reactivated,
-        inactivated: report.inactivated,
-        errors: report.errors.length,
-        durationMs: report.durationMs,
-      },
-    }).catch(() => undefined);
 
     return NextResponse.json(report, {
       status: report.ok ? 200 : 207,

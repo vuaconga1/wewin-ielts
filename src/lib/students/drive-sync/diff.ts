@@ -47,22 +47,26 @@ export function mergeRosterSeats(
 export function buildSyncDiff(input: {
   roster: DriveRosterStudent[];
   users: DbUserLean[];
+  /** Classes Drive answers for this run: scanned files + files that left the folders. */
   syncedClassCodes: Set<string>;
+  /** Classes whose roster could not be trusted: keep current members as they are. */
+  protectedClassCodes?: Set<string>;
 }): SyncDiff {
   const { roster, users, syncedClassCodes } = input;
+  const protectedCodes = input.protectedClassCodes ?? new Set<string>();
   const byUsername = new Map(
     users.map((u) => [u.username.trim().toUpperCase(), u]),
   );
 
   const create: SyncDiff["create"] = [];
   const update: SyncDiff["update"] = [];
+  const moved: SyncDiff["moved"] = [];
   let unchanged = 0;
   const rosterKeys = new Set<string>();
 
   for (const s of roster) {
     const key = s.maHv.trim().toUpperCase();
     rosterKeys.add(key);
-    const joined = joinClassCodes(s.classCodes);
     const existing = byUsername.get(key);
     if (!existing) {
       create.push(s);
@@ -72,16 +76,26 @@ export function buildSyncDiff(input: {
       unchanged += 1;
       continue;
     }
+    const currentCodes = splitClassCodes(existing.classCode);
+    const classCodes = [
+      ...s.classCodes,
+      ...currentCodes.filter((c) => protectedCodes.has(c)),
+    ];
+    const joined = joinClassCodes(classCodes);
+    const current = joinClassCodes(currentCodes);
     const sameName = (existing.fullName ?? "").trim() === s.fullName.trim();
-    const sameClass =
-      joinClassCodes(splitClassCodes(existing.classCode)) === joined;
+    const sameClass = current === joined;
     const needsReactivate = existing.accountStatus === "INACTIVE";
     if (sameName && sameClass && !needsReactivate) {
       unchanged += 1;
       continue;
     }
+    if (!sameClass) {
+      moved.push({ username: existing.username, from: current, to: joined });
+    }
     update.push({
       ...s,
+      classCodes,
       userId: existing.id,
       reactivate: needsReactivate,
     });
@@ -97,6 +111,7 @@ export function buildSyncDiff(input: {
     if (rosterKeys.has(key)) continue;
     // Only offboard learners tied to classes we scanned this run (protects NTL-only, etc.)
     if (!intersectsSyncedClasses(u.classCode, syncedClassCodes)) continue;
+    if (intersectsSyncedClasses(u.classCode, protectedCodes)) continue;
     inactivate.push({
       userId: u.id,
       username: u.username,
@@ -104,5 +119,5 @@ export function buildSyncDiff(input: {
     });
   }
 
-  return { create, update, inactivate, unchanged };
+  return { create, update, inactivate, moved, unchanged };
 }

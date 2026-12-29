@@ -1,8 +1,10 @@
 /**
- * Sync student accounts from Drive DiemDanh (Active + XVNT).
+ * Sync classes and student accounts from Drive DiemDanh (Active + XVNT).
  *
  *   npx tsx scripts/sync-students-from-drive.ts --dry-run
  *   npx tsx scripts/sync-students-from-drive.ts --apply
+ *   npx tsx scripts/sync-students-from-drive.ts --apply --classes-only
+ *   npx tsx scripts/sync-students-from-drive.ts --apply --allow-mass-change
  */
 import path from "node:path";
 import { runStudentDriveSync } from "../src/lib/students/drive-sync";
@@ -13,6 +15,8 @@ async function main() {
   const report = await runStudentDriveSync({
     folderIds: [],
     dryRun,
+    classesOnly: process.argv.includes("--classes-only"),
+    allowMassChange: process.argv.includes("--allow-mass-change"),
     backupDir: path.join(process.cwd(), "tmp", "db-backups"),
   });
   console.log(JSON.stringify(report, null, 2));

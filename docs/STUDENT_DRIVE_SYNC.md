@@ -1,4 +1,4 @@
-# Đồng bộ tài khoản học viên từ Google Drive (VPS)
+# Đồng bộ lớp + học viên từ Google Drive (VPS)
 
 Mỗi ngày **03:00** (giờ VN), máy chủ đọc danh sách học viên trên Drive rồi cập nhật Postgres trên VPS cho khớp.
 
@@ -32,9 +32,26 @@ Mỗi file lớp `WeWIN01__CLASS__WWxxxxx`: sheet **`DiemDanh`**, cột **Mã HV
 | Tình huống | Việc làm |
 |---|---|
 | HV mới trên Drive | Tạo tài khoản, mật khẩu `123`, trạng thái ACTIVE |
-| Đổi tên / lớp / học nhiều lớp | Cập nhật tên + lớp; **không** đổi mật khẩu cũ |
+| Đổi tên / lớp / học nhiều lớp | Cập nhật tên, gỡ lớp cũ, vào lớp mới; **không** đổi mật khẩu cũ |
 | Không còn trong lớp Active/XVNT đang quản lý | Gỡ lớp + enrollment, `INACTIVE` (không đăng nhập được), **giữ** row DB |
 | Giáo viên / admin / khách / HV không lớp / chỉ NTL | **Không đụng** |
+| File lớp mới trong folder | Tự tạo lớp trên web (tên tạm = mã lớp), tự thêm học viên. Không ghi đè tên lớp đã sửa trên web |
+| File lớp rời folder | Lưu trữ lớp (`ARCHIVED`), khóa HV không còn lớp nào. Chỉ áp dụng cho lớp job đã từng thấy trong folder (`driveSyncedAt`) |
+| File lớp quay lại folder | Mở lại lớp nếu chính job đã lưu trữ (`driveArchivedAt`); lớp admin tự lưu trữ thì giữ nguyên |
+| File rời folder nhưng còn buổi học sắp tới, hoặc admin đã mở lại lớp | Giữ lớp mở, giữ HV, ghi cảnh báo |
+
+## Chốt an toàn
+
+Dừng, không ghi gì vào DB khi:
+
+- Một file không tải được, hoặc một folder trả về 0 file lớp (mất quyền).
+- Hơn 35% số lớp (tối thiểu 5) rời folder trong một lần chạy.
+- Hơn 15% học viên (tối thiểu 30) sẽ bị khóa trong một lần chạy.
+- Không sao lưu được, hoặc đang có lần đồng bộ khác chạy.
+
+Sheet `DiemDanh` trống/hỏng (mất tab, `#REF!`) mà lớp đang có HV: giữ nguyên HV lớp đó và ghi cảnh báo. Ngoại lệ: sheet hợp lệ nhưng trống, và từ một nửa HV trở lên đã ở lớp khác, được coi là chuyển lớp.
+
+Nếu thay đổi lớn là có chủ đích (kết thúc khóa), chạy tay với `--allow-mass-change`.
 
 ## Env trên VPS (`.env`)
 
@@ -56,6 +73,8 @@ cd /var/www/wewin-ielts
 npm run backup:users                     # backup users đang trên web
 npm run sync:students-drive              # dry-run
 npm run sync:students-drive -- --apply   # ghi DB
+npm run sync:students-drive -- --apply --classes-only        # chỉ tạo/mở lớp, không đổi tài khoản
+npm run sync:students-drive -- --apply --allow-mass-change   # bỏ chốt "thay đổi quá nhiều"
 ```
 
 ## Crontab 03:00
@@ -71,7 +90,7 @@ cd /var/www/wewin-ielts
 npx prisma migrate deploy
 ```
 
-Phải có migration `accountStatus` (`ACTIVE` / `INACTIVE`).
+Phải có migration `accountStatus` (`ACTIVE` / `INACTIVE`) và `add_classroom_drive_sync` (`driveSyncedAt`, `driveArchivedAt`).
 
 ## Sản phẩm khác (elearning / gameslib)
 

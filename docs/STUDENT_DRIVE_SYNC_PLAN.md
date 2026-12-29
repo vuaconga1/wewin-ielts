@@ -21,6 +21,7 @@
 | Name/class change / multi-class | UPDATE; password unchanged |
 | Left all managed classes | classCode null, delete WW enrollments, `accountStatus=INACTIVE` (login blocked); no DELETE |
 | Teacher / admin / visitor / no-class student / NTL-only | untouched |
+| Class file added / removed / returned | classroom created / archived / reopened |
 
 Offboard only if user is HV-cohort STUDENT **and** current `classCode` intersects class codes scanned this run (protects NTL-only / no-class).
 
@@ -54,6 +55,7 @@ Optional HTTP: `GET /api/cron/sync-students-from-drive` + `Authorization: Bearer
 - [x] Migration `accountStatus`  
 - [x] Sync lib + CLI + optional API  
 - [x] Docs VPS (no Vercel/Neon production path)  
-- [ ] SA JSON on VPS + folder shared  
-- [ ] Crontab installed on VPS  
-- [ ] Dry-run then apply against **VPS** DB  
+- [x] SA JSON on VPS + folder shared  
+- [x] Crontab installed on VPS  
+- [x] Dry-run then apply against **VPS** DB  
+- [x] Classes follow the folder: create / archive / reopen (see STUDENT_DRIVE_SYNC.md)  
